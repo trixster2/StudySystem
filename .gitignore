@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+indexes/
+logs/*.log
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db

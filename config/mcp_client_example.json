@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "study-distill": {
+      "command": "D:/studyallin/StudySystem/.venv/Scripts/python.exe",
+      "args": ["D:/studyallin/StudySystem/servers/distill_server.py"],
+      "env": { "STUDYSYSTEM_HOME": "D:/studyallin/StudySystem" }
+    },
+    "study-rag": {
+      "command": "D:/studyallin/StudySystem/.venv/Scripts/python.exe",
+      "args": ["D:/studyallin/StudySystem/servers/rag_server.py"],
+      "env": { "STUDYSYSTEM_HOME": "D:/studyallin/StudySystem" }
+    },
+    "study-knowledge": {
+      "command": "D:/studyallin/StudySystem/.venv/Scripts/python.exe",
+      "args": ["D:/studyallin/StudySystem/servers/knowledge_server.py"],
+      "env": { "STUDYSYSTEM_HOME": "D:/studyallin/StudySystem" }
+    },
+    "study-learning": {
+      "command": "D:/studyallin/StudySystem/.venv/Scripts/python.exe",
+      "args": ["D:/studyallin/StudySystem/servers/learning_server.py"],
+      "env": { "STUDYSYSTEM_HOME": "D:/studyallin/StudySystem" }
+    }
+  }
+}
