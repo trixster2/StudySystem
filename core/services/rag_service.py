@@ -1,25 +1,43 @@
-"""RAG 服务：SQLite FTS5 全文检索 + 关键词混合检索 + 来源溯源。
+"""RAG 服务：FTS5(trigram) 索引、检索、顺序读全文、证据溯源。
 
-第一版不使用向量数据库：
-- search_keyword: FTS5 MATCH
-- search_hybrid: FTS5 bm25 + LIKE 关键词评分融合
-- 相似题: token Jaccard 相似度（算法评分，非正确率）
+- search_chunks: 单路检索（FTS5 或 LIKE 兜底），不做多路分数融合；
+  score 语义由 mode 说明，排序解释交给 Agent。
+- 不做生成、不做融合权重——判断归 Agent。
 """
 from __future__ import annotations
 
-import json
 import re
-import sqlite3
-from collections import Counter
-from typing import Any
 
-from sqlalchemy import select
+from sqlalchemy import func, select
 
-from .. import config
 from ..database import get_session, fts_exec_write, fts_query
 from ..ids import new_id
-from ..models import Chunk, Document, Evidence, Question
-from . import document_service
+from ..models import Chunk, Document, Evidence
+
+
+def index_document(document_id: str) -> dict:
+    """把文档全部分块写入 FTS5 索引（幂等：先删该文档旧行再插入）。"""
+    with get_session() as s:
+        chunks = list(s.scalars(
+            select(Chunk).where(Chunk.document_id == document_id)
+            .order_by(Chunk.chunk_index)).all())
+        for ch in chunks:
+            fts_exec_write("DELETE FROM chunks_fts WHERE chunk_id=?", (ch.id,))
+        for ch in chunks:
+            fts_exec_write(
+                "INSERT INTO chunks_fts(chunk_id, content) VALUES (?, ?)",
+                (ch.id, ch.content))
+        return {"document_id": document_id, "indexed": len(chunks)}
+
+
+def rebuild_fts() -> dict:
+    """显式重建全部 FTS 索引（分词器变更等场景用）。启动流程不会自动调用。"""
+    with get_session() as s:
+        doc_ids = [d.id for d in s.scalars(select(Document.id)).all()]
+        total = 0
+        for did in doc_ids:
+            total += index_document(did)["indexed"]
+        return {"documents": len(doc_ids), "chunks_indexed": total}
 
 
 def _extract_runs(query: str) -> list[str]:
@@ -27,22 +45,9 @@ def _extract_runs(query: str) -> list[str]:
 
 
 def _escape_fts(query: str) -> str:
-    """trigram FTS5 MATCH 表达式：只保留长度>=3的词元（trigram 要求），OR 连接。"""
+    """trigram FTS5 MATCH：只保留长度>=3的词元，OR 连接。"""
     runs = [t for t in _extract_runs(query) if len(t) >= 3]
-    if not runs:
-        return ""
-    return " OR ".join(f'"{t}"' for t in runs[:32])
-
-
-def index_document(document_id: str) -> dict:
-    """把文档全部 chunks 写入 FTS5 索引（幂等：先删后插）。"""
-    chunks = document_service.get_chunks(document_id)
-    for ch in chunks:
-        fts_exec_write("DELETE FROM chunks_fts WHERE chunk_id=?", (ch.id,))
-        fts_exec_write(
-            "INSERT INTO chunks_fts(chunk_id, content) VALUES (?, ?)",
-            (ch.id, ch.content))
-    return {"document_id": document_id, "indexed": len(chunks)}
+    return " OR ".join(f'"{t}"' for t in runs[:32]) if runs else ""
 
 
 def _chunk_dict(ch: Chunk, doc: Document | None, score: float | None = None) -> dict:
@@ -50,6 +55,7 @@ def _chunk_dict(ch: Chunk, doc: Document | None, score: float | None = None) -> 
         "chunk_id": ch.id,
         "document_id": ch.document_id,
         "filename": doc.filename if doc else "",
+        "doc_type": doc.doc_type if doc else "",
         "title": doc.title if doc else "",
         "page_number": ch.page_number,
         "heading": ch.heading,
@@ -60,60 +66,84 @@ def _chunk_dict(ch: Chunk, doc: Document | None, score: float | None = None) -> 
     return d
 
 
-def _load_chunk(chunk_id: str) -> tuple[Chunk | None, Document | None]:
-    s = get_session()
-    ch = s.get(Chunk, chunk_id)
-    doc = s.get(Document, ch.document_id) if ch else None
-    return ch, doc
+def _load_docs(chunk_ids: list[str]) -> dict[str, Document]:
+    with get_session() as s:
+        docs = {}
+        for cid in chunk_ids:
+            ch = s.get(Chunk, cid)
+            if ch and ch.document_id not in docs:
+                docs[ch.document_id] = s.get(Document, ch.document_id)
+        return docs
 
 
-def search_keyword(query: str, course_id: str = "", top_k: int = 10,
-                   document_id: str = "") -> dict:
-    """FTS5 全文检索。返回带来源（文件名/页码/片段）的结果。"""
-    match = _escape_fts(query)
-    if not match:
-        # 查询过短无法被 trigram 索引，退化为 LIKE 检索
-        return {"query": query, "mode": "fts5_fallback_like",
-                "count": 0, "results": _like_search(query, course_id, top_k)}
-    sql = """
-        SELECT f.chunk_id, bm25(chunks_fts) AS rank
-        FROM chunks_fts f
-        WHERE chunks_fts MATCH ?
-        ORDER BY rank
-        LIMIT 200
+def _filter_chunk(s, ch: Chunk, course_id: str, doc_type: str,
+                  document_id: str) -> bool:
+    doc = s.get(Document, ch.document_id)
+    if document_id and ch.document_id != document_id:
+        return False
+    if not doc:
+        return False
+    if course_id and doc.course_id != course_id:
+        return False
+    if doc_type and doc.doc_type != doc_type:
+        return False
+    return True
+
+
+def search_chunks(query: str, course_id: str = "", doc_type: str = "",
+                  document_id: str = "", top_k: int = 10) -> dict:
+    """检索分块。
+
+    - 查询含 >=3 字符词元 → FTS5 trigram（score = -bm25，越大越相关）；
+    - 否则 → LIKE 命中计数（score = 命中次数）。
+    - course_id / doc_type / document_id 过滤全部生效。
     """
-    conn, rows = fts_query(sql, (match,))
-    try:
-        s = get_session()
-        results = []
-        for chunk_id, rank in rows:
-            ch = s.get(Chunk, chunk_id)
-            if not ch:
-                continue
-            doc = s.get(Document, ch.document_id)
-            if document_id and ch.document_id != document_id:
-                continue
-            if course_id and doc and doc.course_id != course_id:
-                continue
-            results.append(_chunk_dict(ch, doc, score=-rank))
-            if len(results) >= top_k:
-                break
-        return {"query": query, "mode": "fts5", "count": len(results), "results": results}
-    finally:
-        conn.close()
+    top_k = max(1, min(top_k, 100))
+    match = _escape_fts(query)
+    with get_session() as s:
+        if match:
+            sql = """
+                SELECT f.chunk_id, bm25(chunks_fts) AS rank
+                FROM chunks_fts f
+                WHERE chunks_fts MATCH ?
+                ORDER BY rank
+                LIMIT 500
+            """
+            conn, rows = fts_query(sql, (match,))
+            try:
+                results = []
+                for chunk_id, rank in rows:
+                    ch = s.get(Chunk, chunk_id)
+                    if not ch or not _filter_chunk(s, ch, course_id, doc_type, document_id):
+                        continue
+                    doc = s.get(Document, ch.document_id)
+                    results.append(_chunk_dict(ch, doc, score=-rank))
+                    if len(results) >= top_k:
+                        break
+                return {"query": query, "mode": "fts5_trigram",
+                        "count": len(results), "results": results}
+            finally:
+                conn.close()
+        # LIKE 兜底（短查询）
+        results = _like_search(s, query, course_id, doc_type, document_id, top_k)
+        return {"query": query, "mode": "like_fallback",
+                "count": len(results), "results": results}
 
 
-def _like_search(query: str, course_id: str, top_k: int) -> list[dict]:
-    """LIKE 兜底/混合召回。"""
-    s = get_session()
+def _like_search(s, query: str, course_id: str, doc_type: str,
+                 document_id: str, top_k: int) -> list[dict]:
     q = select(Chunk).join(Document, Chunk.document_id == Document.id)
     if course_id:
         q = q.where(Document.course_id == course_id)
-    terms = [t for t in re.findall(r"[A-Za-z0-9_]+|[\u4e00-\u9fff]+", query) if len(t) >= 2]
+    if doc_type:
+        q = q.where(Document.doc_type == doc_type)
+    if document_id:
+        q = q.where(Chunk.document_id == document_id)
+    terms = [t for t in _extract_runs(query) if len(t) >= 2]
     if not terms:
         return []
     scored = []
-    for ch in s.scalars(q.limit(2000)).all():
+    for ch in s.scalars(q.limit(5000)).all():
         doc = s.get(Document, ch.document_id)
         text = ch.content.lower()
         score = sum(text.count(t.lower()) for t in terms[:8])
@@ -123,168 +153,79 @@ def _like_search(query: str, course_id: str, top_k: int) -> list[dict]:
     return [d for d, _ in scored[:top_k]]
 
 
-def search_hybrid(query: str, course_id: str = "", top_k: int = 10,
-                  document_id: str = "") -> dict:
-    """混合检索 = FTS5 结果 ∪ LIKE 结果，按归一化分数融合。"""
-    fts = search_keyword(query, course_id=course_id, top_k=top_k * 3,
-                         document_id=document_id)
-    like = _like_search(query, course_id, top_k * 3)
-    merged: dict[str, dict] = {}
-    if fts["results"]:
-        maxf = max(r.get("score", 0) for r in fts["results"]) or 1
-        for r in fts["results"]:
-            merged[r["chunk_id"]] = {**r, "hybrid_score": round(r.get("score", 0) / maxf, 4)}
-    if like:
-        maxl = max(r.get("score", 0) for r in like) or 1
-        for r in like:
-            cid = r["chunk_id"]
-            if cid in merged:
-                merged[cid]["hybrid_score"] = round(
-                    merged[cid]["hybrid_score"] + 0.5 * r["score"] / maxl, 4)
-            else:
-                merged[cid] = {**r, "hybrid_score": round(0.5 * r["score"] / maxl, 4)}
-    results = sorted(merged.values(), key=lambda x: -x["hybrid_score"])[:top_k]
-    return {"query": query, "mode": "hybrid", "count": len(results), "results": results}
-
-
-def retrieve_chunks(document_id: str, top_k: int = 20) -> dict:
-    chunks = document_service.get_chunks(document_id)
-    s = get_session()
-    doc = s.get(Document, document_id)
-    return {
-        "document_id": document_id,
-        "filename": doc.filename if doc else "",
-        "count": len(chunks),
-        "chunks": [_chunk_dict(c, doc) for c in chunks[:top_k]],
-    }
-
-
-def get_adjacent_chunks(document_id: str, chunk_index: int,
-                        window: int = 1) -> dict:
-    chunks = document_service.get_chunks(document_id)
-    s = get_session()
-    doc = s.get(Document, document_id)
-    lo = max(0, chunk_index - window)
-    hi = min(len(chunks), chunk_index + window + 1)
-    return {
-        "document_id": document_id,
-        "chunks": [_chunk_dict(c, doc) for c in chunks[lo:hi]],
-    }
-
-
-def retrieve_document_context(document_id: str, query: str = "",
-                              window: int = 1, top_k: int = 5) -> dict:
-    """取文档内与 query 最相关的 chunks 及其前后文。"""
-    chunks = document_service.get_chunks(document_id)
-    if not query:
-        picked = chunks[:top_k]
-    else:
-        terms = re.findall(r"[A-Za-z0-9_]+|[\u4e00-\u9fff]+", query.lower())
-        scored = []
-        for c in chunks:
-            text = c.content.lower()
-            score = sum(text.count(t) for t in terms if len(t) >= 2)
-            if score:
-                scored.append((score, c))
-        scored.sort(key=lambda x: -x[0])
-        picked = []
-        seen = set()
-        for _, c in scored[:top_k]:
-            for cc in chunks[max(0, c.chunk_index - window):
-                             min(len(chunks), c.chunk_index + window + 1)]:
-                if cc.id not in seen:
-                    seen.add(cc.id)
-                    picked.append(cc)
-    s = get_session()
-    doc = s.get(Document, document_id)
-    return {
-        "document_id": document_id,
-        "filename": doc.filename if doc else "",
-        "count": len(picked),
-        "chunks": [_chunk_dict(c, doc) for c in picked],
-    }
+def get_chunks(document_id: str, offset: int = 0, limit: int = 50) -> dict:
+    """按 chunk_index 升序分页读取全文——Agent 蒸馏的主读接口。"""
+    with get_session() as s:
+        doc = s.get(Document, document_id)
+        if not doc:
+            raise ValueError(f"文档不存在: {document_id}")
+        total = s.scalar(
+            select(func.count(Chunk.id))
+            .where(Chunk.document_id == document_id)) or 0
+        rows = s.scalars(
+            select(Chunk).where(Chunk.document_id == document_id)
+            .order_by(Chunk.chunk_index)
+            .offset(offset).limit(limit)).all()
+        return {
+            "document_id": document_id, "total": total,
+            "offset": offset, "count": len(rows),
+            "chunks": [{
+                "chunk_id": c.id,
+                "document_id": c.document_id,
+                "chunk_index": c.chunk_index,
+                "page_number": c.page_number,
+                "heading": c.heading,
+                "content": c.content,
+            } for c in rows],
+        }
 
 
 def trace_evidence(subject_type: str, subject_id: str) -> dict:
-    """来源溯源：返回该知识点/题目关联的所有原始证据。"""
-    s = get_session()
-    evs = s.scalars(
-        select(Evidence).where(
-            Evidence.subject_type == subject_type,
-            Evidence.subject_id == subject_id,
-        )
-    ).all()
-    results = []
-    for e in evs:
-        doc = s.get(Document, e.document_id)
-        results.append({
-            "evidence_id": e.id,
-            "document_id": e.document_id,
-            "filename": doc.filename if doc else "",
-            "title": doc.title if doc else "",
-            "page_number": e.page_number,
-            "chunk_id": e.chunk_id,
-            "snippet": e.snippet,
-        })
-    return {"subject_type": subject_type, "subject_id": subject_id,
-            "count": len(results), "evidence": results}
+    """来源溯源：返回知识点/题目/例题关联的原始证据。"""
+    with get_session() as s:
+        evs = s.scalars(
+            select(Evidence).where(
+                Evidence.subject_type == subject_type,
+                Evidence.subject_id == subject_id,
+            )
+        ).all()
+        results = []
+        for e in evs:
+            doc = s.get(Document, e.document_id)
+            results.append({
+                "evidence_id": e.id,
+                "document_id": e.document_id,
+                "filename": doc.filename if doc else "",
+                "doc_type": doc.doc_type if doc else "",
+                "title": doc.title if doc else "",
+                "page_number": e.page_number,
+                "chunk_id": e.chunk_id,
+                "snippet": e.snippet,
+            })
+        return {"subject_type": subject_type, "subject_id": subject_id,
+                "count": len(results), "evidence": results}
 
 
 def add_evidence(course_id: str, subject_type: str, subject_id: str,
                  document_id: str, page_number: int, snippet: str,
                  chunk_id: str = "") -> dict:
-    s = get_session()
-    e = Evidence(
-        id=new_id("evidence"),
-        course_id=course_id, subject_type=subject_type, subject_id=subject_id,
-        document_id=document_id, chunk_id=chunk_id,
-        page_number=page_number, snippet=snippet[:2000],
-    )
-    s.add(e)
-    s.commit()
-    return {"id": e.id}
-
-
-# ---------------- 相似题 ----------------
-
-def _tokens(text: str) -> set[str]:
-    return set(t for t in re.findall(r"[A-Za-z0-9_]+|[\u4e00-\u9fff]+", text.lower()) if len(t) >= 2)
-
-
-def _jaccard(a: set, b: set) -> float:
-    if not a or not b:
-        return 0.0
-    return len(a & b) / len(a | b)
-
-
-def search_similar_questions(question_id: str = "", stem: str = "",
-                             course_id: str = "", top_k: int = 10) -> dict:
-    """基于题干 token Jaccard 相似度。注意：这是算法相似度评分，不代表正确率。"""
-    s = get_session()
-    if question_id:
-        q = s.get(Question, question_id)
-        if not q:
-            raise ValueError(f"题目不存在: {question_id}")
-        stem = q.stem
-        course_id = course_id or q.course_id
-    if not stem:
-        raise ValueError("必须提供 question_id 或 stem")
-    query = select(Question).where(Question.stem != "")
-    if course_id:
-        query = query.where(Question.course_id == course_id)
-    qt = _tokens(stem)
-    scored = []
-    for other in s.scalars(query).all():
-        if question_id and other.id == question_id:
-            continue
-        sim = _jaccard(qt, _tokens(other.stem))
-        if sim > 0:
-            scored.append((sim, other))
-    scored.sort(key=lambda x: -x[0])
-    results = [{
-        "question_id": o.id, "stem": o.stem[:300], "qtype": o.qtype,
-        "year": o.year, "status": o.status,
-        "similarity_score": round(sim, 4),
-        "note": "文本相似度（Jaccard），为算法评分而非正确率",
-    } for sim, o in scored[:top_k]]
-    return {"query_stem": stem[:200], "count": len(results), "results": results}
+    """写入证据。不变式：subject 与 document 必须存在；chunk_id 须属于该 document。"""
+    with get_session() as s:
+        doc = s.get(Document, document_id)
+        if not doc:
+            raise ValueError(f"文档不存在: {document_id}")
+        if doc.course_id != course_id:
+            raise ValueError("证据 course_id 与文档课程不一致")
+        if chunk_id:
+            ch = s.get(Chunk, chunk_id)
+            if not ch or ch.document_id != document_id:
+                raise ValueError("chunk_id 不属于该文档")
+        e = Evidence(
+            id=new_id("evidence"), course_id=course_id,
+            subject_type=subject_type, subject_id=subject_id,
+            document_id=document_id, chunk_id=chunk_id,
+            page_number=page_number, snippet=snippet[:2000],
+        )
+        s.add(e)
+        s.commit()
+        return {"id": e.id}

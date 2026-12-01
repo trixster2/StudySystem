@@ -4,7 +4,6 @@ from __future__ import annotations
 from datetime import datetime, timezone
 
 from sqlalchemy import (
-    Boolean,
     Float,
     ForeignKey,
     Integer,
@@ -37,6 +36,8 @@ class Document(Base):
 
     id: Mapped[str] = mapped_column(String(40), primary_key=True)
     course_id: Mapped[str] = mapped_column(String(40), nullable=False, index=True)
+    # courseware / exam / answer / other —— 课件与真题分流的依据
+    doc_type: Mapped[str] = mapped_column(String(20), default="other", index=True)
     title: Mapped[str] = mapped_column(String(300), nullable=False)
     filename: Mapped[str] = mapped_column(String(300), nullable=False)
     file_type: Mapped[str] = mapped_column(String(20), nullable=False)
@@ -77,6 +78,8 @@ class Concept(Base):
     definition: Mapped[str] = mapped_column(Text, default="")
     explanation: Mapped[str] = mapped_column(Text, default="")
     difficulty: Mapped[int] = mapped_column(Integer, default=3)  # 1-5
+    # 金字塔层级：单亲树。前置依赖走 relations 表，两者不混用
+    parent_id: Mapped[str | None] = mapped_column(String(40), nullable=True, index=True)
     # draft / approved
     status: Mapped[str] = mapped_column(String(20), default="draft", index=True)
     # manual / ai_extracted / human_reviewed
@@ -121,6 +124,7 @@ class Relation(Base):
     target_id: Mapped[str] = mapped_column(String(40), nullable=False)
     # prerequisite_required / prerequisite_recommended / related / tested_by / similar_to / derived_from
     relation_type: Mapped[str] = mapped_column(String(40), nullable=False)
+    score: Mapped[float] = mapped_column(Float, default=0.0)  # 匹配置信度 0-1
     evidence: Mapped[str] = mapped_column(Text, default="")
     source: Mapped[str] = mapped_column(String(30), default="manual")  # manual/ai_extracted/human_reviewed
     status: Mapped[str] = mapped_column(String(20), default="draft")
@@ -139,36 +143,6 @@ class Evidence(Base):
     chunk_id: Mapped[str] = mapped_column(String(40), default="")
     page_number: Mapped[int] = mapped_column(Integer, default=0)
     snippet: Mapped[str] = mapped_column(Text, nullable=False)
-    created_at: Mapped[datetime] = mapped_column(default=utcnow)
-
-
-class Mastery(Base):
-    __tablename__ = "mastery"
-    __table_args__ = (UniqueConstraint("user_id", "concept_id", name="uq_mastery"),)
-
-    id: Mapped[str] = mapped_column(String(40), primary_key=True)
-    user_id: Mapped[str] = mapped_column(String(80), nullable=False)
-    concept_id: Mapped[str] = mapped_column(String(40), nullable=False, index=True)
-    score: Mapped[float] = mapped_column(Float, default=0.0)  # 0.0 - 1.0
-    level: Mapped[str] = mapped_column(String(20), default="unlearned")
-    correct_count: Mapped[int] = mapped_column(Integer, default=0)
-    wrong_count: Mapped[int] = mapped_column(Integer, default=0)
-    last_event_at: Mapped[datetime | None] = mapped_column(nullable=True)
-    updated_at: Mapped[datetime] = mapped_column(default=utcnow, onupdate=utcnow)
-
-
-class LearningEvent(Base):
-    __tablename__ = "learning_events"
-
-    id: Mapped[str] = mapped_column(String(40), primary_key=True)
-    user_id: Mapped[str] = mapped_column(String(80), nullable=False, index=True)
-    # lesson_view / practice / answer_submit / diagnose / review
-    event_type: Mapped[str] = mapped_column(String(30), nullable=False)
-    concept_id: Mapped[str] = mapped_column(String(40), default="", index=True)
-    question_id: Mapped[str] = mapped_column(String(40), default="")
-    payload_json: Mapped[str] = mapped_column(Text, default="{}")
-    score: Mapped[float | None] = mapped_column(Float, nullable=True)
-    correct: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
     created_at: Mapped[datetime] = mapped_column(default=utcnow)
 
 

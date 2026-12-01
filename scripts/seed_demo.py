@@ -1,160 +1,160 @@
-"""生成演示课程「电路理论」：示例资料 + 知识点 + 题目 + 关系。
+"""写入演示数据：一门「电路基础」课程 + 真实 PDF 解析 + 已批准知识点/题目。
 
-所有人工构造数据均标记 source_type/demo，不伪装成真实历年真题或老师原始资料。
-运行: python scripts/seed_demo.py
+幂等：重复运行只补缺失项，不重复创建。
 """
 from __future__ import annotations
 
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_ROOT))
 
-from core.database import init_db
-from core.services import document_service as ds
-from core.services import knowledge_service as ks
-from core.services import rag_service as rs
+from core.database import init_db  # noqa: E402
+from core.services import document_service as ds  # noqa: E402
+from core.services import graph_service as gs  # noqa: E402
+from core.services import rag_service as rs  # noqa: E402
 
-DEMO_TAG = "demo"
+DEMO_DIR = Path(__file__).resolve().parent / "demo_assets"
+DEMO_DIR.mkdir(exist_ok=True)
+DEMO_PDF = DEMO_DIR / "circuit_basics.pdf"
+DEMO_MD = DEMO_DIR / "circuit_notes.md"
+COURSE_NAME = "演示课程：电路基础"
+
+DEMO_MD_TEXT = """# 电路基础讲义
+
+## 第一章 电路基本物理量
+
+电压（Voltage）是两点之间的电位差，单位伏特 V。
+电流（Current）是单位时间通过导体横截面的电荷量，单位安培 A。
+电阻（Resistance）是导体对电流的阻碍作用，单位欧姆 Ω。
+欧姆定律：V = I × R。
+
+## 第二章 基尔霍夫定律
+
+基尔霍夫电流定律（KCL）：任一节点，流入电流之和等于流出电流之和。
+基尔霍夫电压定律（KVL）：任一回路，电压降之和等于电压升之和。
+
+## 第三章 节点电压法
+
+节点电压法：选取参考节点，其余节点电位为未知量，列 KCL 方程求解。
+
+## 第四章 习题
+
+1. 已知 V=10V，R=5Ω，求电流 I。（选择题）
+   A. 0.5A  B. 2A  C. 5A  D. 50A
+   答案：B（解析：I = V/R = 10/5 = 2A）
+"""
 
 
-def _make_demo_pdf(path: Path) -> None:
-    """用 PyMuPDF 生成一份演示 PDF（电路理论讲义，内容为虚构教学示例）。"""
+def ensure_pdf() -> Path:
+    if DEMO_PDF.exists():
+        return DEMO_PDF
     import pymupdf
+
     doc = pymupdf.open()
-    pages_text = [
-        ("电路理论基础讲义（演示资料）\n\n"
-         "本讲义为 StudySystem 演示数据，内容为虚构教学示例，不代表真实课程资料。\n\n"
-         "第一章 电路的基本概念\n\n"
-         "电路由电源、电阻、电容、电感等元件组成。电路中最基本的物理量是电压、电流和电阻。\n"
-         "电压用 V 表示，单位伏特(V)；电流用 I 表示，单位安培(A)；电阻用 R 表示，单位欧姆(Ω)。"),
-        ("第二章 欧姆定律\n\n"
-         "欧姆定律：V = I × R\n\n"
-         "即电阻两端电压等于通过它的电流与电阻的乘积。\n"
-         "变形式：I = V / R，R = V / I。\n\n"
-         "例1：已知 R = 10Ω，I = 0.5A，求电压 V。\n解：V = I×R = 0.5×10 = 5V。"),
-        ("第三章 基尔霍夫定律\n\n"
-         "基尔霍夫电流定律(KCL)：任一节点，流入电流之和 = 流出电流之和。\n"
-         "基尔霍夫电压定律(KVL)：任一回路，电压降之和 = 电源电压之和。\n\n"
-         "这两个定律是电路分析的基础，与欧姆定律配合使用可分析复杂电路。"),
-        ("第四章 节点电压法\n\n"
-         "节点电压法：选取节点电位为未知量，对独立节点列 KCL 方程求解。\n"
-         "前提：掌握欧姆定律与基尔霍夫定律。\n\n"
-         "例2：两节点电路，已知各支路电阻与电流源，求节点电压。\n解：对节点1列 KCL：V1/R1 + V1/R2 = Is。"),
-        ("第五章 练习题（演示）\n\n"
-         "1. 某电阻两端电压为 12V，电阻为 4Ω，求通过电阻的电流。\n"
-         "答案：I = V/R = 12/4 = 3A。\n\n"
-         "2. 某节点有三个支路，流入电流分别为 2A、3A、-1A，求流出电流。\n"
-         "答案：流出 = 2+3-1 = 4A。\n\n"
-         "3. 用节点电压法分析含两个独立节点的电路，需要列几个 KCL 方程？\n"
-         "答案：2 个。"),
+    pages = [
+        "电路基础讲义\n第一章 电路基本物理量\n电压是两点之间的电位差，单位伏特V。\n电流是单位时间通过导体横截面的电荷量，单位安培A。\n电阻是导体对电流的阻碍作用，单位欧姆。",
+        "第二章 基尔霍夫定律\nKCL：任一节点，流入电流之和等于流出电流之和。\nKVL：任一回路，电压降之和等于电压升之和。",
+        "第三章 节点电压法\n节点电压法：选取参考节点，其余节点电位为未知量，列KCL方程求解。",
     ]
-    for text in pages_text:
+    for text in pages:
         page = doc.new_page()
+        # PyMuPDF 内置中文字体名为 china-s
         page.insert_text((72, 72), text, fontsize=11, fontname="china-s")
-    doc.save(path)
+    doc.save(DEMO_PDF)
     doc.close()
+    return DEMO_PDF
+
+
+def ensure_md() -> Path:
+    if not DEMO_MD.exists():
+        DEMO_MD.write_text(DEMO_MD_TEXT, encoding="utf-8")
+    return DEMO_MD
 
 
 def main() -> None:
-    init_db()
-    courses = ds.list_courses()
-    existing = next((c for c in courses if c["name"] == "电路理论（演示）"), None)
-    if existing:
-        cid = existing["id"]
-        print(f"课程已存在: {cid}")
-    else:
-        cid = ds.create_course("电路理论（演示）",
-                               "演示课程：所有数据均为 demo 构造，非真实课程资料")["id"]
-        print(f"创建课程: {cid}")
+    init_db()  # 应用迁移（doc_type/parent_id/score、删旧表）
+    course = next((c for c in ds.list_courses() if c["name"] == COURSE_NAME), None)
+    if not course:
+        course = ds.create_course(COURSE_NAME)
+    course_id = course["id"]
+    print(f"课程: {course_id}")
 
-    # ---- 示例资料 ----
-    raw_dir = Path("courses/demo_course/raw")
-    raw_dir.mkdir(parents=True, exist_ok=True)
-    pdf_path = raw_dir / "电路理论基础讲义_demo.pdf"
-    _make_demo_pdf(pdf_path)
-
-    docs = ds.list_documents(cid)
-    doc = next((d for d in docs if d["filename"] == pdf_path.name), None)
-    if not doc:
-        doc = ds.import_document(str(pdf_path.resolve()), cid,
-                                 title="电路理论基础讲义（demo）")
-    if doc["status"] != "parsed":
-        ds.parse_document(doc["id"])
-    rs.index_document(doc["id"])
-    print(f"资料: {doc['id']} {doc['filename']}")
-
-    # ---- 知识点（5个，demo标记）----
-    concepts_spec = [
-        ("电路基本物理量", "电压、电流、电阻及其单位", "电路分析的最基础物理量定义", 2),
-        ("欧姆定律", "V = I × R", "欧姆定律及其变形式 I=V/R, R=V/I", 2),
-        ("基尔霍夫定律", "KCL 与 KVL", "节点电流定律与回路电压定律", 3),
-        ("节点电压法", "以节点电位为未知量列 KCL 方程", "复杂电路的系统分析方法", 4),
-        ("戴维南定理", "任一线性单口网络可等效为电压源串联电阻", "电路等效化简定理", 4),
-    ]
-    con = {}
-    for name, aliases, definition, diff in concepts_spec:
-        found = next((c for c in ks.list_concepts(cid)["concepts"] if c["name"] == name), None)
-        if found:
-            con[name] = found
+    # 导入并解析两个文档
+    for path, title in ((ensure_pdf(), "电路基础讲义.pdf"), (ensure_md(), "电路基础讲义.md")):
+        existing = [d for d in ds.list_documents(course_id) if d["title"] == title]
+        if existing:
+            doc = existing[0]
+            print(f"文档已存在: {title} ({doc['id']})")
         else:
-            con[name] = ks.create_concept(
-                cid, name, aliases=[aliases], definition=definition,
-                explanation=f"【demo】{definition}", difficulty=diff,
-                status="approved", source_type="manual")
-            print(f"知识点: {name} -> {con[name]['id']}")
+            doc = ds.import_document(str(path), course_id, title=title)
+            print(f"导入文档: {title} ({doc['id']})")
+        try:
+            result = ds.parse_document(doc["id"])
+            print(f"  解析: {result['status']} chunks={result.get('chunks')}")
+        except Exception as exc:  # noqa: BLE001
+            print(f"  解析失败: {exc}")
+        rs.index_document(doc["id"])
 
-    # ---- 前置关系（3条）----
-    prereqs = [
-        ("欧姆定律", "电路基本物理量", True),
-        ("基尔霍夫定律", "欧姆定律", True),
-        ("节点电压法", "基尔霍夫定律", True),
-    ]
-    for child, parent, required in prereqs:
-        ks.add_prerequisite(cid, con[child]["id"], con[parent]["id"], required)
-    print("前置关系: 3 条")
+    # 已有知识点：按名称查重
+    existing_names = {c["name"] for c in gs.list_concepts(course_id)["concepts"]}
+    parent_ids: dict[str, str] = {}
+    for name, definition, parent in [
+        ("电路基本物理量", "电压、电流、电阻及其单位与关系", None),
+        ("基尔霍夫定律", "KCL 与 KVL", None),
+        ("欧姆定律", "V = I × R", "电路基本物理量"),
+        ("节点电压法", "以节点电位为未知量的电路分析方法", None),
+    ]:
+        if name in existing_names:
+            print(f"知识点已存在: {name}")
+            continue
+        pid = parent_ids.get(parent) if parent else None
+        c = gs.create_concept(course_id, name, definition=definition,
+                              status="approved", parent_id=pid)
+        parent_ids[name] = c["id"]
+        print(f"知识点: {name}")
 
-    # ---- 题目（5道，demo标记）----
-    questions_spec = [
-        ("某电阻两端电压为 12V，电阻为 4Ω，求通过电阻的电流。",
-         ["A. 3A", "B. 4A", "C. 48A", "D. 0.33A"], "A", "2024", "欧姆定律"),
-        ("某节点有三个支路，流入电流分别为 2A、3A、-1A，求流出电流之和。",
-         ["A. 4A", "B. 6A", "C. 0A", "D. -4A"], "A", "2023", "基尔霍夫定律"),
-        ("用节点电压法分析含两个独立节点的电路，需要列几个 KCL 方程？",
-         ["A. 1 个", "B. 2 个", "C. 3 个", "D. 4 个"], "B", "2024", "节点电压法"),
-        ("已知 V=10V，I=2A，求电阻 R。", ["A. 5Ω", "B. 12Ω", "C. 0.2Ω", "D. 20Ω"],
-         "A", "2022", "欧姆定律"),
-        ("关于基尔霍夫电压定律，下列说法正确的是？",
-         ["A. 适用于任何电路", "B. 只适用于直流电路", "C. 只适用于单回路", "D. 需要知道元件参数"],
-         "A", "2023", "基尔霍夫定律"),
-    ]
-    for stem, opts, ans, year, cname in questions_spec:
-        exists = next((q for q in ks.list_questions(cid)["questions"] if q["stem"] == stem), None)
-        if exists:
-            q = exists
-        else:
-            q = ks.create_question(
-                cid, stem, qtype="choice", options=opts, answer=ans,
-                explanation=f"【demo】演示题，非真实考题。答案依据：{cname}。",
-                year=year, source_document_id=doc["id"], status="approved")
-        ks.link_question_concept(q["id"], con[cname]["id"])
-    print("题目: 5 道，已关联知识点")
+    # 前置关系：欧姆定律 依赖 电路基本物理量
+    if "欧姆定律" in parent_ids:
+        try:
+            gs.add_relation(course_id, "concept", parent_ids["欧姆定律"],
+                            "concept", parent_ids.get("电路基本物理量", ""),
+                            "prerequisite_required")
+            print("关系: 欧姆定律 <- 电路基本物理量 (prerequisite_required)")
+        except ValueError:
+            pass  # 已存在或数据未齐
 
-    # ---- 来源证据（demo 溯源示例）----
-    from core.services import rag_service
-    for name in ("欧姆定律", "基尔霍夫定律", "节点电压法"):
-        hits = rag_service.search_keyword(name, course_id=cid, top_k=1)["results"]
-        if hits:
-            rag_service.add_evidence(
-                cid, "concept", con[name]["id"], doc["id"],
-                hits[0]["page_number"], hits[0]["content"][:300], hits[0]["chunk_id"])
-    print("证据: 已写入 demo 溯源记录")
+    # 已有题目：按题干查重
+    existing_stems = {q["stem"] for q in gs.list_questions(course_id)["questions"]}
+    if "已知 V=10V，R=5Ω，求电流 I" not in existing_stems:
+        q = gs.create_question(
+            course_id,
+            stem="已知 V=10V，R=5Ω，求电流 I",
+            qtype="choice",
+            options=["A. 0.5A", "B. 2A", "C. 5A", "D. 50A"],
+            answer="B。I = V/R = 10/5 = 2A",
+            year=2024,
+        )
+        if "欧姆定律" in parent_ids:
+            gs.link_question_concept(q["id"], parent_ids["欧姆定律"])
+        gs.approve_question(q["id"])
+        print(f"题目: {q['id']}")
 
-    print("\n=== 演示数据就绪 ===")
-    print(f"course_id = {cid}")
-    print(f"document_id = {doc['id']}")
-    for name, c in con.items():
-        print(f"  {name}: {c['id']}")
+    # 证据
+    try:
+        concepts = gs.list_concepts(course_id)["concepts"]
+        ohm = next(c for c in concepts if c["name"] == "欧姆定律")
+        docs = ds.list_documents(course_id)
+        rs.add_evidence("concept", ohm["id"], "supports",
+                        document_id=docs[0]["id"], course_id=course_id,
+                        page_number=1,
+                        snippet="欧姆定律：V = I × R")
+        print("证据: 欧姆定律 -> 讲义第1页")
+    except Exception as exc:  # noqa: BLE001
+        print(f"证据写入跳过: {exc}")
+
+    print("\n完成。启动调试台：streamlit run ui/app.py")
 
 
 if __name__ == "__main__":

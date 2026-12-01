@@ -13,11 +13,9 @@ sys.path.insert(0, str(ROOT))
 def data_home(tmp_path_factory):
     d = tmp_path_factory.mktemp("studysystem_test")
     os.environ["STUDYSYSTEM_HOME"] = str(d)
-    # config 在首次 import 时读取环境变量，确保在导入 core 前设置
     for mod in list(sys.modules):
         if mod.startswith("core"):
             del sys.modules[mod]
-    from core import config  # noqa: F401  触发一次性配置
     from core.database import init_db
     init_db()
     return d
@@ -25,10 +23,9 @@ def data_home(tmp_path_factory):
 
 @pytest.fixture()
 def services(data_home):
-    from core.services import document_service, knowledge_service, learning_service, rag_service
+    from core.services import document_service, graph_service, rag_service
     return {
         "doc": document_service,
-        "kn": knowledge_service,
-        "lr": learning_service,
+        "graph": graph_service,
         "rag": rag_service,
     }

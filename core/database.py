@@ -46,14 +46,15 @@ def _raw_connection() -> sqlite3.Connection:
 
 
 def init_db() -> None:
-    """建表 + FTS5 虚拟表。幂等。"""
+    """建表 + 迁移 + FTS5 虚拟表。幂等；绝不清空已有索引。"""
+    from .migrations import run_migrations
     engine = get_engine()
     Base.metadata.create_all(engine)
     conn = _raw_connection()
     try:
+        run_migrations(conn)
         # trigram 分词器：对中文按三元组索引，支持子串检索（unicode61 不切分中文）
-        conn.execute("DROP TABLE IF EXISTS chunks_fts")
-        conn.execute("DROP TABLE IF EXISTS questions_fts")
+        # 只建不删：分词器变更需显式调用 rag_service.rebuild_fts()
         conn.execute(
             """CREATE VIRTUAL TABLE IF NOT EXISTS chunks_fts
                USING fts5(chunk_id UNINDEXED, content, tokenize='trigram')"""

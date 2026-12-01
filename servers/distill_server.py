@@ -1,4 +1,4 @@
-"""study-distill MCP Server：资料导入、解析与结构化蒸馏。
+"""study-distill MCP Server：课程、文档类型、导入、解析、顺序读全文。
 
 启动: python servers/distill_server.py  (stdio)
 """
@@ -32,7 +32,7 @@ def _err(e: Exception) -> str:
 
 @mcp.tool()
 def create_course(name: str, description: str = "") -> str:
-    """创建课程，返回课程ID。所有资料/知识点/题目都归属于某个课程。"""
+    """创建课程。所有文档/知识点/题目都归属于某门课程（科目隔离的边界）。"""
     try:
         return _ok(ds.create_course(name, description))
     except Exception as e:
@@ -49,27 +49,29 @@ def list_courses() -> str:
 
 
 @mcp.tool()
-def import_document(course_id: str, file_path: str, title: str = "") -> str:
-    """导入课程资料文件(PDF/PPTX/DOCX/TXT/MD/图片)。文件会复制到课程raw目录，原始文件不被修改。
-    file_path 为服务器可访问的本地路径。"""
+def import_document(file_path: str, course_id: str, title: str = "",
+                    doc_type: str = "other") -> str:
+    """导入资料文件。doc_type 必须是 courseware(课件)/exam(真题)/answer(答案)/other。
+    课件与真题必须分开导入——跨科目/跨类型匹配无效。原始文件只读复制，不修改。"""
     try:
-        return _ok(ds.import_document(file_path, course_id, title))
+        return _ok(ds.import_document(file_path, course_id, title, doc_type))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
-def list_documents(course_id: str = "") -> str:
-    """列出已导入文档及解析状态。"""
+def list_documents(course_id: str = "", doc_type: str = "") -> str:
+    """列出文档，可按 course_id / doc_type 过滤。"""
     try:
-        return _ok(ds.list_documents(course_id))
+        return _ok(ds.list_documents(course_id, doc_type))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
 def parse_document(document_id: str) -> str:
-    """解析文档(PDF/PPTX/DOCX/TXT)，生成带页码的文本分块并写入FTS索引。"""
+    """解析文档(PDF/PPTX/DOCX/TXT/MD)为带页码分块。幂等，可重复调用。
+    旧版 .ppt (OLE) 不支持，需先转 .pptx。"""
     try:
         return _ok(ds.parse_document(document_id))
     except Exception as e:
@@ -77,17 +79,8 @@ def parse_document(document_id: str) -> str:
 
 
 @mcp.tool()
-def parse_image(image_path: str, course_id: str, title: str = "") -> str:
-    """处理图片资料。若OCR依赖未安装，返回明确的扩展点提示。"""
-    try:
-        return _ok(ds.parse_image(image_path, course_id, title))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
 def get_parse_status(document_id: str) -> str:
-    """查询文档解析状态、页数与分块数。"""
+    """查询文档解析状态、页数、分块数。"""
     try:
         return _ok(ds.get_parse_status(document_id))
     except Exception as e:
@@ -95,82 +88,11 @@ def get_parse_status(document_id: str) -> str:
 
 
 @mcp.tool()
-def get_document_structure(document_id: str) -> str:
-    """获取文档结构：分块列表、页码、标题与预览。"""
+def get_document_structure(document_id: str, full_text: bool = False) -> str:
+    """获取文档结构（分块索引/页码/标题）。full_text=true 返回全部分块全文，
+    供 Agent 顺序通读原文。"""
     try:
-        return _ok(ds.get_document_structure(document_id))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def extract_concepts(document_id: str) -> str:
-    """从文档提取知识点草稿(规则化)。生成status=draft的知识点，需人工或Agent审核后批准。"""
-    try:
-        return _ok(ds.extract_concepts(document_id))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def extract_formulas(document_id: str) -> str:
-    """提取公式/含等式表达式行，输出到课程distilled目录并返回列表。"""
-    try:
-        return _ok(ds.extract_formulas(document_id))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def extract_examples(document_id: str) -> str:
-    """提取例题片段(含'例/示例'标记)。"""
-    try:
-        return _ok(ds.extract_examples(document_id))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def extract_questions(document_id: str) -> str:
-    """提取真题/习题草稿，写入题库(status=draft)。"""
-    try:
-        return _ok(ds.extract_questions(document_id))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def extract_answers(document_id: str) -> str:
-    """提取答案/解析块，尽力关联到最近的题目草稿。"""
-    try:
-        return _ok(ds.extract_answers(document_id))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def validate_concepts(items_json: str) -> str:
-    """校验知识点数据(JSON数组)。返回问题清单。"""
-    try:
-        return _ok(ds.validate_concepts(json.loads(items_json)))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def validate_questions(items_json: str) -> str:
-    """校验题目数据(JSON数组)。返回问题清单。"""
-    try:
-        return _ok(ds.validate_questions(json.loads(items_json)))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def list_jobs(limit: int = 20) -> str:
-    """列出最近的解析/导入任务状态。"""
-    try:
-        return _ok(ds.list_jobs(limit))
+        return _ok(ds.get_document_structure(document_id, full_text))
     except Exception as e:
         return _err(e)
 

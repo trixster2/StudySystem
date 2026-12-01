@@ -1,4 +1,4 @@
-"""study-rag MCP Server：资料索引、检索与来源溯源。
+"""study-rag MCP Server：索引、检索、顺序读全文、证据溯源。
 
 启动: python servers/rag_server.py  (stdio)
 """
@@ -14,7 +14,8 @@ from mcp.server.fastmcp import FastMCP
 
 from core import config
 from core.database import init_db
-from core.services import rag_service, document_service
+from core.services import document_service as ds
+from core.services import rag_service as rs
 
 init_db()
 config.ensure_dirs()
@@ -32,85 +33,69 @@ def _err(e: Exception) -> str:
 
 @mcp.tool()
 def index_document(document_id: str) -> str:
-    """把文档全部分块写入FTS5索引（幂等重建）。"""
+    """把文档全部分块写入 FTS5 索引（幂等重建）。"""
     try:
-        return _ok(rag_service.index_document(document_id))
+        return _ok(rs.index_document(document_id))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
-def search_keyword(query: str, course_id: str = "", top_k: int = 10,
-                   document_id: str = "") -> str:
-    """FTS5全文检索，返回文件名/页码/内容片段/chunk_id。"""
+def rebuild_fts() -> str:
+    """显式重建全部 FTS 索引（分词器变更等场景）。正常启动不会清索引。"""
     try:
-        return _ok(rag_service.search_keyword(query, course_id, top_k, document_id))
+        return _ok(rs.rebuild_fts())
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
-def search_hybrid(query: str, course_id: str = "", top_k: int = 10,
-                  document_id: str = "") -> str:
-    """混合检索(FTS5+关键词LIKE融合)。"""
+def search_chunks(query: str, course_id: str = "", doc_type: str = "",
+                  document_id: str = "", top_k: int = 10) -> str:
+    """检索分块。返回 chunk_id/document_id/filename/doc_type/page_number/
+    heading/content/score。course_id/doc_type/document_id 过滤全部生效。
+    score 语义见 mode 字段（fts5_trigram=-bm25 / like_fallback=命中次数）。"""
     try:
-        return _ok(rag_service.search_hybrid(query, course_id, top_k, document_id))
+        return _ok(rs.search_chunks(query, course_id, doc_type, document_id, top_k))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
-def retrieve_chunks(document_id: str, top_k: int = 20) -> str:
-    """取文档全部/前N个分块。"""
+def get_chunks(document_id: str, offset: int = 0, limit: int = 50) -> str:
+    """按 chunk_index 升序分页读取文档全文分块（Agent 蒸馏主读接口）。"""
     try:
-        return _ok(rag_service.retrieve_chunks(document_id, top_k))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def get_adjacent_chunks(document_id: str, chunk_index: int, window: int = 1) -> str:
-    """取指定分块前后window个分块的上下文。"""
-    try:
-        return _ok(rag_service.get_adjacent_chunks(document_id, chunk_index, window))
-    except Exception as e:
-        return _err(e)
-
-
-@mcp.tool()
-def retrieve_document_context(document_id: str, query: str = "",
-                              window: int = 1, top_k: int = 5) -> str:
-    """文档内检索：返回与query最相关分块及其前后文。"""
-    try:
-        return _ok(rag_service.retrieve_document_context(document_id, query, window, top_k))
+        return _ok(rs.get_chunks(document_id, offset, limit))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
 def trace_evidence(subject_type: str, subject_id: str) -> str:
-    """来源溯源：查询知识点/题目关联的原始资料证据(文件、页码、片段)。"""
+    """来源溯源：查询知识点/题目/例题关联的原始证据（文件、页码、片段）。"""
     try:
-        return _ok(rag_service.trace_evidence(subject_type, subject_id))
+        return _ok(rs.trace_evidence(subject_type, subject_id))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
-def search_similar_questions(question_id: str = "", stem: str = "",
-                             course_id: str = "", top_k: int = 10) -> str:
-    """相似题检索(文本Jaccard相似度，算法评分非正确率)。"""
+def add_evidence(course_id: str, subject_type: str, subject_id: str,
+                 document_id: str, page_number: int, snippet: str,
+                 chunk_id: str = "") -> str:
+    """写入来源证据。subject/document 必须存在；chunk_id 须属于该文档。"""
     try:
-        return _ok(rag_service.search_similar_questions(question_id, stem, course_id, top_k))
+        return _ok(rs.add_evidence(course_id, subject_type, subject_id,
+                                   document_id, page_number, snippet, chunk_id))
     except Exception as e:
         return _err(e)
 
 
 @mcp.tool()
-def list_documents(course_id: str = "") -> str:
-    """列出文档(供检索前定位document_id)。"""
+def list_documents(course_id: str = "", doc_type: str = "") -> str:
+    """列出文档（供检索前定位 document_id）。"""
     try:
-        return _ok(document_service.list_documents(course_id))
+        return _ok(ds.list_documents(course_id, doc_type))
     except Exception as e:
         return _err(e)
 
