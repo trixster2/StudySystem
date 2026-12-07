@@ -1,0 +1,150 @@
+{
+  "document_id": "doc_5cbed91354c41b9e",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n     8-10 \n     8-17 \n      \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的平均功率 \n 平均功率的两种计算方法 \n1:\n2:\ncos\nRk\nP\nP\nP\nUI\n\n\n\n\nN0 \n. \n. \n+ \n_ \ni \nu \n对无源二端网络N0： \nu\ni\n\n\n\n\n\n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的无功功率 \n 无功功率的两种计算方法 \n2\n1:\n(\n)\n2:\nsin\nXk\nk\nLk\nCk\nQ\nQ\nI\nX\nX\nQ\nUI\n\n\n\n\n\n\n\nN0 \n. \n. \n+ \n_ \ni \nu \n对无源二端网络N0： \nu\ni\n\n\n\n\n\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n 例：图示电路为测量线圈参数常用的实验线路，已知电\n源频率为50Hz，电压表读数为100V，电流表读数为5A，\n功率表读数为400W，试计算线圈电阻和电感。 \n16\nR \n\n12\n0.038 H\n2\n50\nL\n\n\n\n\nu \n+ \n_ \nR \nL \n. \nV \nA \nW \n* \n* \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n 例：已知Z=2+j2Ω, IR =5A, IL=3A, IC =8A, 且总平均功率 \n     P=200W, 求R, U  \n+ \n_ \nU\n. \n. \njXL \nR \nI\nR\nI\nL\nI\nZ \njXC \nC\nI\n 解：令 \n5 0 A\nR\nI\n\n  则 \n3\n90 A,\n8 90 A\nL\nC\nI\nI\n\n\n5 2 45 A\nR\nL\nC\nI\nI\nI\nI\n\n\n\n\n\n\n2\n2\nRe\nR\nP\nZ I\nRI\n\n\n(2\nj2)5 2 45\n4 5 0\n20\nj20V\n20 2 45 V\nR\nU\nZ I\nR I\n\n\n\n\n\n\n\n\n\n\n\n\n20 2V\nU \n则 \n\n2\n2\nRe\n4\nR\nP\nZ I\nR\nI\n\n\n\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n10 ,\n6 ,\n17.9\n26.6 V\nC\nR\nX\nU\n\n\n\n\n\n 例：已知                   , R1 =5Ω, XL =5Ω，电路消耗的平均 \n     功率P = 40W,  消耗的无功功率Q = -40Var。试求电阻R、 \n     容抗XC和电压U。 \n1\n2 0 A\nI \n. \n+ \n_ \nU\n. \n. \nR \n1I\nR1 \nj\nL\nX\njXC \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的功率因数 \n 功率因数及其提高 \n90\n90 , cos\n0\n\n\n\n\n\n\ncos\n 当正弦稳态一端口电路内部不含独立源时，      用λ表示， \n    称为该一端口电路的功率因数。 \ncos\nP\nUI\n\n\n\n\n  工业生产中很多设备都是感性负载，感性负载的P、U一定 \n    时，λ越小，由电网输送给此负载的电流就越大。这样一 \n    方面要占用较多的电网容量，又会在发电机和输电线上引 \n   起较大的功率损耗和电压降。所以需要提高λ的值。  \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n知识点回顾 \n2\n2\nS\nUI\nP\nQ\n\n\n\n  有功功率/平均功率（W）： \n  无功功率（var）： \n  视在功率（VA）： \n——反映供电电源所提供的容量 \ncos\nP\nUI\n\n\nsin\nQ\nUI\n\n\nN0 \nU\n+ \n_ \nI\n+ \n_ \nR \nL \nU\nI\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ \nR \nL \nW \n* \n* \nU\nI\ncos\nP\nUI\n\n\ncos\nP\nUI\n\n\n\n\n 功率因数： \nZ\nu\ni\n\n\n\n\n\n\n\n[0,1\n[ 90 ,90 ]\ncos\n]\n\n\n\n\n\n\n\n0\n1\n\n\n\n\n\n  功率因数的取值范围： \n2\nP\nRI\n\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n常见负载的功率因数 \n纯电阻电路 \n纯电感/电容电路 \n电动机  空载 \n                满载 \n日光灯  \n（R-L-C串联电路） \n1\n\n(\n0 )\n\n0\n\n(\n90 / 90 )\n\n\n\n0.5 ~ 0.6\n\n(\n0 )\n\n0.2 ~ 0.3\n\n0.7 ~ 0.9\n\n(\n0 )\n\n空 调    定频 \n              变频 \n0.7 ~ 0.85\n\n0.97 ~ 0.99\n\n(\n0 )\n\n自动调节功率因数 \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n如何提高功率因数？ \n  提高功率因数的原则： \n        必须保证原负载的工作\n状态不变。即：加至负载上\n的电压U 和整个电路的有功\n功率P 不变。 \n提高功率因数的方法: \n并联电容 \nC \nL \nR \n+ \n_ \nU\nI\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n   例：在f =50Hz, U=220V的交流电源上，接有一感性负载， \n   其消耗的有功功率P1=780W, 其功率因数                   。 \n   (1)求：支路电流I1；  \n1\ncos\n0.7\n\n220 0 V\nU \n\n令                       ， 则 \n1\n5.06\n45.6 A\nI \n\n解: \n1\n1\n1\n780\n5.06A\ncos\n220 0.7\nP\nI\nU\n\n\n\n\n\nj\nj2π\nj2.4A\nC\nI\nCU\nfCU\n\n\n\n\n3.7A,\nI\n\n\ncos\ncos19.0\n0.95\n\n\n1\n3.7\n19.0 A\nC\nI\nI\nI\n\n\n\n\n如何提高功率因数？ \n+ \n_ \nU\njXL \n1I\nR \nI\nC\nI\n35μF\n35μF\n                                 (2)若在感性负载两端并联一组电容器， \n其等值电容为         ，求端口电流 I 及总功率因数         。  \ncos\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ \nU\njXL \n1I\nR \nI\nC\nI\n35μF\n+ \n_ \nU\njXL \n1I\nR \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n并联电容作用：减小无功功率，提高功率因数。 \nU\n1I\nC\nI\nI\n\n1\n\n 情况1：欠补偿 \n呈感性 \n功率因数提高的工程实现 \n实际工程中，一般将功率因数提高到0.90~0.98。 \n+ \n_ \nU\njXL \n1I\nR \nI\nC\nI\n感性负载 \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nU\n1I\nCI\nI\n1\n\n功率因数提高的工程实现 \n 情况2：完全补偿 \n1、负载的功率因数是变化的，难以完全补偿； \n2、电路发生谐振，产生大电流，容易导致电容器烧毁； \n呈电阻性 \n3、电容器利用率下降，闲置设备折旧成本增加。 \n感性负载 \n+ \n_ \nU\njXL \n1I\nR \nI\nC\nI\nC\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nU\n1I\nCI\nI\n1\n\n\n功率因数提高的工程实现 \n 情况3：过补偿 \n呈电容性 \n1、所需电容容量更大，经济上不合算； \n2、供电部门不允许，过补偿会罚款； \n3、相比于欠补偿，发生谐振的风险显著增加。 \nCI\n感性负载 \n+ \n_ \nU\njXL \n1I\nR \nI\nC\nI\nC\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的功率因数 \n1\n1\n1\n1\n1\nsin\nsin\nsin\nsin\n(\n)\ncos\ncos\nC\nP\nP\nP\nI\nI\nI\ntg\ntg\nCU\nU\nU\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  给定P、        , 要求将          提高到         ，求C = ? \ncos\n1\ncos\n1\ncos\n1\n2 (\n)\nP\nC\ntg\ntg\nU\n\n\n\n\n\n\nU\n1I\n1\n1\nsin\nI\n\nC\nI\nI\nCI\n\n1\n\nsin\nI\n\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的复功率 \n 复 功 率 \nN0 \n. \n. \n+ \n_ \nU\nI\n   设 \n,\nu\ni\nU\nU\nI\nI\n\n\n\n\n\n, 且 \ni\nI\nI\n\n\n\n则： \n(\n)\nu\ni\nu\ni\nS\nU I\nU\nI\nUI\nUI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nV\nj\n(\n)\nA\nP\nQ\n\n\n注：1、复功率不代表正弦量，故不用相量表示 \n        2、本身无意义，仅为计算方便引出 \n        3、单位和S一致 \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的复功率 \n_\n2\n2\n(\nj )\nS\nU I\nZ I I\nZI\nR\nX I\n\n\n\n\n\n\n\n\n2\n2\nRe\nP\nRI\nZ\nI\n\n\n\n\n\n2\n2\nIm\nQ\nXI\nZ\nI\n\n\n\n_\n2\n(\n)\n(\nj )\nS\nU I\nU Y U\nY U U\nG\nB U\n\n\n\n\n\n\n\n\n\n2\n2\n,\nP\nGU\nQ\nBU\n\n\nN0 \n. \n. \n+ \n_ \nU\nI\nN0中不含独立源： \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的功率守恒 \n 功 率 守 恒 情 况 \n2\n2\n(\n)\nk\nk\nk\nLk\nCk\nk\nQ\nQ\nX I\nX\nX\nI\n\n\n\n\n\n\n\n  无功功率守恒： \n( )\n( )\nk\np t\np t\n\n  瞬时功率守恒:  \n2\nk\nk\nk\nP\nP\nR I\n\n\n\n\n  平均功率守恒: \n  复功率守恒: \n(\nj\n)\nj\nk\nk\nk\nk\nk\nS\nS\nP\nQ\nP\nQ\n\n\n\n\n\n\n\n\n\nk\nS\nS\n\n  视在功率不守恒: \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦稳态电路的功率守恒 \n 需要利用相量图分析的几种情况 \n  3.求某个响应的极值。 \n  2. 构成相量三角形的响应有效值已知 \n         或构成特殊三角形； \n  1. 相量之间存在超前或滞后的相位关系； \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n0.318μF\nC \n22sin(100π\n45 )mA\ni\nt\n\n\n220sin(100π\n45 )V\nC\nu\nt\n\n\n 8-2：一个RC串联电路接到                              的电源上，\n若R=10kΩ，在电压、电流参考方向关联的条件下，uR超前u   \n      。求电容C之值，写出电路中电流和电容元件上的电压的\n瞬时值表达式。 \n311sin100\nV\nu\nt\n\n\n45\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题4 \n2\n 例：已知IC =2A, IR=     A, XL =100Ω, 且   与   同相，求U \nC\nI\nU\n+ \n_ \nU\n. \n. \n. \n. \njXL \nR \nC\nI\nR\nI\nL\nI\nR\nU\n+ \n_ \njXC \nC\nU\n+ \n_ \n 混联电路参考相量的选择： \n  选择离端口最远支路电压或电流（单个元件优先、 \n \n    其中又以电阻优先） \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题4 \n2\n 例：已知IC =2A, IR=     A, XL =100Ω, 且   与   同相，求U \nC\nI\nU\n+ \n_ \nU\n. \n. \n. \n. \njXL \nR \nC\nI\nR\nI\nL\nI\nR\nU\n+ \n_ \njXC \nC\nU\n+ \n_ \n2\n2\nj\nA,\n2\nj\nj\n100\n100\nR\nL\nC\nR\nL\nL\nU\nR\nR\nI\nI\nI\nI\nX\n\n\n\n\n\n\n2\n2\n2\n2\n( 2)\n(\n)\n100\n100\nR\nR\n\n\n\n\n\n100 2 0 V,\nj 2A,\n2\n45 A\nL\nC\nR\nL\nR\nU\nI\nI\nI\nI\n\n\n\n\n\n\n\n 解1：相量法： \n  则 \n2 0 V\nR\nU\nR\n\n\n2 0 A\nR\nI\n\n\n令 \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题4 \neq\nj\nj\nj\nL\nC\nL\nC\nR\nX\nU\nZ\nX\nR\nX\nI\n\n\n\n\n\neq\nIm\n0\n50\n0\n50\nC\nC\nZ\nX\nX\n\n\n\n\n\n\n\n\n\n\n\n\nj\nj50 2\n45\n100 2\n50 2\nj50 2\n100\n45 V\nC\nR\nC\nU\nX I\nU\n\n\n\n\n\n\n\n\n\nj\n50\nj50\nC\nC\nU\nX\nI\n\n\n\n因    与    同相： \nU\nC\nI\n100V\nU \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题4 \n 注意：当一个纯电阻与一个纯电抗并联，且阻抗值\n相 \n    等，即R = |X|，则其并联等效阻抗为实部、虚部各取 \n    一半，阻抗性质不变 \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题4 \n  解2：相量图法 \nR\nI\nL\nI\nC\nI\n\nC\nU\nC\nU\nU\nR\nL\nU\nU\n\n由电流三角形： \n2\n2\n2A,\n100 2V\nL\nC\nR\nR\nL\nL\nL\nI\nI\nI\nU\nU\nX I\n\n\n\n\n\n\n1\n45\nL\nR\nI\ntg\nI\n\n\n\n\n, 由电压三角形： \ncos\n100V\nR\nU\nU\n\n\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n 例：已知U=100V, P =86.6W, I = I1 = I2, 求R, XL , XC  \n+ \n_ \nU\n. \n. \nR \nI\n1I\njXC \n2I\njXL \n作出电路的相量图， \n可见电流相量图为等边三角形  \nU\n2I\nI\n1I\n60\n30\n1A\ncos\ncos( 30 )\nP\nP\nI\nU\nU\n\n\n\n\n\n则： \n1\n2\n1A\nI\nI\nI\n\n\n\n2\n100\nC\nU\nX\nI\n\n\n\n2\n1\n86.6\nP\nR\nI\n\n\n\n50\nL\nX \n\n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    正弦稳态电路分析. \n  最大平均功率传输. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

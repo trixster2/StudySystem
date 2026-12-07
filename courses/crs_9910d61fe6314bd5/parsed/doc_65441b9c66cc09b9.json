@@ -1,0 +1,245 @@
+{
+  "document_id": "doc_65441b9c66cc09b9",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n     7-6 \n     7-7 \n \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.1 正弦量 \n 正弦量的表达式 \n 函数表示法: \nm\n( )\ncos(\n)\nf t\nF\nt\n\n\n\n\n   Fm , ω (或f、T), Ψ：正弦量的三要素.  \nf \n0 \nFm \nt\n\n2π\n( )\n2\ncos(\n)\nf t\nF\nt\n\n\n\n\n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.1 正弦量 \n0 \nu(t), i(t) \nωt \ni\n\nu\n\n0 \nu(t), i(t) \nωt \ni\n\nu\n\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n\n7.3 相量法的基本概念 \n 复 数 \nj\nA\na\nb\n\n\n— 代数表示 \n— 几何表示 \n0 \n+1 \n+j \nA\n. \na \nb \nA\n\n|A| \n— 向量表示 \n2\n2\n|\n|\nA\na\nb\n\n\ntan\nb\na\n\nj\n1\n\n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \nj\nA\na\nb\n\n\n\n0 \n+1 \n+j \nA\n. \na \nb \nA\n\n|A| \nj\n|\n|\nA\nA e \n\n— 指数表示 \n欧拉公式： j\ncos\njsin\ne \n\n\n\n\n|\n| (cos\njsin )\nA\nA\n\n\n\n\n— 三角表示 \n|\n| cos ,\n|\n|sin\na\nA\nb\nA\n\n\n\n\n|\n|\nA\nA\n\n\n\n— 极坐标表示 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 复 数 的 加 减 法 \n  复数的加减法以代数式的形式运算较方便：  \n1\n2\n1\n2\nj\n,\nj\nA\na\na\nB\nb\nb\n\n\n\n\n  复数的乘除法以极坐标的形式运算较方便：  \n|\n|\n,\n|\n|\na\nb\nA\nA\nB\nB\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 复 数 的 加 减 法 \n  复数的加减法也可按平行四边形法在复平面上用向量的 \n     相加和相减求得：  \n1\n2\n1\n2\nj\n,\nj\nA\na\na\nB\nb\nb\n\n\n\n\n0 \n+1 \n+j \nA\nB\nA\nB\n\n0 \n+1 \n+j \nA\nB\nA\nB\n\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 相 量 \nj(\n)\nj\nj\nj\nm\nm\nm\n( )\nRe\nRe\nRe\nt\nt\nt\nf t\nF e\nF e e\nF e\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nj\nm\nm\nm\nF\nF e\nF\n\n\n\n\n\n                — 最大值相量 \n  可以表征一个正弦量的复值常数称为相量  \n  \nm\n2\nF\nF\n\nF\nF\n\n\n\n         — 有效值相量 \nj(\n)\nm\nm\nm\ncos(\n)\nj\nsin(\n)\nt\nF e\nF\nt\nF\nt\n\n\n\n\n\n\n\n\n\n\n\nj(\n)\nm\nm\n( )\ncos(\n)\nRe[\n]\nt\nf t\nF\nt\nF e \n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 旋 转 因 子 \nj t\ne \n  任意复数                   乘以       等于将复数F逆时针旋转一个 \n    角度     ，而F的模值不变，故称        为旋转因子.  \n|\n|\nF\nF\n\n\n\nj t\ne \nt\n\nj t\ne \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n        , -1为旋转因子 \nj\n\nj\n1 90\n90\ni\ni\nI\nI\nI\n\n\n\n\n\n\n\njI\n0 \n+j \n+1 \nI\n-jI\n90\nI\n\n  设 \ni\nI\nI\n\n\nj\n90\ni\nI\nI\n\n\n\n\n\n180\ni\nI\nI\n\n\n\n\n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 正弦量为旋转相量在实轴上的投影 \nj\nm\n( )\nRe\nt\nf t\nF\ne \n\n\n\n\n\n\n\n   相量(              )乘以旋转因子ejωt再乘以    ，即            ， \n      所以将它称为旋转相量 \nj\nF\nFe \n\n2\nj\n2\nt\nF e \n\n\nm cos\n \nf\nF\nt\n\n\n\n\n\n\nm\nF\nt \n\nω \nf \n+1 \n0 \n0 \n+j \nm\nF\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 同频率正弦量的加减法 \n1\n2\n( )\n200cos(\n45 ),\n( )\n200cos(\n135 ) ,\nu t\nt\nu t\nt\n\n\n\n\n\n\n   例： \n       求 1\n2\n( )\n( )\nu t\nu t\n\n 分析： \nj\nj\n1m\n2m\n1\n2\n( )\n( )\n( )\nRe[\n]\nRe[\n]\nt\nt\nu t\nu t\nu t\nU\ne\nU\ne\n\n\n\n\n\n\nj\nj\n1m\n2m\nm\nRe[(\n)\n]\nRe[\n]\nt\nt\nU\nU\ne\nU\ne\n\n\n\n\n\nm\n1m\n2m\n1\n2\n( )\n( )\n( )\nU\nU\nU\nu t\nu t\nu t\n\n\n\n\n\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n1\n2\n( )\n200cos(\n45 ),\n( )\n200cos(\n135 ) ,\nu t\nt\nu t\nt\n\n\n\n\n\n\n   例： \n       求 1\n2\n( )\n( )\nu t\nu t\n\n 解： \n1m\n1( )\n200 45\n100 2\nj100 2\nu t\nU\n\n\n\n\n\n2m\n2( )\n200\n135\n100 2\nj100 2\nu t\nU\n\n\n\n\n\n1m\n2m\n1\n2\n0\n( )\n( )\n0\nU\nU\nu t\nu t\n\n\n\n\n\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 上述计算也可以根据平行四边形法则在相量图上进行.  \n  相量的加减法只对应同频率正弦量的加减法.  \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n相量法应用举例 \n解： \nA\n50\nj\n6.\n86\n30\n100\n30\n2\n4.\n141\n\n\n\n\n\n\n\n\nI\nV\n5.\n190\nj\n110\n60\n220\n60\n2\n1.\n311\n\n\n\n\n\n\n\n\n\n\nU\n例1：已知瞬时值，求相量。 \n已知:    \nπ\n141.4cos 314\nA\n6\nπ\n311.1cos 314\nV\n3\ni\nt\nu\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n求： \ni、u的有效值\n相量   \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nA\n50\nj\n6.\n86\n30\n100\n30\n2\n4.\n141\n\n\n\n\n\n\n\n\nI\nV\n5.\n190\nj\n110\n60\n220\n60\n2\n1.\n311\n\n\n\n\n\n\n\n\n\n\nU\n220 \n3\nπ\n\nU\nI\n100 \n6\nπ\n+1 \n+j \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n求： \n2\n1 i\ni、\n例2：已知相量，求瞬时值。 \n  已知两个频率都为 1000 Hz 的正弦电流其相量形\n式为： \nA\ne\n10\nA\n60\n100\n30\nj\n2\n1\n\n\n\n\n\n\n\n\nI\nI\n1\n2\n100 2 cos(6280\n60 )  A\n10 2 cos(6280\n30 )  A\ni\nt\ni\nt\n\n\n\n\n解： \n6280\n1000\nπ\n2\nπ\n2\n\n\n\n\nf\n\ns\nrad\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n符号说明 \n瞬时值 --- 小写 \nu、i \n有效值 --- 大写 \nU、I \n复数、相量 --- 大写  +  “.” U\n振幅 --- 大写+下标 \nm\nU\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n 相 量 的 微 分 运 算 \nj\nm\nm\n( )\ncos(\n)\n( )\nRe\nt\nf t\nF\nt\nf t\nF e \n\n\n\n\n\n\n\n\n\n\n\n\n   设                                                                    ：        \nj\nj\nj\nm\nm\nm\nd ( )\nd\nd\n(Re\n)\nRe\n(\n)\nRe j\nd\nd\nd\nt\nt\nt\nf t\nF e\nF e\nF e\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n则 \nm\nd ( )\nj\nd\nf t\nF\nt\n\n\n于是得： \n \nm\nd\n( )\n(j )\nd\nk\nk\nf t\nF\nt\n\n\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n复习 \nm\nd ( )\nj\nd\nf t\nF\nt\n\n\nm\n( )\nf t\nF\n\n( )\nm\n( )\nd\n(j )\nd\nk\nk\nk\nf\nF\nt\n\n\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 相量法的基本概念 \n( )\n( -1)\n0\n1\n-1\nsm\ns\n( -1)\nd\n( )\nd\n( )\nd ( )\n( )\ncos(\n)\nd\nd\nd\nn\nn\nn\nn\nn\nn\nf t\nf t\nf t\na\na\na\na f t\nU\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n   当 \np\nm\np\nm\nm\n( )\ncos(\n),\n( )\nf t\nF\nt\nf t\nF\nF\n\n\n\n\n\n\n\n\n其中，稳态响应 \n( )\np\nm\n( )\nd\n(j )\nd\nk\nk\nk\nf\nF\nt\n\n\nsm\ns\nsm\ns\n( )\nu t\nU\nU\n\n\n\n\n(\n1)\nsm\n0\nm\n1\nm\n1\nm\nm\n(j )\n(j )\n(j )\nn\nn\nn\nn\na\nF\na\nF\na\nF\na F\nU\n\n\n\n\n\n\n\n\n\n\n于是得： \n(\n1)\nsm\nm\n0\n1\n1\n/[\n(j )\n(j )\nj\n]\nn\nn\nn\nn\nF\nU\na\na\na\na\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 解： \n100\n90\n70.7\n90\nj70.7A\n2\nI \n\n\n\n\n220 2\n60\n220\n60\n110\nj190.5V\n2\nU \n\n\n\n\n\n 例:已知:                                      , \n     求i, u的有效值相量    \nπ\n100cos(314\n) A,\n220 2 cos(314\n) V\n2\n3\ni\nt\nu\nt\n\n\n\n\n\n 已知瞬时值，求相量 \n220 \nπ\n3\n\nU\nI\n70.7 \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.4 基尔霍夫定律的相量形式 \n 当线性正弦稳态电路的电流都是同频率的正弦量时：  \n KCL的相量形式 \nj\nm\nm\n( )\ncos(\n)\nRe\nt\nk\nk\nk\nk\ni t\nI\nt\nI\ne \n\n\n\n\n\n\n\n\n\n\n\nj\nj\nj\nm\nm\nj\n( )\nRe[\n]\nRe[(\n)\n]\nRe[ 2(\n)\n]\nRe[0\n]\n0\nt\nt\nt\nk\nk\nk\nk\nt\ni t\nI\ne\nI\ne\nI\ne\ne\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  得到KCL的相量形式：  \nm\n0, \n0\nk\nk\nI\nI\n\n\n\n\n  KCL的时域形式：  \n0\nki \n\n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.4 基尔霍夫定律的相量形式 \n KCL、KVL的相量形式 \n KCL的相量形式：  \nm\n0, \n0\nk\nk\nI\nI\n\n\n\n\n  在正弦稳态电路中，沿任一回路，KVL可表示为：  \nm\n0, \n0\nk\nk\nU\nU\n\n\n\n\n   注意：KCL、KVL的相量形式所表示的是相量的 \n   代数和恒等于零，并非是有效值的代数和恒等于零.  \n 其中：     为回路中第k条支路的电压相量.  \nm,\nk\nk\nU\nU\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的三种基本电路元件 \n  在正弦稳态电路中，三种基本电路元件R、L、C的电压、 \n     电流之间的关系都是同频率正弦量，所涉及的有关运算 \n     都可以用相量进行，因此这些关系的时域形式都可以转 \n     换为相量形式.  \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电阻元件 \n. \n. \niR \nuR \n+ \n_ \nR  \n  电压、电流参考方向关联: \nR\nR\nu\nR i\n\n\n 当iR＝IRmcos(ωt+ψi) ： \nm\nm\ncos(\n)\ncos(\n)\nR\nR\ni\nR\nu\nu\nRI\nt\nU\nt\n\n\n\n\n\n\n\n\nm\nm,\nR\nR\nR\nR\nU\nRI\nU\nRI\n\n\n\n  uR与iR同相 \n,\n0\nu\ni\nu\ni\n\n\n\n\n\n\n\n\n\n\nt \n0 \nu,i \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电阻元件 \n,\n0\nu\ni\nu\ni\n\n\n\n\n\n\n\n\n\n( )\nR\nR\nR\ni\ni t\nI\nI\n\n\n\n\nm\nm\n,\nR\nR\nR\nR\nU\nR I\nU\nR I\n\n\n  电压、电流关联参考方向时：电阻的伏安关系相量形式为： \n( )\nR\nR\nR\nR\nu\nR\ni\nu t\nU\nU\nRI\nR I\n\n\n\n\n\n\n\n\nm\nm,\nR\nR\nR\nR\nU\nRI\nU\nRI\n\n\n( )\n( )\nR\nR\nu t\nR i t\n\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电阻元件 \n  线性电阻的相量电路 、相量图如下： \n. \n. \n+ \n_ \nR  \nR\nI\nR\nU\nR\nU\nu\n\n      与     共线 \nR\nI\nR\nU\ni\n\nR\nI\n. \n. \niR \nuR \n+ \n_ \nR  \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电阻元件 \n2\n2\ncos(\n)\ncos(\n)\n         \n2\ncos (\n)\ncos2(\n)\n0\nR\nR\nR\nR\ni\nR\ni\nR\nR\ni\nR\nR\nR\nR\ni\np\nu\ni\nU\nt\nI\nt\nU I\nt\nU I\nU I\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  瞬时功率 \n电阻为耗能元件 \n t \n0 \nuR(t),iR(t),pR(t) \n  当                                     时，                                     : \n2\ncos(\n)\nR\nR\ni\ni\nI\nt\n\n\n\n\n2\ncos(\n)\nR\nR\ni\nu\nU\nt\n\n\n\n\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电阻元件 \n  平均功率 \n0\n0\n1\n1\n( )\n[\ncos2(\n) ]d\nT\nT\nR\nR\nR\nR\nR\nR\ni\nR\nR\nP\np\nt dt\nU I\nU I\nt\nt\nU I\nT\nT\n\n\n\n\n\n\n\n\n 由于瞬时功率随时间而变化，故讨论某时刻的瞬时功率 \n   实际意义不大，也不便于测量。衡量元件消耗的功率用 \n   瞬时功率在一个周期内的平均值表示的，即平均功率P：  \n  平均功率又称为有功功率, 单位为W  \n2\n2\nm\nm\n1\n2\nR\nR\nR\nR\nR\nR\nR\nU\nP\nU I\nU\nI\nRI\nR\n\n\n\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电感元件 \n 线 性 电 感 \n0 \niL \nΨ \nL\nL\ni\n\n\n. \n. \n+ \n_ \niL \nuL \niL \nuL \n \nΨ \nd[\n]\nd\nd\nd\nd\nd\nL\nL\nL\nLi\ni\nu\nL\nt\nt\nt\n\n\n\n\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电感元件 \nm\nm,\nL\nL\nL\nL\nU\nLI\nU\nLI\n\n\n\n\n,\n2\n2\nu\ni\nu\ni\n\n\n\n\n\n\n\n\n\n\n\n  uL超前iL         \n90\n. \n. \n+ \n_ \niL \nuL \nm\nm\nj\n,\nj\nL\nL\nL\nL\nU\nL I\nU\nL I\n\n\n\n\nd ( )\n( )\nd\nL\nL\ni t\nu\nt\nL\nt\n\n(j\n)\nL\nL\nU\nL\nI\n\n\n0 \niL(t),uL(t) \n t \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电感元件 \nm\nm\nm\nj\n,\nj\nj\nL\nL\nL\nL\nL\nL\nU\nLI\nU\nLI\nX I\n\n\n\n\n\n. \n. \niL \n+ \n_ \nL  \nuL \n. \n. \n+ \n_ \nL\nI\nL\nU\nj L\n\nL\nLI\n\nLI\nU 超前！ \ni\n\nL\nI\nL\nU\nu\n\n电感电压超前 \n电感电流90˚ \n  相量图： \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电感元件 \n  瞬时功率 \n( )\n2\nsin\ncos\nsin2\nL\nL\nL\nL\nL\nL L\np t\nu\ni\nU\nt\nI\nt\nU I\nt\n\n\n\n\n\n\n\n\n t \n0 \nuL, iL,pL \n  当                            时，                             ，则: \n2\ncos\nL\nL\ni\nI\nt\n\n\n2\nsin\nL\nL\nu\nU\nt\n\n\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电感元件 \n  平均功率 \n  瞬时功率pL (t)为一个两倍于原电流频率的正弦量，其平 \n    均值为零，即: \n0\nLP \n  即在正弦电流电路中，电感元件不吸收平均功率， \n     不消耗能量，只进行能量的交换  \n0\n0\n1\n1\n( )d\nsin 2\nd\n0\nT\nT\nL\nL\nP\np t\nt\nUI\nt t\nT\nT\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电感元件 \n 能  量 \n2\n1\n( )\n( )\n2\nL\nL\nW t\nLi t\n\n  电感储能平均值： \n2\n1\n2\nL\nL\nW\nLI\n\n  电感储能最大值： \n2\n2\nm\nm\n1\n2\nL\nL\nL\nW\nLI\nLI\n\n\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \nL  \ni \n+ \n. \n. \n_ \nu \n  例：一纯电感如图所示，已知 \n           (1)  已知                         ，求电压u  \n           (2)  已知                           ，求   ，并画出相量图             \n100mH,\n50Hz,\nL\nf\n\n\n7 2 cos\nA\ni\nt\n\n\n127\n30 V\nU \n\nI\n2\n127\n30 V\nj\nj2\nj31.4 V\n127\n30\n4.04\n120 A\nj31.4\nj31.4\nU\nU\nL I\nfL I\nI\nU\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n（）当\n时\n-30o \nU\nI\n1\n7 0 V\nj\nj2π\nj31.4 7=j220V\n220 2cos(\n90 )V\nI\nU\nL I\nfL I\nu\nt\n\n\n\n\n\n\n\n\n\n（）\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 线 性 电 容 \n0 \nuC \nq \nC\nq\nC\nu\n\n正弦交流电路的电容元件 \n. \n. \nuC \n+ \n_ \niC \n+ _ q \nd[\n]\nd\nd\nd\nd\nd\nC\nC\nC\nC u\nu\nq\ni\nC\nt\nt\nt\n\n\n\n\n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电容元件 \nd\nd\nC\nC\nu\ni\nC\nt\n\nm\nm,\nL\nC\nL\nC\nI\nCU\nI\nLU\n\n\n\n\n,\n2\n2\ni\nu\nu\ni\n\n\n\n\n\n\n\n\n\n\n\n  uC滞后iC         \n90\nm\nm\nj\n,\nj\nC\nC\nC\nC\nI\nCU\nI\nCU\n\n\n\n\n(j\n)\nC\nC\nI\nC\nU\n\n\n. \n. \niC \n+ \n_ \nC \nuC \n0 \nuC,iC \n t \n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电容元件 \n1\n1\nj\n,\nj\nj\nC\nC\nC\nC\nC\nI\nC U\nU\nI\nI\nC\nC\n\n\n\n\n\n\n. \n. \niC \n+ \n_ \nC \nuC \n. \n. \n+ \n_ \nC\nI\nC\nU\n1\nj C\n\n  相量图： \ni\n\nC\nI\nC\nU\nu\n\nC\nU  滞后！ \n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电容元件 \n  瞬时功率 \n t \n0 \nuC,iC, pC \n( )\n2\nsin\ncos\nsin2\nC\nC\nC\nC\nC\nC C\np t\nu\ni\nU\nt\nI\nt\nU I\nt\n\n\n\n\n\n\n\n\n  当                            时，                             ，则: \n2\ncos\nC\nC\ni\nI\nt\n\n\n2\nsin\nC\nC\nu\nU\nt\n\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电容元件 \n  平均功率 \n  瞬时功率pC (t)仅为一个两倍于原电流频率的正弦量，其平 \n    均值为零，即: \n0\nC\nP \n  即在正弦电流电路中，电容元件不吸收平均功率， \n     不消耗能量  \n0\n0\n1\n1\n( )d\nsin 2\nd\n0\nT\nT\nC\nC\nC\nC\nP\np\nt\nt\nU I\nt t\nT\nT\n\n\n\n\n\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的电容元件 \n 能  量 \n2\n1\n( )\n( )\n2\nC\nC\nW t\nCu\nt\n\n  电感储能平均值： \n2\n1\n2\nC\nC\nW\nCU\n\n  电感储能最大值： \n2\n2\nm\nm\n1\n2\nC\nC\nC\nW\nCU\nCU\n\n\n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n  例：已知                                                           求i, I      \n1μF,\n70.7 2 cos(314\n)V,\n6\nC\nu\nt\n\n\n\n\n  解： \n70.7\n30 V\nu\nU\n\n\n\nπ\n22.2 2 cos(314\n)mA,\n22.20mA\n3\ni\nt\nI\n\n\n\n6\nj\nj314 10\n70.7\n30\n22.2 60 mA\nI\nCU\n\n\n\n\n\n\n\n\n\nU\nI\n30\n\n60\n. \n. \ni \n+ \n_ \nC \nu \n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的相量法 \n 正弦电流电路的相量法 \n  u、i、R、L、C 分别用     、  、R、jωL、1/jωC替代，得到\n对应的相量电路。 \n \n  在选定的电压、电流的参考方向下，写出KCL和KVL \n  方程的相量形式，得到一组复数代数方程组。求得待求正弦\n电压或电流的相量。 \n \n  最后根据相量与正弦时间函数的对应关系，写出待求量在\n时域中的瞬时值表达式 \nU\nI\n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的相量法 \n 正弦电流电路的相量法 \nj\nk\nU\nI\n\n\n  对于线性受控源，同样可以用相量形式表示。以CCVS为例，\n    设在时域中有uk＝γij，其相量形式为  \n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦交流电路的相量法 \n  例： \nR1 \nR2 \nC \nL \nus(t) \n+ \n_ \n+ \n_ γiL(t) \niL(t) \n. \n. \nR1 \nR2 \n+ \n_ \n+ \n_ \n. \n. \ns\nU\nL\nI\n\nL\nI\n1\nj C\n\nj L\n\n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    相量及相量法基本概念. \n  KCL、KVL的相量形式. \n  R、L、C元件伏安关系的相量形式. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

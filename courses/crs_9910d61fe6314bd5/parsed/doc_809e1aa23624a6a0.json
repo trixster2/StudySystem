@@ -1,0 +1,225 @@
+{
+  "document_id": "doc_809e1aa23624a6a0",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  附加题：已知对称三相电源（顺序）                          ， \n     负载                      ，                     .  试求:  \n(1) 开关Q打开时各线电流                及电路消耗的平均功率P； \n(2) 开关Q闭合时的电流     及Z1消耗的平均功率P1. \nAB\n380 60 V\nU\n\n\n80\nj60\nZ \n\n\nA\nB\nC\nI\nI\nI\n、、\nZ1\nI\n1\n10\nj20\nZ \n\n\nA \nC \nB \n. \nZ \nZ \nZ \nA\nI\nC\nI\nB\nI\nN \n. \nZ1 \n1\nZ\nI\nQ \n  作 业 1 \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  作 业 2 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第10章 三相电路 \n10.1 三相电源 \n10.2 负载星形联结的三相电路 \n10.3  负载三角形联结的三相电路 \n10.4  三相电路的功率 \n10.5  三相功率的测量 \n目   录 \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 线电压与相电压的关系 \nAB\nA\nB\nA\nA\n(1 1\n120 )\n3 30\nU\nU\nU\nU\nU\n\n\n\n\n\n\nBC\nB\nC\nB\n3 30\nU\nU\nU\nU\n\n\n\n\nCA\nC\nA\nC\n3 30\nU\nU\nU\nU\n\n\n\n\nA\nU\nB\nU\nC\nU\nB\nU\n\nAB\nU\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  1. 三相四线制 \n  求负载的相电流和相电压（其中Zl为端线间阻抗） \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nN\nI\nZl \nZN \nZl \nZl \nA'N'\nI\nC'N'\nI\nB'N'\nI\nN'N\nU\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n 对称三相电路星形联结的等效电路 \n  1. 三相四线制 \n+ \n_ \n+ \n_ \nA\nU\nA . \nZl \nA’ . \nZ \nB\nU\nB . \nZl \nB’ . \nZ \n+ \n_ \nC\nU\nC . \nZl \nC’ . \nZ \nN \nN’ \nZN \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  1. 三相四线制 \n  一相计算等效电路  \n 中线阻抗不起作用  \nZl \nA\nU\n+ \n_ \nA'N'\nU\n+ \n_ \nZ \nA’ \nN’ \nA \nN \nA'N'\nI\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  2. 三相三线制 \n        ,其余与四线相同  \nN'N\n0\nU\n\n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nZl \nZl \nZl \nA'N'\nI\nC'N'\nI\nB'N'\nI\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n 对称三相电路星形联结的等效电路 \n  2. 三相三线制 \n+ \n_ \n+ \n_ \n+ \n_ \nA\nU\nA . \nZl \nA’ . \nZ \nB\nU\nB . \nZl \nB’ . \nZ \nC\nU\nC . \nZl \nC’ . \nZ \nN \nN’ \n  星形联结的对称三相电路（三相四线制）（三相三线制）：\n     抽出一相进行计算（中线阻抗不起作用），其余两相利用    \n     对称关系得到. \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  1. 三相四线制 \n  特点：三相相互独立，互不影响（形成各自的独立回路）  \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZA \nZC \nZB \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nN\nI\nC\nI\nA\nB\nC\nZ\nZ\nZ\n\n\n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  1. 三相四线制 \n  上式表明：中线上有电流通过  \nA\nB\nA\nB\nA\nA\nB\n,\n120\nU\nU\nI\nI\nI\nZ\nZ\n\n\n\n\nC\nC\nA\nC\n120\nU\nI\nI\nZ\n\n\n\nN\nA\nB\nC\n0\nI\nI\nI\nI\n\n\n\n\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZA \nZC \nZB \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN'N\nU\nA\nB\nC\nZ\nZ\nZ\n\n\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n  上式表明：负载中性点N’与电源中性点N之间有电位差， \n    使得负载的相电压不再对称  \n'\nA\nB\nC\nA\nB\nC\nN N\nA\nB\nC\n0\n1\n1\n1\nU\nU\nU\nZ\nZ\nZ\nU\nZ\nZ\nZ\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n  特点：三相相互影响，互不独立  \nA\nU\nB\nU\nC\nU\nN'N\nU\nA'N'\nU\nB'N'\nU\nC'N'\nU\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n  上式表明：负载中性点N’与电源中性点N之间有电位差， \n    使得负载的相电压不再对称  \n'\nA\nB\nC\nA\nB\nC\nN N\nA\nB\nC\n0\n1\n1\n1\nU\nU\nU\nZ\nZ\nZ\nU\nZ\nZ\nZ\n\n\n\n\n\n\n中性线的作用不是\"供电\"，而是钳住负载中性点的\n电位——所以它平时闲着，出事时救命。 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n  特点：三相相互影响，互不独立  \nA\nU\nB\nU\nC\nU\nN'N\nU\nA'N'\nU\nB'N'\nU\nC'N'\nU\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n 三相负载不对称的星形联结 \n 无中线情况：虽然电源线电压对称，但由于没有中线， \n  负载相电压将不能保证对称！  \n 负载不对称而又没有中线时，负载上可能得到大小不 \n   等的电压，有的超过用电设备的额定电压，有的达不 \n   到额定电压，都不能正常工作。比如，照明电路中各 \n   相负载不能保证完全对称，所以绝对不能采用三相三 \n   线制供电，而且必须保证中（零）线可靠 \n 为了确保中（零）线在运行中不断开，其上不允许接 \n  任何断路器（保险丝、刀闸等）  \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n 三相四线制配电系统中，保险丝不能装在中线上  \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZA \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nFU \nFU \nFU \nZB \nZC \nFU ×  \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n求：各相电流。 \n已知： \n220 0 V  \n220\n120 V\n220 120 V\nA\nB\nC\nU\nU\nU\n\n\n\n\n\n\n每盏灯的额定值为: \n    220V、 100W \nA \nN' \nN \nAI\nBI\nCI\nA\nU\nB\nU\nC\nU\nC \n\n\n\n\n\n\nB \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n用节点电位法 \n\nA\nU\nB\nU\nC\nU\n\n\n\n\n\nR \nR \nR \nR \nN \nN' \nA \nB \nC \nAI\nBI\nCI\nA \nN' \nN \nAI\nBI\nCI\nA\nU\nB\nU\nC\nU\nC \nB \n\n\n\n\n\n\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \nR\nR\nR\nR\nR\nR\nU N\n2\n1\n1\n2\n120\n220\n120\n220\n0\n220\n'\n\n\n\n\n\n\n\n\n\n\n\n\n\n   每盏灯为 \n220V、 100W \n2\n484Ω\nU\nR\nP\n\n\n、 \nV\n \n120\n55\n\n\n\n\nN\nU\nA\nI\nB\nI\nCI\n、 \n代入R \n值得： \n\nA\nU\nB\nU\nC\nU\n\n\n\n\n\nR \nR \nR \nR \nN \nN' \nA \nB \nC \nAI\nBI\nCI\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n\nA\nU\nB\nU\nC\nU\n\n\n\n\n\nR \nR \nR \nR \nN \nN' \nA \nB \nC \nAI\nBI\nCI\n'\n'\n'\n0.41 13.9 A\n0.41\n136.1 A\n0.683\n60 A\n/ 2\nA\nN\nA\nB\nN\nB\nC\nN\nC\nU\nU\nI\nR\nU\nU\nI\nR\nU\nU\nI\nR\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \n （对称三相电路）三角形联结 \nA\nA'B'\nB'C'\nA'B'\nC'A'\nA'B'\n,\n120 ,\n120\nU\nI\nI\nI\nI\nI\nZ\n\n\n\n\n\nA\nA'B'\nB\nA\nC\nA\n3\n30\n,\n120 ,\n120\nI\nI\nI\nI\nI\nI\n\n\n\n\n\n\nAB\nU\n+ \n_ \n+ \n_ \n+ \n_ \nBC\nU\nCA\nU\nA \nB \nC \nZ \nZ \nZ \nA’ \nB’ \nC’ \nA\nI\nB\nI\nC\nI\nA'B'\nI\nC'A'\nI\nB'C'\nI\n. \n. \n. \n. \n. \n. \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \n （对称三相电路）三角形联结的等效电路 \n+ \n_ \n+ \n_ \n+ \n_ \nAB\nU\nBC\nU\nCA\nU\nZ \nZ \nZ \nB \nB’ \nA \nC \nC’ \nA’ \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.4 三相电路的功率 \n 平均功率 \n  对称时：  \nA\nB\nC\nP\nP\nP\nP\n\n\n\nAP\nBP\nCP\nP\nU\nU\nU\nU\n\n\nP P\n3\ncos\nZ\nP\nU I\n\n\n\nAP AP\nA\nBP BP\nB\nCP CP\nC\ncos\ncos\ncos\nZ\nZ\nZ\nU\nI\nU I\nU I\n\n\n\n\n\n\nAP\nBP\nCP\nP\nI\nI\nI\nI\n\n\nA\nB\nC\nZ\nZ\nZ\nZ\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.4 三相电路的功率 \n 平均功率（对称电路） \n  负载星形联结：  \np\np\n3\n,\nl\nl\nU\nU\nI\nI\n\n\n\n2\n3\nRe\nP\nI\nZ\n\np\n  负载三角形联结：  \np\np\n,\n3\nl\nl\nU\nU\nI\nI\n\n\n  故：  p p\n3\n3\nl\nl\nU I\nU I\n\n3\ncos\nl\nl\nZ\nP\nU I\n\n\nP P\n3\ncos\nZ\nP\nU I\n\n\nZ\n为阻抗角！ \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.4 三相电路的功率 \n 无功功率 \n  对称时：  \n\n2\np p\n3\nsin\n3\nsin\n3\nIm\nZ\nl\nl\nZ\nQ\nU I\nU I\nI\nZ\n\n\n\n\n\np\n 视在功率 \n2\n2\np p\n3\n3\nl\nl\nS\nP\nQ\nU I\nU I\n\n\n\n\n  对称时：  \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 三相功率 \n  对于不对称三相负载，功率计算没有统一的公式，可以 \n    根据功率守恒原则进行计算： \nAP\nAP\nA\nBP\nBP\nB\nCP\nCP\nC\ncos\ncos\ncos\nZ\nZ\nZ\nP\nU\nI\nU\nI\nU\nI\n\n\n\n\n\n\n各相负载的电阻分量吸收平均功率之和\n10.4 三相电路的功率 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知对称三相电源（顺序）                          ， \n     负载                      ，试求(1) 线电流                  及 \n     有功功率P、三相无功功率Q； \n  (2) 若AN间负载断开，再求各线电流                 . \nAB\n380 30 V\nU\n\n\n40\nj30\nZ \n\n\nA\nB\nC\nI\nI\nI\n、、\nA\nB\nC\nI\nI\nI\n、、\nA \nB \nC \n. \nZ \nZ \nZ \nA\nI\nB\nI\nC\nI\nA\n4.4\n36.9 A\nI\n\n\n(1) \nAN\n220 0 V\nU\n\n\nB\n4.4\n156.9 A\nI\n\n\nC\n4.4 83.1 A\nI\n\n\n2323.2W,\n1742.4Var\nP\nQ\n\n\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知对称三相电源（顺序）                          ， \n     负载                      ，试求(1) 线电流                  及 \n     电路消耗的总平均功率P和无功功率Q； \n  (2) 若AN间负载断开，再求各线电流                 . \nAB\n380 30 V\nU\n\n\n40\nj30\nZ \n\n\nA\nB\nC\nI\nI\nI\n、、\nA\nB\nC\nI\nI\nI\n、、\nA \nB \nC \n. \nZ \nZ \nZ \nA\nI\nB\nI\nC\nI\nA\n0A\nI\n\n(2) \nB\n3.8\n126.9 A\nI\n\n\nC\n3.8 53.1 A\nI\n\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知对称三相电源（顺序）                          ， \n     负载                      ，试求:  \n     (3) 若AN间负载短路，求线电流     及电路消耗的 \n     总平均功率P. \nAB\n380 30 V\nU\n\n\n40\nj30\nZ \n\n\nA\nI\nA \nB \nC \n. \nZ \nZ \nZ \nA\nI\nB\nI\nC\nI\n(3) \nA\n13.2\n36.9 A\nI\n\n\n4620.8W\nP \nBA\nCA\nB\nC\n,\nZ\nZ\nU\nU\nI\nI\n\n\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \n 运用星形联结计算结果，将三角形联结进行等效变换， \n  化为星形联结  \n其中： \nAB\n'\nA\n,\n3 30\nU\nU\n\n\nAB\nU\n+ \n_ \n+ \n_ \n+ \n_ \nBC\nU\nCA\nU\nA \nB \nC \nZ \nZ \nZ \nA’ \nB’ \nC’ \nA\nI\nB\nI\nC\nI\nA'B'\nI\nC'A'\nI\nB'C'\nI\n. \n. \n. \n. \n. \n. \nZl \nZl \nZl \n. N’ \nZ’ \nZ’ \nZ’ \n. \nA\nU ’\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU ’\nC\nU ’\nN \n'\n3\nZ\nZ \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \nAB\nA\nB\nA\nC\nA\nl\n3 30 ,\n120 ,\n120\n3\nU\nI\nI\nI\nI\nI\nZ\nZ\n\n\n\n\n\n\n\nA\nA'B'\nB'C'\nA'B'\nC'A'\nA'B'\n,\n120 ,\n120\n3\n30\nI\nI\nI\nI\nI\nI\n\n\n\n\n\n\nZl \n'\nA\nU\n+ \n_ \nA\nI\n3\nZ\nA'B'\nA'B'\nB'C'\nA'B'\nC'A'\nA'B'\n,\n120 ,\n120\nU\nZ I\nU\nU\nU\nU\n\n\n\n\n\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 例：已知                   为一组对称三相电压， \n             求： \nA\nB\nC\n,\n,\nU\nU\nU\nAN'\nBN'\nCN'\n,\n,\nU\nU\nU\n+ \n_ \n+ \n_ \n+ \n_ \nA\nU\nZ \n. \nA \nB\nU\nZ \n. \nB \nC\nU\nZ \n. \nC \n. \n. \nN’ \nN \nAN'\nA\nB\nC\n2\n1\n1\n3\n3\n3\nU\nU\nU\nU\n\n\n\n例题1 \nBN'\nA\nB\nC\n1\n2\n1\n3\n3\n3\nU\nU\nU\nU\n\n\n\nCN'\nA\nB\nC\n1\n1\n2\n3\n3\n3\nU\nU\nU\nU\n\n\n\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题1 \n 解：利用叠加定理 \n+ \n_ \n+ \n_ \n+ \n_ \nA\nU\nZ \n. \nA \nB\nU\nZ \n. \nB \nC\nU\nZ \n. \nC \n. \n. \nN’ \nN \n+ \nN’ \n+ \n_ \nZ \n. \nA \nZ \n. \nB \nC\n2U\nZ \n. \nC \n. \n. \nN \n'\n'\n'\nAN'\nA\nBN'\nB\nCN'\nC\n,\n,\nU\nU\nU\nU\nU\nU\n\n\n\n'\n'\n'\n''\n''\n''\nAN\nBN\nCN\nC\nC\n2\n4\n,\n3\n3\nU\nU\nU\nU\nU\n\n\n\nAN'\nBN'\nCN'\nA\nC\nB\nC\nC\nC\nC\n2\n2\n4\n1\n, \n,\n3\n3\n3\n3\nU\nU\nU\nU\nU\nU\nU\nU\nU\nU\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知对称三相电源（顺序）                          ， \n     负载                      ，试求:  \n     (3) 若AN间负载短路，求线电流     及电路消耗的 \n     总平均功率P. \nAB\n380 30 V\nU\n\n\n40\nj30\nZ \n\n\nA\nI\nA \nB \nC \nZ \nZ \nA\nI\nB\nI\nC\nI\n(3) \nA\n13.2\n36.9 A\nI\n\n\n4620.8W\nP \nBA\nCA\nB\nC\n,\nZ\nZ\nU\nU\nI\nI\n\n\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nA\n10\n30 A\nI\n\n\nB\n22\n90 A\nI\n\n\nC\n55 150 A\nI\n\n\n  例：已知对称三相电源（顺序）                          ， \n     负载                         \n     试求各线电流                及中线电流     . \nAB\n380 60 V\nU\n\n\nA\nB\nC\n22 60\n,\n10 ,\n4 ,\nZ\nZ\nZ\n\n\n\n\n\n\nA\nB\nC\nI\nI\nI\n、、\nN\nI\nA \nB \nC \n. \nZA \nZC \nZB \nA\nI\nB\nI\nC\nI\nN \nN\nI\nN\n39.0 179.3 A\nI\n\n\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nA\n8.2\n36.9 A\nI\n\n\n2889.7W\nP \nA'\n4.4\n36.9 A\nI\n\n\nA \nC \nB \nZ1 \nZ1 \nZ1 \nA\nI\nC\nI\nB\nI\nZ \n1I\nA'\nI\n  例：已知对称三相电源（顺序）                          ， \n     负载                        ，                          ，试求:  \n     线电流     及电路消耗的总平均功率P. \nAB\n380 30 V\nU\n\n\n1\n40\nj30\nZ \n\n\nA\nI\n100 66.9\nZ \n\n\n1\n3.8\n36.9 A\nI \n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nAB\nAB\n1\n17.3\n60 A\nZ\nU\nI\n\n\n\nCA\n380 120 V\nU\n\n\n例题 \n  例：已知对称三相电源线电压（顺序）UL=380V，阻抗 \n                                   ，                    ，试求各线电流有效值 \n            及三相电路消耗的总平均功率P \n1\n22 60\nZ \n\n\n19 30\nZ \n\n\nA\nI\nB\nI\nC\nI\nZ1 \nZ1 \nZ1 \nB \nA \nZ \n. \n. \n. \nC \n1I\n2I\nAB\nI\nBC\nI\nCA\nI\n3I\nAB\n380 0 V\nU\n\n\n 设： \nBC\n380\n120 V\nU\n\n\n则： \n2\nAB\n3\n30\n29.9\n90 A\nI\nI\n\n\n\n\n由对称关系： \n3\nC\n29.9 150 A,\n29.9 30 A\nI\nI\n\n\n\n\n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n2\nAB AB\n1\n3\ncos60\nRe[ ]\n16425.7W\nP\nU\nI\nI\nZ\n\n\n\n\nA\n1\n2\nA\n17.32\nj39.91A\n43.5A\nI\nI\nI\nI\n\n\n\n\n\n\nB\n3\n1\nB\n43.22\nj24.96A\n49.9A\nI\nI\nI\nI\n\n\n\n\n\n\nC\n29.9A\nI \n或： \n2\n2\nAB\n1\n1\n3\nRe[\n]\nRe[ ]\nP\nI\nZ\nI\nZ\n\n\n\n\nA\nI\nB\nI\nC\nI\nZ1 \nZ1 \nZ1 \nB \nA \nZ \n. \n. \n. \nC \n1I\n2I\nAB\nI\nBC\nI\nCA\nI\n3I\n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nA \nC \nB \nZ1 \nZ1 \nZ1 \nA\nI\nC\nI\nB\nI\n1I\nZ \n. \n阻抗Z跨接在端线之间，不影响其他的负载阻抗Z1 \n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n1\n3.3\n36.9 A\nI \n\n1\n871.2W\nP \nOC\n220 0 V\nU\n\n\n  例：已知对称三相电源（顺序）                          ， \n     负载                       ，试求:  \n     线电流     及A相负载消耗的平均功率P1. \nAB\n380 30 V\nU\n\n\n40\nj30\nZ \n\n\nA\nI\n3\neq\nZ\nZ\n\nA \nC \nB \nZ \nZ \nZ \nA\nI\nC\nI\nB\nI\n1I\nZ \n. \nA\n6.6\n36.9 A\nI\n\n\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    三相电路的计算. \n  三相电路功率计算. \n \n 本 次 课 重 点 \n"
+    }
+  ]
+}

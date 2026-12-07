@@ -1,0 +1,180 @@
+{
+  "document_id": "doc_fc456c8ae40f6a1e",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n   8-47 \n(以U2相量为参考相量画相量图) \n8-49(求一解即可) \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第8章 正弦稳态电路的分析 \n8.1 阻抗和导纳 \n8.2 简单正弦稳态电路的分析及相量图 \n8.3  正弦稳态电路的功率 \n8.4  正弦稳态电路的一般分析方法 \n8.5  最大平均功率的传输 \n8.6  正弦稳态电路的谐振 \n目   录 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n谐振的概念 \n 1.谐 振 \n  指含有R、L、C的正弦稳态电路，端口所出现的电压与 \n    电流同相的现象.  \n  能量在电场与磁场之间来回倒手， \n    电源只需补齐电阻上的损耗.  \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n谐振的概念 \n 1. 谐 振 \n  分类: \nRLC串联电路的谐振：利用阻抗Z讨论  \nGCL并联电路的谐振：利用导纳Y讨论  \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联谐振特点 \n RLC串 联 谐 振 \n  1. 阻抗： \n1\nj\nC\n\nR\nU\njL \nR \nL\nU\nC\nU\n+ \n_ \n+ \n_ \n+ \n_ \nI\n. \n. \nU\n+ \n_ \n1\n(j )\nj(\n)\nU\nZ\nR\nL\nC\nI\n\n\n\n\n\n\n\n2\n2\n1\n(j )\n(\n)\nZ\nR\nL\nC\n\n\n\n\n\n\n谐振时： \n0\n(j\n)\nZ\nR\n\n\n  特点1 ：谐振时阻抗值最小 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联谐振特点 \n RLC串 联 谐 振 \n  2. 谐振频率： 0\n0\n0\n0\n1\n1\n1\n0\n,\n2π\nL\nf\nC\nLC\nLC\n\n\n\n\n\n\n\n\n  特点2 ：谐振频率仅与L、C有关 \n1\nj\nC\n\nR\nU\njL \nR \nL\nU\nC\nU\n+ \n_ \n+ \n_ \n+ \n_ \nI\n. \n. \nU\n+ \n_ \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n RLC串 联 谐 振 \n  3. 电流： \n0\n0\nmax\n,\n,\n1\nj(\n)\nU\nU\nU\nI\nI\nI\nI\nR\nR\nR\nL\nC\n\n\n\n\n\n\n\n\n  特点3 ：谐振时电流值最大，消耗的平均功率最大 \n推导得： 0\nmax\nP\nP\n\n串联谐振特点 \n1\nj\nC\n\nR\nU\njL \nR \nL\nU\nC\nU\n+ \n_ \n+ \n_ \n+ \n_ \nI\n. \n. \nU\n+ \n_ \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n RLC串 联 谐 振 \n  4. 各元件的电压： \n0\n0\nR\nU\nR I\nU\n\n\n  特点4 ：LC串联部分对外电路而言，可以短路表示 \n0\n0\n0\n0\nj\nj\nj\nL\nL\nU\nL I\nU\nQU\nR\n\n\n\n\n\n0\n0\n0\n0\n1\nj\nj\nj\nC\nU\nU\nI\nQU\nC\nCR\n\n\n\n\n\n0\n0\nL\nC\nU\nU\nQU\n\n\n, 大小相等，方向相反,  \n0\n0\nX\nU\n\n0I\n0\nL\nU\nC0\nU\n0\nR\nU\nU\n串联谐振特点 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n RLC串 联 谐 振 \n  5. 特性阻抗    和品质因数Q ： \n\n0\n0\n1\nL\nL\nC\nC\n\n\n\n\n\n— 仅与电路参数有关 \n0\n0\n1\n1\nL\nL\nQ\nR\nR\nCR\nR\nC\n\n\n\n\n\n\n— 反映电路选择性能好坏的指标，也仅与电路参数有关  \n串联谐振特点 \n— Q是储能与耗能之比. \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n RLC串 联 谐 振 \n  当Q > 1时, UL0=UC0= QU > U, 出现部分电压大于总电压现象 \n  串联谐振也称为“电压谐振” \n1\nj\nC\n\nR\nU\njL \nR \nL\nU\nC\nU\n+ \n_ \n+ \n_ \n+ \n_ \nI\n. \n. \nU\n+ \n_ \n. \n. \n0\nX\nU\n+ \n_ \n串联谐振特点 \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n收音机接收电路 \n1L ：接收天线 \n2L 与 C ：组成串联谐振电路 \n3L ：将选择出的信号送入到 \n  后续电路 \nRLC串联谐振的应用电路分析 \nC\n1L\n2L\n3L\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n：组成串联谐振电路，用来选择电台。 \n2\n2\n\n\nL\nR\nL\nC\n1\n2\n3\n,\n,\ne e e\n：来自3个不同电台（不同频率）的微弱 \n   电压信号； \nRLC串联谐振应用的电路分析 \n3\nL\nC\n2\nL\n1L\n2\nL\nR\n1e + _ \n2\nL\nC\n2\ne\n3\ne\n+ _ \n+ \n_ \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n RLC串 联 谐 振 \n注意：电感L的瞬时功率与电容C的瞬时功率在任何瞬\n时数值相等而符号相反，它们之间的能量相互补偿。激\n励只向电路提供电阻消耗的电能，电路与激励之间没有\n能量的交换。 \n2\n0\n0\nP\nI R\nI U\n\n\n . \n2\n0\n0\n\n\n\n(\n)\nL\nC\nQ\nI\nX\nX\n . \n串联谐振特点 \n1\nj\nC\n\nR\nU\njL \nR \nL\nU\nC\nU\n+ \n_ \n+ \n_ \n+ \n_ \nI\n. \n. \nU\n+ \n_ \n. \n. \n0\nX\nU\n+ \n_ \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联电路频率特性 \n RLC串联电路的频率特性 \n— 幅频特性 \n( )\nZ \n\n— 相频特性 \n( )\n\n\n  阻抗的频率特性： \n\n\n1\n( )\nj(\n)\nZ\nR\nL\nZ\nC\n\n\n\n\n\n\n\n\n\n\n概念：网络的频率特性是研究正弦交流电路中电\n压、电流随频率变化的关系（即频域分析）。    \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n阻抗的幅频特性 \n 阻 抗 的 幅 频 特 性 \n2\n2\n1\n( )\n(\n)\nZ\nR\nL\nC\n\n\n\n\n\n\n\n0,\n( )\nZ\n\n\n\n\n0\n0\nmin\n,\n(\n)\n( )\nZ\nR\nZ\n\n\n\n\n\n\n\n,\n( )\nZ\n\n\n\n\n,\n( )\nZ\n\n\n,\n( )\nZ\n\n\n1\n( )\nj(\n)\nZ\nR\nL\nC\n\n\n\n\n\n\n0 \nω \nXL \n XC \nR \nL\nC\n( ) ,\n,\nZ\nX\nX\n\nω0 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n阻抗的相频特性 \n 阻 抗 的 相 频 特 性 \n1\n1\n( )\nL\nC\ntg\nR\n\n\n\n\n\n\n0\n\n( )\n2\n\n\n时， \n0\n\n\n\n( )\n0\n\n时， \n\n( )\n2\n\n\n时， \n0 \nω \n( )\n\n2\n\n2\n\n\nω0 \n容性 \n感性 \n1\n( )\nj(\n)\nZ\nR\nL\nC\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n电流的幅频特性 \n2\n2\n1\n(\n)\nU\nI\nR\nL\nC\n\n\n\n\n\n 电流的幅频特性 \n0\nmax\nI\nI\n\n0\n\n\n( )\nI \n1\nj(\n)\nU\nI\nR\nL\nC\n\n\n\n\n\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n电流的幅频特性 \n 电流的幅频特性 \n0\nmax\nI\nI\n\n0\n\n\n( )\nI \n显然，当某一具体电路的\n参数以及电源电压给定后，\n调节电源角频率即可获得\n一根I~ω曲线；当另一个具\n体电路的参数和电源电压\n给定后，则可获得另一根\nI~ω曲线。但这种I~ω曲线\n用处不大，因为不易从它\n们的曲线上比较两个电路\n的电流频率特性. \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n电流抑制比 \n0\n2\n2\n2\n0\n0\n2\n0\n0\n0\n2\n2\n1\n1\n(\n)\n1\n(\n)\n1\n1\n(\n)\nI\nU\nI\nL\nR\nL\nC\nR\nC\nI\nQ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 选择性：电流抑制比 \n0\nI\nI\n2\n2\n0\n0\n1\n,\n1\n1\n(\n)\nI\nI\nQ\n\n\n\n\n\n\n\n\n\n0\n0\n1\nL\nQ\nR\nCR\n\n\n\n\n\n\n\n\n\n\n相对频率\n\n\n\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n谐振通用曲线 \n\n0\nI\nI\n1\n2\n1\n1\nQ1 \nQ2 \nQ2>Q1 \n0 \n 谐振通用曲线 \n显然：Q愈高，曲\n线愈尖锐，靠近谐\n振频率附近电流愈\n大，失谐时电流下\n降愈快，即对非谐\n振频率下的电流抑\n制作用愈大，选择\n性越好。 \n          谐振电路具有选出所需信号而同时抑制不需要\n信号的能力称为电路的选择性。 \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n谐振通用曲线 \n\n0\nI\nI\n1\n2\n1\n1\nQ1 \nQ2 \nQ2>Q1 \n0 \n 谐振通用曲线 \n结论：Q愈大，带宽愈小，曲线愈尖锐，选择性愈好。 \n            Q愈小，带宽愈大，曲线愈平坦，选择性愈差。 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nUL、UC的幅频特性 \n  UL、UC的幅频特性 \n0\nL\n2\n2\n2\n2\n0\n2\n2\n2\n2\n( )\n1\n1\n(\n)\n1\n(\n)\n1\n1\n(1\n)\nL\nU\nLU\nU\nR\nL\nR\nQ\nC\nQU\nQ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nC\n2\n2\n2\n2\n( )\n(\n1)\nQU\nU\nQ\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nUL、UC的幅频特性 \n  UL、UC的幅频特性 \n0 \nU \n\nQU \nULmax,UCmax \nC\n\nL\n\nUL ,UC \n1\n            对称分布于        两侧，Q值越大，它们就越接近1 \n,\nL\nC\n\n1\n\n1\n0.707\nC\nL\nC\nL\nu\nu\nu\nu\n\n、\n和\n的最大值\n均不在谐振点\n2、\n和\n出现最大\n值的条件为：\n1\n   Q>\n2\n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n并联谐振 \njL \nR \n. \n. \nU\n+ \n_ \n1\nj\nC\n\nR\nI\nC\nI\nL\nI\n1\nj\nj\nY\nG\nC\nL\n\n\n\n\n\n0\n0\n0\n1\n1\nj\n0\nj\nC\nL\nLC\n\n\n\n\n\n\n\n  谐振时： \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n电抗部分对外可断路 \n电抗部分对外可短路 \n7 \n6 \n5 \n4 \n3 \n2 \nYC+YL=0 \nXL+XC=0 \n1 \n并联谐振 \n串联谐振 \n串联谐振和并联谐振特点对比 \nLC\n1\n0 \n\nLC\n1\n0 \n\n0\n/\n/\nI\nU\nZ\nU R\n\n\n最大\n电压谐振\nU\nQU\nU\nU\nC\nL\n\n\n\n电流谐振\nI\nQI\nI\nI\nC\nL\n\n\n\nRC\nR\nL\nU\nU\nU\nU\nQ\nC\nL\n0\n0\n1\n\n\n\n\n\n\nGL\nG\nC\nI\nI\nI\nI\nQ\nC\nL\n0\n0\n1\n\n\n\n\n\n\n0\n0\n(j\n)\n, |\n(j\n) |\nZ\nR\nZ\nR\n\n\n\n\n阻抗值最小\n0\n0\n(j\n)\n, |\n(j\n) |\nY\nG\nY\nG\n\n\n\n\n导纳值最小\n0I\nY U\nGU\n\n\n最小\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一般电路的谐振 \n 一般电路的谐振 \n\n\n\n\n2\n2\n2\n2\n1\nj\nj\nj\nY\nC\nR\nL\nR\nL\nC\nR\nL\nR\nL\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n虚部 \n实部 \n则  、同相       \nI\nU\n谐振条件： 虚部=0。 \nU\nI\nRL\nI\nCI\n+ \n_ \nR \nL \nC \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一般电路的谐振 \n  电抗网络确定谐振频率 \n  局部并联谐振： 01\n1\n1\nLC\n\n\n  全局串联谐振： 02\n1\n2\n1\n(\n)\nL C\nC\n\n\n\njL \nR \n. \n. \nU\n+ \n_ \n2\n1\nj\nC\n\nZC2 \nZC1 \nZL \n1\n1\nj\nC\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题3 \n0\n0\n0\n0 5A\n1\n2500V>>\n2\n\n\n\n\n\n.\n解：(1)\nC\nU\nI\nR\nU\nI\nU\nf C\n 例：将一线圈(L=4mH, R=50Ω)与电容器(C=160pF)串联 \n            接在25V的电源上， \n    (1) 当f0=200kHz时，电路谐振，求I0和UC \n    (2) 当f增加10％时，再求I和UC \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题3 \n2\n2\n0\n1 10\n200\n220kHz\n1\n5 5KΩ,\n4 5KΩ\n50\n5500\n4500\n1KΩ\n0 025A\n1\n112 5V<<2500V\n10\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(\n%)\n.\n.\n(\n)\n.\n.\n%\n解：(2)\n可见频率偏离\n时，和\n就已衰减了很多。\nC\nC\nf\nL\nC\nZ\nU\nI\nI\nZ\nU\nI\nC\nI\nU\n 例：将一线圈(L=4mH, R=50Ω)与电容器(C=160pF)串联 \n            接在25V的电源上， \n    (1) 当f0=200kHz时，电路谐振，求I0和UC \n    (2) 当f增加10％时，再求I和UC \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题4 \n  例：电路如图所示。若                     ，问哪些端口 \n             相当于短路？哪些端口相当于开路？  \nLC\nω\n1\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题5 \n1\n2\n3\n2cos(1000\n45 )A\n2 cos(1000\n90 )A\n100W\ni\nt\ni\nt\ni\nP\n\n\n\n\n\n\n 例：已知 \n            求：i1, i2, i3及电路所消耗的平均功率 \ns\n2 cos1000 A ,\ni\nt\n\n50Ω \n \n50Ω \n50mH \n10μF \n100mH \n10μF \nSi\n2i\n1i\n3i\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 8-11：已知                           ，电路消耗平均功率 \n                           ，试求R、XC, 并以       为参考相量画相量图， \n     并求      。 \n1\n2\n3\n3\nI\nI\nI\n\n\n240 3W\nP \nC\nU\nS\nU\n10 3\nR \n\n60\nC\nX \n\n240V\nS\nU\n\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 8-20：已知                                                                   ， \n且                       ，试以       为参考相量画相量图，求各参数\n及P。 \n2\n1\n250V,\n5A,\n8A,\n15\nU\nI\nI\nI\nR\n\n\n\n\n\n\nC\nU\nC\nU\nU\n与\n同相\n20\nL\nX \n\n10 16.2\nZ \n\n\n1200W\nP \n40\nC\nX \n\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题5 \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    正弦稳态电路分析. \n  最大平均功率传输. \n  正弦稳态电路的谐振. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

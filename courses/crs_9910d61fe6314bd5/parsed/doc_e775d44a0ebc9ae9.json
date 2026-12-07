@@ -1,0 +1,240 @@
+{
+  "document_id": "doc_e775d44a0ebc9ae9",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n书上作业   5-15，5-17 \n 附加题：已知                    ，试求       .         \n3\n10 rad/s\n\n2\nv\n1\nU\nA\nU\n\n1kΩ \n1kΩ \n  附加题 \nc \nb \na \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n  设一个非正弦周期信号(函数)可分解为： \n     一个恒定分量与一系列不同角频率的正弦量之和 \nF0 — 恒定分量（直流分量）: ( )\nf t 在一周内的平均值 \n展开式可用公式计算或查表 \n1m\n1\ncos(\n):\nF\nt\n\n\n\n基波，一次谐波: \n为基波频率 \n2\nT\n\n\n  :高次谐波 \nk\n(\n2,3,\n)\nk \n：\nm cos(\n)\nk\nk\nF\nk t\n\n\n\n为k次谐波角频率 \n0\nm\n1\n( )\ncos(\n)\nk\nk\nk\nf t\nF\nF\nk\nt\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n 分析方法：谐波分析法 \n 1. 应用电阻电路计算方法计算出恒定分量作用于线性电路 \n         时的稳态响应分量.  \n   利用直流稳态方法：C — 断路， L — 短路 \n  2. 应用相量法计算出不同频率正弦分量作用于线性电路时 \n        的稳态响应分量.  \n  3. 对各分量在时间域(瞬时值形式)进行叠加，即可得到 \n    线性电路在非正弦周期信号作用下的稳态响应. \n   各次谐波单独作用时： \n1\n,\nLk\nCk\nX\nX\nk C\nL\nk\n\n\n\n\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n2\n2\n2\n2\n2\n0\n1\n0\n1\nk\nk\nk\nF\nF\nF\nF\nF\nF\n\n\n\n\n\n\n\n\n\n…\n…\n  以上两式表明，非正弦周期电流或电压的有效值为其直流 \n    分量和各次谐波分量有效值的平方和的平方根  \n  注意：使用公式时一定要准确  \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n 非正弦周期电流电路的平均功率 \n0\n0\n0\n1\n1\ncos\nk\nk\nZk\nk\nk\nk\nP\nP\nP\nU I\nU I\n\n\n\n\n\n\n\n\n\n\n 上式表明：只有同频率的电压与电流才能构成平均功率.  \n 电路的平均功率等于直流分量和各次谐波分量各自产生的 \n  平均功率之和，即平均功率守恒.  \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第5章 运算放大器 \n5.1 运算放大器概述 \n \n5.2  运算放大器构成的比例器 \n \n5.3  运算放大器典型电路分析 \n \n目   录 \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \n双列直插式 \n小外形封装 \n价格低廉 \n用途广泛 \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \n有源器件 \n 运算放大器 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \n 运算放大器  \n多端集成器件 \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \n反相输入端 \n同相输入端 \n外部输入失调电压调整 \n正电源供电 \n负电源供电 \n输出端 \nμA741\n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ \n_ \na . \n. \n. \n. \n. \n. \n. \nb \no \nVCC+ \nVCC- \n+ \n_ \nub \nua \n+ \nuo \n+ \n_ \n a端：反相输入端：在o端输出时相位相反. \n 电 路 符 号 \n b端：同相输入端：在o端输出时相位相同. \n o端：输出端. \n A：电压放大倍数，也称作“电压增益”. \n5.1 运算放大器概述 \no\nb\na\nA(\n)\nu\nu\nu\n\n\nμA741\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \n+ \n_ \n_ \na . \n. \n. \n. \n. \n. \n. \nb \no \n+15V \n+ \n_ \nub \nua \n+ \nuo \n+ \n_ \n-15V \n. \n. \n+15V \n-15V \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \n实际运放的曲线 \nd\nb\na\nu\nu\nu\n\n\nuo \n0 \nud \no\nb\na\nd\nA(\n)\nA\nu\nu\nu\nu\n\n\n\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \nuo \n0 \nud \nUsat \n-Usat \n-Uds \nUds \n为了简单起见，用折线近似 \n正饱和区ud > Uds \n负饱和区ud <-Uds \n \n线性区\n|ud|<Uds \no\nb\na\nd\nA(\n)\nA\nu\nu\nu\nu\n\n\n\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \no\nb\na\nd\nA(\n)\nA\nu\nu\nu\nu\n\n\n\n某运放Usat=14V, A =105， \n则Uds=       mV \n \n14 \n1.4 \n0.14 \nA \nB \nC \nC \nuo \nud \n0 \n实际特性 \nUsat \n-Usat \nUds \n-Uds \n近似特性 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.1 运算放大器概述 \nb\na\nu\nu\n\n正饱和区 \n负饱和区 \n线性区 \nb\na\nu\nu\n\nb\na\nu\nu\n\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  Ri ：输入电阻很大 \n 电 路 模 型 \n  A很大 \n  Ro：输出电阻很小 \n. \n. \nRi \nA(ub- ua) \n. \n. \nRo \na \nb \no \n+ \n_ \nuo \n+ \n_ \n. \nub \n+ \n_ \nua \n+ \n_ \n理想运放理想化条件： \n(1)\ni\nR \n5.1 运算放大器概述 \no\nb\na\nA(\n)\nu\nu\nu\n\n\nMΩ级 \nΩ级 \no\n(2)\n0\nR \n(3) A \n实际运放的低频 \n等效电路 \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 理想状态下，                                “虚断”.  \na\nb\n0\n,\n0\ni\ni\nR\ni\n\n\n\n\n. \n. \nRi \nA(ub- ua) \n. \n. \nRo \na \nb \no \n+ \n_ \nuo \n+ \n_ \n. \nub \n+ \n_ \nua \n+ \n_ \nia \nib \n5.1 运算放大器概述 \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n“虚断”  \na\nb\n0\n,\n0\ni\ni\nR\ni\n\n\n\n\n                                                               , “虚短”.              \no\nb\na\nb\na\n0\n0,\nR\nu\nu\nu\nu\nA\n\n\n\n\n\n\n\n. \n. \nRi \nA(ub- ua) \n. \n. \nRo \na \nb \no \n+ \n_ \nuo \n+ \n_ \n. \nub \n+ \n_ \nua \n+ \n_ \nia \nib \n5.1 运算放大器概述 \n但不能在电路中将a、b两点短接.                  \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n “虚地”：可把a点电位用0代入，但不能直接作接地处理.  \n 理想化： \na\n0\nb\nu\nu\n\n\n+ \n_ A \na . \n. \n. \n. \nb \no \n5.1 运算放大器概述 \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n（1）反相放大器 \no\ni\n1\n2\n1\nf\nu\nu\ni\ni\nR\nR\n\n\n\n\n解得  \nf\no\ni\n1\n \nR\nu\nu\nR\n\n5.2 运算放大器构成的比例器 \n+ \n_ \n. \n. \n. \n. \n. \n. \n. \nRf \nR1 \n+ \n_ \n+ \n_ \nui \nuo \na \nb \ni1 \ni2 \n 运放构成的比例器 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n      Rf>R1时：电压放大器。 \n     负号: 反相放大器。 \nf\no\ni\ni\n1\n3\n12V\nR\nu\nu\nu\nR\n\n\n\nf\no\ni\n1\n  \nR\nu\nu\nR\n\n5.2 运算放大器构成的比例器 \n例如, R1=1k, Rf=3k, ui(t)=4V时，输出电压为：  \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nf\no\ni\n1\n \nR\nu\nu\nR\n\n5.2 运算放大器构成的比例器 \n+ \n_ \n. \n. \n. \n. \n. \n. \n. \nRf \nR1 \n+ \n_ \n+ \n_ \nui \nuo \na \nb \ni1 \ni2 \n思考：R1=1k, Rf=3k, Rf/R1=3 \n若取R1=1, Rf=3, Rf/R1=3，有无区别？ \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n（2）同相放大器 \no\ni\ni\n1\n2\n1\nf\nu\nu\nu\ni\ni\nR\nR\n\n\n\n\n解得  \nf\no\ni\n1\n1\nR\nu\nu\nR\n\n\n\n\n\n\n\n\n5.2 运算放大器构成的比例器 \n+ _ \n. \n. \n. \n. \n. \n. \nRf \nR1 \n+ \n_ \n+ \n_ \nui \nuo \na \nb \ni1 \ni2 \n慕课堂练习： \n试分析uo与ui的关系： \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nf\no\ni\ni\n1\n1\n11\n8.8V\nR\nu\nu\nu\nR\n\n\n\n\n\n\n\n\n\n\nf\no\ni\n1\n1\nR\nu\nu\nR\n\n\n\n\n\n\n\n\n5.2 运算放大器构成的比例器 \n例如R1=1k, Rf=10k, ui(t)=0.8V时，输出电压为:  \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n反相放大器 \n5.2 运算放大器构成的比例器 \n同相放大器 \n负 \n反 \n馈 \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 几种常用运放电路 \n（1）电压跟随器   \n          电压跟随器，是一种最简单的运放电路.  \no\ni\nu\nu\n\n5.3 运算放大器典型电路分析 \n+ \n_ \na . \n. \n. \n. \n. \n. \nb \no \n+ \n_ ui \nuo \n+ \n_ \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 既不会影响网络的转移特性，又能对网络起隔离作用.  \n5.3 运算放大器典型电路分析 \n缓冲器   \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n+ \n_ US \nR1 \nR2 \n+ \n_ \nUo \n+ \n_ US \nR1 \nR2 \n+ \n_ \nUL \nRL \n+ \n_ \nUo \n+ \n_ \n+ \n_ US \nR1 \nR2 \nRL \n. \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n   (2) 加法运算电路  \n+ \n_ \n. \n. \n. \n. \n. \n. \n. \nR3 \nR1 \n+ \n_ \n+ \n_ \nus1 \nuo \na \nb \nR2 \n. \nus2 \n_ \n+ \n3\n3\no\nS1\nS2\n1\n2\n \nR\nR\nu\nu\nu\nR\nR\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n        当R1=R2=R时，则 \n)\n(\n2\nS\n1\nS\n3\no\nu\nu\nR\nR\nu\n\n\n\n        该电路输出电压幅度正比于两个输入电压之和，实现\n了加法运算。当R3> R1=R2时，还能起反相放大作用，是一\n种加法放大电路。  \n3\n3\no\nS1\nS2\n1\n2\n \nR\nR\nu\nu\nu\nR\nR\n\n\n\n\n\n\n\n\n5.3 运算放大器典型电路分析 \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n      (3) 电流源  \n+ _ \n. \n. \n. \n. \ni \nRi \n+ \n_ \n+ \n_ \nui \nuo \nR1 \nRL \nu\ni\nR\ni\n1\n\n实验视频\nμA741\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n      (4) 负阻变换器  \n5.3 运算放大器典型电路分析 \ni\ni\nu\nR R\nR\ni\nR\n2\nf\n1\n \n\n\n        当R1=R2时：  \nf\nab\nR\nR\n\n\n+ \n_ \n. \n. \n. \n. \n. \nRf \nR2 \n+ \n_ \n+ \n_ \nui \nuo \na \nb \n. \nR1 \ni \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n（5）电压比较器（饱和区）   \n5.3 运算放大器典型电路分析 \n由于有比较器的功能，我们可以方便的实现检测输\n入信号是正值还是负值。 \n脉冲发生器 \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n（6）微分器 \ni\no\nd\nd\nu\nu\nRC\nt\n\n5.2 运算放大器构成的比例器 \n+ \n_ \n. \n. \n. \n. \n. \n. \n. \nR \nR1 \n+ \n_ \n+ \n_ \nui \nuo \na \nb \nC \n仿真 \n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n（6）积分器 \no\ni\n1\nd\nu\nu t\nRC\n\n\n5.2 运算放大器构成的比例器 \n+ \n_ \n. \n. \n. \n. \n. \n. \n. \nR1 \n+ \n_ \n+ \n_ \nui \nuo \na \nb \nR \nC \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n 含理想运放的电路分析 \n 分析方法：节点电压法. \n 采用概念：“虚断”，“虚短”，“虚地”. \n 避免问题：对含有运放输出端的节点不予列方程. \n 求解次序：由最末一级的运放输入端开始，逐渐前移. \n 思考：对输入端加输出端是否满足KCL？ \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n（7）一般运放电路的分析  \n 例：电路如图所示，求uo/ui。 \n+ \n_ \niu\n+ \n_ \n+ \n_ \no\nu\n• \nR1 \n+ \n_ \n• \n• \nR2 \nR3 \nR4 \nR5 \nR6 \n方法：运用两个规则，结合节点电压方程求解。 \n注意：不能列写运放输出节点的节点电压方程！ \n5.3 运算放大器典型电路分析 \n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ \niu\n+ \n_ \n+ \n_ \no\nu\n• \nR1 \n+ \n_ \n• \n• \nR2 \nR3 \nR4 \nR5 \nR6 \nc \nb \na \n 一般只需对输入端列写节点电压方程： \n5.3 运算放大器典型电路分析 \na\n0\nu \nc\n0\nu \n由“虚短”： \nb\no\n4\n6\n5\n1\n1\n1\n0\n0\ni\nu\nu\nu\nR\nR\nR\n\n\n\n\n节点a： \n: “虚断” \n节点c： \nb\no\n1\n2\n3\n1\n1\n1\n0\n0\niu\nu\nu\nR\nR\nR\n\n\n\n\n: “虚断” \n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 整理并消去中间变量得： \n3\n6\n2\n5\n1\n4\n1\n5\n3\n4\n2\n6\n(\n)\n(\n)\no\ni\nu\nR R R R\nR R\nu\nR R R R\nR R\n\n\n\n+ \n_ \niu\n+ \n_ \n+ \n_ \no\nu\n• \nR1 \n+ \n_ \n• \n• \nR2 \nR3 \nR4 \nR5 \nR6 \nc \nb \na \n5.3 运算放大器典型电路分析 \n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 例：求电压传输比 \no\ns\nU\nU\no\n1\n3\n4\n5\ns\n1\n3\n5\n2\n4\ns\n(\n)\nU\nR R R\nR\nU\nR R R\nR R R\n\n\n\n5.3 运算放大器典型电路分析 \n+ \n_ \n+ _ \nR4 \nR5 \nR3 \n. \nR2 \n+ _ \n. \n. \nRs \nUs \n1 \n2 \n3 \n4 \nUo \n+ \n_ \nR1 \n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3\n1\n4\nU\nU\nU\n\n\n5.3 运算放大器典型电路分析 \n由“虚短”： \n由“虚断”： \n节点4： \n4\no\n4\n5\n4\n1\n1\n1\n(\n)\n0\nU\nU\nR\nR\nR\n\n\n\n节点3： \n3\n2\no\n2\n3\n2\n3\n1\n1\n1\n1\n(\n)\n0\nU\nU\nU\nR\nR\nR\nR\n\n\n\n\n节点1： \ns\n1\n2\ns\n1\n1\ns\n1\n1\n1\n(\n)\nU\nU\nU\nR\nR\nR\nR\n\n\n\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n 例：已知 \n      试求电流i(t).         \n3\n( )\n2 cos(10\n30 )V,\n1k ,\n1μF,\nu t\nt\nR\nC\n\n\n\n\n\n+ \n_ \nR \n+ \n_ \nu \na \ne \nR \nR \nd \n+ _ \nR \nc \nC \nb \ni \n3\n( )\n2 cos(10\n60 )mA\ni t\nt\n\n\n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n 例：电路如图所示，求输入电阻Ri和电流I.   \n_ \n+ \n+ \n_ \nR1 \nR1 \nR1 \nR1 \nR1 \nR2 \na \nb \nc \nd \ne \n_ \n+ \nUi \nI  \n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n,\nd\ne\na\nb\nU\nU U\nU\n\n\n5.3 运算放大器典型电路分析 \n由“虚短”： \n由“虚断”： \n节点a： \n1\n2\n1\n1\n1\n1\n(\n)\n0\na\nC\nU\nU\nR\nR\nR\n\n\n\n节点e： \nb\n1\n1\n1\n1\n1\n1\n1\n1\n(\n)\n0\ne\ni\nU\nU\nU\nR\nR\nR\nR\n\n\n\n\n节点d： \n1\n1\n0\nd\nd\nC\nU\nU\nU\nR\nR\n\n\n\n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n1\n2\n1\n1\n,\n2\ni\na\ne\ni\nR U\nR\nR\nU\nU\nU\nR\nR\n\n\n\n5.3 运算放大器典型电路分析 \n2\n1\n1\n2\n1\n2\ni\ni\ni\ne\nU\nR\nR\nU\nU\nR\nR\nR\n\n\n\n\n2\n1\na\ni\nU\nU\nI\nR\nR\n\n\n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    运算放大器电路的分析.  \n  “虚短”、“虚断”的应用. \n \n 本 次 课 重 点 \n"
+    }
+  ]
+}

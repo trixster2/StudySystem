@@ -1,0 +1,195 @@
+{
+  "document_id": "doc_61fb74e1b11cd15b",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 附加题：已知                                                                 ， \n    且    与   同相，求R、R2、XL及电路消耗的平均功率P。 \n1\n2\n100V,\n4A,\n5A,\n12.5\nC\nU\nI\nI\nX\n\n\n\n\n\nC\nU\nI\n+ \n_ \nR2 \nU\nI\nR \n1I\njXL \n2I\nC\nU\n+ \n_ \njXC \n 作 业（两题） \n     7-9    \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n问题与讨论 \n0\n6\n0\n3\n5\n2\n4\n1\n2\n1\n2\n1\n2\n2\n2\n2\n1\n1\n2\n2\n1\n2\n1\n\n\n\n\n\n\n\n\n\n\n\n\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\n)\n(\n)\n(\n)\n(\n)\n(\n)\n(\n)\n(\n2\n1\n2\n1\n1\n2\n2\n1\n6\n0\n3\n5\n2\n4\n1\nI\nI\nI\nI\nI\nI\nI\nI\n\n\n\n\n\n）\n（\n）\n（\n）正交\n（\n）反相\n（\n）反相\n（\n）同相\n（\n,\n,\n答案 \n  设正弦电流i1和i2同频变化，其有效值分别为I1和I2, i1+i2 \n     的有效值为I，问下列关系式在什么条件下成立？          \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第8章 正弦稳态电路的分析 \n8.1 阻抗和导纳 \n8.2 简单正弦稳态电路的分析及相量图 \n8.3  正弦稳态电路的功率 \n8.4  正弦稳态电路的一般分析方法 \n8.5  最大平均功率的传输 \n8.6  正弦稳态电路的谐振 \n目   录 \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \nN0 \n. \n. \n+ \n_ \nU\nI\nU\nZ\nI\n\n  注意：此时电压相量   与电流相量   的参考方向向内部关联 \nU\nI\n)\n(\ni\nu\ni\nu\nI\nU\nZ\nI\nU\nI\nU\nZ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ni\nu\n\n\n\n\n\nI\nU\nZ \n  阻 抗 \n（复数）阻抗（Ω） \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \n  其中：                                       — 阻抗Z的模 \n2\n2 ( )\nU\nZ\nR\nX\nI\n\n\n\n\n  — 阻抗Z的阻抗角 \narctan\nu\ni\nX\nR\n\n\n\n\n\n\n  — 阻抗Z的电阻分量 \ncos\n(\n)\nR\nZ\n\n\n\n  — 阻抗Z的电抗分量 \nsin\n(\n)\nX\nZ\n\n\n\n\nR\n|\n|\nZ\nX\n— 阻抗三角形 \nZ\nR\njX\nZ\n\n\n\n\n\n  阻抗Z的标准形式 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \nZ\nR\njX\nZ\n\n\n\n\n\n  阻抗Z和电路性质的关系 \narctan\nu\ni\nX\nR\n\n\n\n\n\n\n             表示 u 领先 i   －－电路呈感性 \n0\n\n\n0\n\n              表示 u 、i同相 －－电路呈电阻性 \n0\n\n              表示 u 落后 i   －－电路呈容性 \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \n 电阻元件的阻抗 \n 电压和电流关联参考方向下,电阻的伏安关系的相量形式为  \n 则： \nR\nR\nR\nU\nZ\nR\nI\n\n\ni\n\nR\nU\nR\nI\nu\n\n      与     共线 \nR\nI\nR\nU\n. \n. \n+ \n_ \nR  \nR\nI\nR\nU\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \n 电感元件的阻抗 \n 电压和电流关联参考方向下,电感的伏安关系的相量形式为  \ni\n\nL\nU\nL\nI\nu\n\n 则： \nj\nj\nL\nL\nL\nL\nU\nZ\nL\nX\nI\n\n\n\n ,       感抗 \nL\nX\nL\n\n\n. \n. \n+ \n_ \nL\nI\nL\nU\nj L\n\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \n 电容元件的阻抗 \n 电压和电流关联参考方向下,电容的伏安关系的相量形式为  \ni\n\nC\nU\nC\nI\nu\n\n 则： \n1\nj\nj\nC\nC\nC\nC\nU\nZ\nX\nC\nI\n\n\n\n ,         容抗 \n1\nC\nX\nC\n\n\n_ \n. \n. \n+ \nC\nI\nC\nU\n1\nj C\n\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.1 阻抗和导纳 \n 导 纳 \nN0 \n. \n. \n+ \n_ \nU\nI\n(\n)\ni\ni\nu\nu\nI\nI\nI\nY\nY\nU\nU\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ni\nu\n\n\n\n\n\n\n\nI\nY\nU\n\n— 复导纳Y \n单位：S (西门子) \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n  电路的计算 — 与电阻电路分析方法相同 \n  例：p205/8-7(a)(c)写出下列电路阻抗和导纳的表达式 \nR \nL1 \nL2 \nC \nR2 \nR1 \nC2 \nC1 \n       (a)                                                 (c) \n1\n2\n1\nj\n1\nj\nj\n1\nZ\nR\nL\nC\nL\nY\nZ\n\n\n\n\n\n\n\n\n1\n1\n2\n2\n1\n1\nj\n1\nj\n1\nY\nC\nR\nR\nC\nZ\nY\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nRLC串联交流电路 \n\n\n\n\n\n\nj\nj\nj\nL\nC\nL\nC\nU\nI R\nI\nX\nI\nX\nI R\nX\nX\n\n\n\n\n\n\n\n\n\n\nC\nL\nR\nU\nU\nU\nU\n\n\n\n\n\n\n\n相量方程式： \n则 \n\n\n\n\n  \nj\n   \nj\nR\nL\nL\nC\nC\nU\nI R\nU\nI\nX\nU\nI\nX\n\n\n\n0\nI\nI\n\n设 \n（参考相量） \n\n\nj\nL\nC\nZ\nR\nX\nX\n\n\n\nR \njXL \nU\n+ \n_ \n+ \n+ \n+ \n_ \n_ \n_ \nI\nR\nU\nL\nU\nC\nU\njXC \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nRLC串联交流电路 \n 相 量 图 \n 相量图能直观地显示各相量之间的关系，特别是各相量 \n  的相位关系，它是分析和计算正弦稳态电路的重要手段.  \n  可依据元件伏安关系的相量形式和电路的KCL、KVL \n     方程定性地画出电路的相量图.  \n 可选择电路中某一相量作为参考相量. \n 通常选参考相量的初相为零.  \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nRLC串联交流电路 \n 相 量 图 \n 在画串联电路的相量图时，取电流相量为参考相量. \n 在画并联电路的相量图时，取电压相量为参考相量. \n   \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nRLC串联交流电路 \n设 L\nC\nX\nX\n\nR \njXL \nU\n+ \n_ \n+ \n+ \n+ \n_ \n_ \n_ \nI\nR\nU\nL\nU\nC\nU\njXC \nC\nU\nU\nL\nU\nI\nR\nU\nL\nC\nU\nU\n\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nRLC并联交流电路 \n1\n1\n(\nj\n)\nj\nR\nL\nC\nI\nI\nI\nI\nU\nC\nR\nL\n\n\n\n\n\n\n\n\nI\nU\nCI\nR\nI\nLI\nR\nj\nL\nX\nj\nC\nX\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nRLC并联交流电路 \nU\nR\nI\nLI\nCI\nI\n\nC\nL\nR\nI\nI\nI\nI\n\n\n\n\n\n\n\n设 L\nC\nX\nX\n\nI\nU\nCI\nR\nI\nLI\nR\nj\nL\nX\nj\nC\nX\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n 例：确定图中的V0和A0数值 \nV1 \nV2 \nV0 \nR \nL \n3V \n4V \n(a) \n答案:  (a)  U0=5V    (b)  I0=5A \nA1 \nA0 \nA \nR \n5A \n7.07A \n(b) \nC \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n 例：确定图中的A数值 \n答案:  I = 1A \nA1 \nA0 \nA \n3A \n4A \nC \nL \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n 图(a) 中各表读数为：V1为30V、V2为60V；(b)图中，V1为   \n    15V、V2为80V、V3为100V，（1）求两个电路端口的电压 \n   有效值U；（2）如果外施直流电压25V，再求各表的读数 \n(a) \nV1 \nV2 \n+ \n_ U\nR \nL \n(b) \nV1 \nV2 \nV3 \n+ \n_ U\nR \nL \nC \n答案: (1)  (a)  U=67.08V    (b)  U=25V \n              (2)  (a)  25V, 0           (b)  0, 0, 25V \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题2 \n 例：已知                                         ，求i(t), iL(t), iC(t) \ns( )\n40 2 cos3000 V\nu t\nt\n\n. \nus(t) \n+ \n_ \niL(t) \n. \n1.5kΩ \n1kΩ \n1 μF\n6\n1 H\n3\niC(t) \ni(t) \n. \nI\n+ \n_ \n. \n1.5kΩ \n1kΩ \nj1kΩ \nL\nI\nC\nI\nS\nU\n-j2kΩ \n注意：当激励取有效值相量时，响应也应取有效值相量 \neq\n2\nj1.5k\n2.5 36.9 k\nZ\n\n\n\n\n\ns\neq\n16\n36.9 mA\nU\nI\nZ\n\n\n\n8 2 98.1 mA\nC\nI\n\n\n25.3\n55.3 mA\nL\nI\n\n\n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题2 \n( )\n16 2 cos(3000\n36.9 ) mA\ni t\nt\n\n\n\n( )\n16cos(3000\n98.1 ) mA\nCi\nt\nt\n\n\n( )\n25.3 2 cos(3000\n55.3 ) mA\nLi t\nt\n\n\ns\neq\n16\n36.9 mA\nU\nI\nZ\n\n\n\n8 2 98.1 mA\nC\nI\n\n\n1\nj2\n25.3\n55.3 mA\n(1\nj2)\nj1\nL\nC\nI\nI\nI\nI\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题3 \n 例：已知U=100V, I=5A, 且    超前           ，求R, XL \nU\n53.1\nI\n5\n53.1 A\n3\nj4A\nI \n\n\n100 0\n100\n3\n3\nR\nU\nR\nI\n\n\n\n\n\n100 0\nj25\nj4\nL\nL\nU\nZ\nI\n\n\n\n\n\n\n 解法1：令 \n100 0 V\nU \n\n  ， \n25\nL\nX \n\nR\nI\nL\nI\n  则    为纯实数，   为纯虚数 \n+ \n_ \nU\n. \n. \n. \n. \njXL \nR \nI\nR\nI\nL\nI\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题3 \n 例：已知U=100V, I=5A, 且    超前           ，求R, XL \nU\n53.1\nI\n 解法2：令相量图辅助分析。 \n+ \n_ \nU\n. \n. \n. \n. \njXL \nR \nI\nR\nI\nL\nI\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦稳态电路的功率守恒 \n 混联电路参考相量的选择： \n  选择离端口最远支路电压或电流（单个元件优先、 \n \n    其中又以电阻优先） \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第8章 正弦稳态电路的分析 \n8.1 阻抗和导纳 \n8.2 简单正弦稳态电路的分析及相量图 \n8.3  正弦稳态电路的功率 \n8.4  正弦稳态电路的一般分析方法 \n8.5  最大平均功率的传输 \n8.6  正弦稳态电路的谐振 \n目   录 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第8章 正弦稳态电路的分析 \n一、瞬时功率 p ----W \n二、平均功率 P ----W \n三、无功功率 Q ----Var \n四、视在功率 S ----VA \n五、功率因数λ的提高 \n六、复功率   ----VA \n七、习题 \n_\nS\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的瞬时功率 \n 瞬 时 功 率 \n2\ncos\n,\n2 cos(\n)\nu\nU\nt i\nI\nt\n\n\n\n\n\n\n2\ncos\n2 cos(\n)\np\nu i\nU\nt\nI\nt\n\n\n\n\n\n\n\ncos\ncos(2\n)\nUI\nUI\nt\n\n\n\n\n\n\nN \n. \n. \n+ \n_ \ni \nu \n常数 \n余弦函数 \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的瞬时功率 \n( )\ncos\ncos(2\n)\np t\nUI\nUI\nt\n\n\n\n\n\n\n t \ni,u,p \n\ncos\nUI\n0 \n0\n\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的平均功率 \n 平 均 功 率 \n  可见: 1. P是一个常量，由有效值U、I及        ，(                   ) \n                  三者乘积确定，量纲：W    \ncos\nu\ni\n\n\n\n\n\n       2.当P＞0时，表示该一端口电路吸收平均功率P； \n          当P＜0时，表示该一端口电路发出平均功率|P|  \n       3. 单一无源元件的平均功率： \n,\n0,\n0\nR\nL\nC\nP\nUI P\nP\n\n\n\n                     : 感性，                   : 容性 \n0\n90\n\n\n\n90\n0\n\n\n\n-\n0\nP \n 对容性电路或感性电路：   ，始终消耗功率 \n\n\n0\n0\n1\n1\nd\ncos\ncos(2\n) d\ncos\nT\nT\nP\np t\nUI\nt\nt UI\nT\nT\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的平均功率 \n 平均功率的两种计算方法 \n1:\n2:\ncos\nRk\nP\nP\nP\nUI\n\n\n\n\nN0 \n. \n. \n+ \n_ \ni \nu \n对无源二端网络N0： \nu\ni\n\n\n\n\n\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的无功功率 \nsin\nQ\nUI\n\n  可见: 1. Q是一个常量，由有效值U、I及        ，(                   ) \n                  三者乘积确定，量纲：Var (乏)    \nsin\nu\ni\n\n\n\n\n\n                     : Q>0, 吸收无功功率 \n0\n90\n\n\n\n  正弦稳态一端口电路内部与外部能量交换的最大规模(即 \n     瞬时功率可逆部分的振幅)定义为无功功率Q，即:  \n90\n0\n\n\n\n-\n                     : Q<0, 发出无功功率 \ncos (1 cos2\n)\nsin\nsin2\np\nUI\nt\nUI\nt\n\n\n\n\n\n\n\n不可逆部分pR(t) \n可逆部分pX(t) \n       2. \n0,\n,\nR\nL\nC\nQ\nQ\nUI Q\nUI\n\n\n\n( )\ncos\ncos(2\n)\np t\nUI\nUI\nt\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的无功功率 \n 无功功率的两种计算方法 \n2\n1:\n(\n)\n2:\nsin\nXk\nk\nLk\nCk\nQ\nQ\nI\nX\nX\nQ\nUI\n\n\n\n\n\n\n\nN0 \n. \n. \n+ \n_ \ni \nu \n对无源二端网络N0： \nu\ni\n\n\n\n\n\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n7.3 正弦稳态电路的视在功率 \n 视 在 功 率 (表观功率) \ncos\ncos\nsin\nP\nUI\nS\nQ\nS\n\n\n\n\n\n\n2\n2 ,\nQ\nS\nP\nQ\ntg\nP\n\n\n\n\n  即有： \nS\nUI\n  反映电源设备的容量（可能输出的最大平均功率） \n    量纲：VA (伏安) :  \n功率三角形 \nP \nQ \nS\n\n注： 在工程上视在功率用来表示电源设备（变压器、发电\n机等）的容量，也可用来衡量发电机可能提供的最大平均功\n率（额定电压×额定电流） \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题4 \n 例：已知I1=I2=10A, U=200V, R=10Ω, f=50Hz, 电路消耗 \n      平均功率2kW，且U与I同相，试求R1、R2、L、C. \n. \n. \n+ \n_ \nU\n. \n. \nR2 \nI\n2I\nR \n1I\nj L\n\n1\nU\n+ \n_ \nR1 \n1\nj C\n\n1\n2\n5 ,\n27.6mH,\n367.7μF\nR\nR\nL\nC\n\n\n\n\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    各功率的求取. \n  正弦稳态电路的分析. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

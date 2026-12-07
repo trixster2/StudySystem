@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from sqlalchemy import func, select
@@ -186,10 +187,54 @@ def parse_document(document_id: str) -> dict:
 def _parse_pdf(path: Path) -> list[dict]:
     import pymupdf
     pages = []
+    ocr_pages: list[int] = []
     with pymupdf.open(path) as pdf:
         for i, page in enumerate(pdf):
-            pages.append({"page": i + 1, "heading": "", "text": page.get_text("text")})
+            text = page.get_text("text").strip()
+            pages.append({"page": i + 1, "heading": "", "text": text})
+            if len(text) < 20:
+                ocr_pages.append(i)
+        if ocr_pages:
+            _ocr_pdf_pages(pdf, pages, ocr_pages)
     return pages
+
+
+_OCR_SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "ocr_image.ps1"
+
+
+def _ocr_pdf_pages(pdf, pages: list[dict], indices: list[int]) -> None:
+    """扫描版 PDF 无文本层时，逐页渲染成图片走 Windows OCR（WinRT）。
+
+    依赖 scripts/ocr_image.ps1（Windows.Media.Ocr，需系统装有对应语言包）。
+    OCR 失败只影响该页文本，不中断解析。
+    """
+    if not _OCR_SCRIPT.exists():
+        return
+    import subprocess
+    import tempfile
+    import pymupdf
+    for i in indices:
+        try:
+            pix = pdf[i].get_pixmap(matrix=pymupdf.Matrix(3, 3))
+            fd, tmp_name = tempfile.mkstemp(suffix=".png")
+            import os
+            os.close(fd)
+            tmp_path = Path(tmp_name)
+            pix.save(str(tmp_path))
+            try:
+                proc = subprocess.run(
+                    ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass",
+                     "-File", str(_OCR_SCRIPT), "-ImagePath", str(tmp_path)],
+                    capture_output=True, timeout=180)
+                text = proc.stdout.decode("utf-8", errors="replace").strip()
+                if proc.returncode == 0 and text:
+                    # OCR 常在汉字间插空格，去掉 CJK 相邻空格否则 FTS/LIKE 均无法命中
+                    text = re.sub(r" +(?=[一-鿿])|(?<=[一-鿿]) +", "", text)
+                    pages[i]["text"] = text
+            finally:
+                tmp_path.unlink(missing_ok=True)
+        except Exception:
+            continue
 
 
 def _parse_pptx(path: Path) -> list[dict]:

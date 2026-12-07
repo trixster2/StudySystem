@@ -1,0 +1,170 @@
+{
+  "document_id": "doc_37bb58de2aa1fd07",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n附加题2 \n  附加题1：已知t <0时，原电路已稳定，t=0时合上S， \n     求：       时的i(t) \n0\nt\n\n\n+ \n_ \n+ \n_ \nS (t=0) \n2Ω \n2Ω \n6Ω \n10V \n6H \n+ \n_ \niL(t) \n. . \n5F \nuC(t) \ni(t) \n6V \n. \n4A \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  2：已知t <0时，原电路已稳定，t=0时打开S， \n     求：       时的i1(t)和i2(t) \n0\nt\n\n\n2A \n1Ω \n6V \n+ \n_ \n. \niL(t) \n1F \nuC(t) \n+ \n_ \n2Ω \n. . \nS (t=0) \n1A \n. \n4Ω \n1H \n4Ω \ni2(t) \ni1(t) \n. \n. \n一阶电路例题 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.8 一阶电路的三要素法 \n  初始值 f(0+) \n  稳态值 f(∞) \n 三 要 素 \n  时间常数τ \n\n\n( )\n( )\n(0 )\n( ) e\n(\n0 )\nt\nf t\nf\nf\nf\nt\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.8 一阶电路的三要素法 \n  f(0+): 初始值 \n  uC(0+),  iL(0+)：由t = 0－的等效电路中求. \n  其他初始值 ：必须由t = 0+的等效电路中求: \nt=0+时： \n 零状态下： \n   C — 电压源， L — 电流源 \n   C — 短路， L — 断路 \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.8 一阶电路的三要素法 \n  f(∞): 稳态值 \n R：由动态元件两端看进去的戴维南等效电阻 \n   C — 断路， L — 短路 \n时： \nt \n τ: 时间常数 \n,\nL\nRC\nR\n\n\n\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \n一. 零输入响应 Zero-input Response \n        电路中没有外施激励，仅由初始储能\n产生的响应，称为电路的零输入响应. \n. . \nU0 \nR \nuR \nuC \na \nb . \nS (t=0) \niC \n+ \n_ \n+ \n_ \nC \n照相机闪光灯 \n楼道声控灯 \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \n  已知：uC(0－) = U0, t=0时，S由a合向b， \n     求：       时的uC(t), iC(t)  \n0\nt\n\n\n RC 放 电 过 程 \n0\nd\nd\nC\nC\nC\nC\nRi\nu\nu\ni\nC\nt\n\n\n\n\n\nd\n0\nd\nC\nC\nu\nRC\nu\nt \n\n. . \nU0 \nR \nuR \nuC \na \nb . \nS (t=0) \n. \niC \n+ \n_ \n+ \n_ \nC \nt>0： \n_ \nR \nC \nuC \n+ \n_ \nuR \n+ \niC \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \n0\n0\n( )\n0\n( )\n0\nt\nRC\nC\nt\nC\nRC\nC\nu\nt\nU e\nt\ndu\nU\ni\nt\nC\ne\nt\ndt\nR\n\n\n\n\n\n\n\nt>0： \n_ \nR \nC \nuC \n+ \n_ \nuR \n+ \niC \n  已知：uC(0－) = U0, t=0时，S由a合向b， \n     求：       时的uC(t), iC(t)  \n0\nt\n\n\nuC(0－) = U0 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \n3、能量变化 \n0\n0\n( )\ne\n0\nd\n( )\ne\n0\nd\nt\nRC\nC\nt\nC\nRC\nC\nu\nt\nU\nt\nu\nU\ni\nt\nC\nt\nt\nR\n\n\n\n\n\n\n\n2\n2\n2\n0\n0\n0\n0\n1\n( )\n(\ne\n)\n(0)\n2\nt\nR\nC\nU\nW\ni\nt Rdt\nRdt\nCU\nW\nR\n\n\n\n\n\n\n\n\n\n\n\n结论：电容放电的过程，就是电阻消耗能量\n的过程，直至电容储能完全释放，并被电阻\n消耗完为止，电容放电过程才算完毕。 \n_ \nR \nC \nuC \n+ \n_ \nuR \n+ \niC \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \n  已知：t = 0－时， iL(0－) = I0,  求：       时的iL(t), uL(t)  \n0\nt\n\n\n RL 放 磁 过 程 \n. . \nUs \nR \nuR \nuL \na \nb . \nS (t=0) \n. \niL \n+ \n_ \n+ \n_ \nL \n0\n(0 )\n(0 )\n0\nL\nL\nL\nL\nL\nL\ni\ni\nI\nu\nRi\ndi\nu\nL dt\n\n\n\n\n\n\n\n0\nL\nL\ndi\nL\nRi\ndt \n\nR \nuR \nuL \niL \n+ \n_ \n+ \n_ \nL \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \nτ\nτ\n \nL\n0\n \nL\nL\n0\n( )\ne\n   \n(\n0) \nd\n( )\n(\n0)\nd\nt\nt\ni\nt\nI\nt\ni\nu\nt\nL\nRI e\nt\nt\nL\nR\n\n\n\n\n\n\n\n\n\nR \nuR \nuL \niL \n+ \n_ \n+ \n_ \nL \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.5 一阶电路的零输入响应 \n 综上所述,一阶电路的零输入响应变化模式相同，即： \n                                              故求一阶电路的零输入响应时， \n    确定出f(0+)和τ以后，就可以唯一地确定响应表达式. \n( )\n(0 )e\n(\n0 )\nt\nf t\nf\nt\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶RC电路的零输入响应分析 \n例：已知t < 0时，原电路已稳定，t = 0时，开关S由a\n拨向b，求：t > 0时的 uC(t) 和 i(t)。 \n. . \na \nb . \nS (t=0) \ni(t) \n2Ω \n4Ω \n6Ω \n16V \n+ \n_ \n8Ω \n0.5F \nuC(t) \n+ \n_ \n解：t < 0时，原电路已稳定。 \n电容开路 \n6\n(0 )\n16\n6V\n2\n8\n6\n\n\n\n\nC\nu\n2Ω \n6Ω \n16V \n+ \n_ \n8Ω \nuC(0-) \n+ \n_ \n(0 )\n(0 )\n6V\n\n\n\n\nC\nC\nu\nu\n初始值： \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶RC电路的零输入响应分析 \n例：已知t < 0时，原电路已稳定，t = 0时，开关S由a\n拨向b，求：t > 0时的 uC(t) 和 i(t)。 \n. . \na \nb . \nS (t=0) \ni(t) \n2Ω \n4Ω \n6Ω \n16V \n+ \n_ \n8Ω \n0.5F \nuC(t) \n+ \n_ \n解： 换路后， \n4Ω \n6Ω \n8Ω \n0.5F \n时间常数： \neq\n6 (4\n8)\n0.5\n2s\n6\n4\n8\n\n\n\n\n\n\n\n\n\nR C\n0.5\n( )\n(0 )e\n6e\nV,\n0\n\n\n\n\n\n\n\nt\nt\nC\nC\nu\nt\nu\nt\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶RC电路的零输入响应分析 \n例：已知t < 0时，原电路已稳定，t = 0时，开关S由a\n拨向b，求：t > 0时的 uC(t) 和 i(t)。 \n. . \na \nb . \nS (t=0) \ni(t) \n2Ω \n4Ω \n6Ω \n16V \n+ \n_ \n8Ω \n0.5F \nuC(t) \n+ \n_ \n解： 换路后， \n4Ω \n6Ω \n8Ω \n0.5F \n0.5\n( )\n( )\n4\n8\n0.5e\nA,\n0\n\n\n\n\n\nC\nt\nu\nt\ni t\nt\nuC(t) \n+ \n_ \ni(t) \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \n 零状态响应：初始状态为零，输入不为零所引起的 \n     电路响应.  \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \n  已知 uC(0) = 0，求：       时的uC(t), iC(t)  \n0\nt\n\n\n RC 充 电 过 程 \n_ \nUs \nR \nuR \nC \nuC \nS (t=0) \niC \n+ \n+ \n_ \n. . \n(0 )\n(0 )\n0\nC\nC\nS\nC\nC\ndu\nRC\nu\nU\ndt\nu\nu\n\n\n\n\n\n\n_ \nUs \nR \nuR \nC \nuC \niC \n+ \n+ \n_ \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \n  已知 uC(0) = 0，求：       时的uC(t), iC(t)  \n0\nt\n\n\n RC 充 电 过 程 \n_ \nUs \nR \nuR \nC \nuC \nS (t=0) \niC \n+ \n+ \n_ \n. . \n_ \nUs \nR \nuR \nC \nuC \niC \n+ \n+ \n_ \nτ\nτ\n \n \nC\nS\n \n \nC\nS\nS\nC\n( )\n(1\ne\n)\n(1\ne\n)\n(\n0)\nd\n( )\ne\ne\n(\n0)\nd\nt\nt\nRC\nS\nt\nt\nRC\nu\nt\nU\nU\nt\nu\nU\nU\ni\nt\nC\nt\nt\nR\nR\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \nτ\nτ\n \n \nS\nS\n \n \nS\nS\n( )\n(1\ne\n)\n(1\ne\n)\n(\n0)\nd\n( )\ne\ne\n(\n0)\nd\nt\nt\nRC\nC\nt\nt\nC\nRC\nC\nu\nt\nU\nU\nt\nu\nU\nU\ni\nt\nC\nt\nt\nR\nR\n\n\n\n\n\n\n\n\n\n\n\n\n\n  RC电路的零状态响应曲线 \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.7 一阶电路的完全响应 \n全响应＝零输入响应＋零状态响应\n这是线性动态电路的一个基本性质，是响应可以叠加的一种体现。 \n\n\n( )\n( )\n(0 )\n( ) e\n(\n0 )\nt\nf t\nf\nf\nf\nt\n\n\n\n\n\n\n\n\n\n 注意：零状态只对uC(t)和 iL(t)而言！ \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.7 一阶电路的完全响应 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \n  例：已知t <0时，原电路已稳定，t=0时合上S， \n     求：       时的uC(t), u0(t) \n0\nt\n\n\n. . \nS (t=0) \n1V \n1F \n2Ω \n1Ω \nuC(t) \nu0(t) \n+ \n_ \n+ \n_ \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \n1.5\n2\n( )\n(1 e\n)V (\n0 )\n3\nt\nC\nu\nt\nt\n\n\n\n\n\n\n1.5\n0\n1\n2\n( )\n1\n( )\ne\nV (\n0 )\n3\n3\nt\nC\nu t\nu\nt\nt\n\n\n\n\n\n\n0 \nuC,  u0 \nt \n1V . \n. \n2 V\n3 . \n1 V\n3\nuC(t) \nu0(t) \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.6 一阶电路的零状态响应 \n 充 电 效 率η  \n( )\n100%\n( )\n( )\nC\nR\nC\nW\nW\nW\n\n\n\n\n\n2\n2\ns\n1\n( )\n( )\n2\n2\nC\nC\nC\nW\nCu\nU\n\n\n2\n2\n2\nS\nR\nC\ns\n0\n0\n( )\nd\n(\ne\n) d\n2\nt\nRC\nU\nC\nW\nRi\nt\nR\nt\nU\nR\n\n\n\n\n\n\n\n\n50%\n\n\n\n        电源提供的电能一半转化为电场能量储\n存在电容中，另一半被电阻消耗掉。 \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶电路三要素法求解步骤1 \n6.4  三要素法 \n1、求t<0电路中的uC(0-) ； \n2、根据换路定理得到uC(0+) ； \n      并在0+等效电路中求其它f(0+)； \n3、在换路后的稳态电路中求f(∞)； \n4、求时间常数τ； \n5、将数据代入三要素法公式； \n6、画曲线（从f(0+)变化到f (∞)）。 \n \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶电路三要素法求解步骤2 \n6.4  三要素法 \n1、求t<0电路中的uC(0-) ； \n2、根据换路定理得到uC(0+) ； \n3、在换路后的稳态电路中求uC(∞)； \n4、求时间常数τ； \n5、将数据代入三要素法公式，得到uC(t) ； \n6、根据其他响应与uC(t) 之间关系求其他f(t);  \n6、画曲线（从f(0+)变化到f (∞)）。 \n \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n  例：已知t < 0时，原电路已稳定，t=0时，S由a合向b， \n     求：       时的iL(t), i(t)  \n0\nt\n\n\n. . \niL(t) \na \nb . \nS (t=0) \ni(t) \n2Ω \n4Ω \n6Ω \n3Ω \n12V \n+ \n_ \n. \n. \n8Ω \n1H \n7\n2\n( )\ne\nA (\n0 )\n3\nt\nLi t\nt\n\n\n\n\n7\n2\n( )\ne\nA (\n0 )\n9\nt\ni t\nt\n\n\n\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知t <0时，原电路已稳定，t=0时合上S， \n     求：       时的iL(t) \n0\nt\n\n\n. . \nS (t=0) \n2Ω \n1Ω \n5H \n16V \n+ \n_ \ni \niL \n5i \n1Ω \n例3 \n4\n4\n( )\n9.6\n(12\n9.6)e\n9.6\n2.4e\nA (\n0 )\nt\nt\nLi t\nt\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4\n( )\n9.6\n2.4e\nA (\n0 )\nt\nLi t\nt\n\n\n\n\n\n0 \niL/A \nt \n. \n. \n12 \n9.6 \n例3 \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.8 一阶电路的三要素法 \n10\n15\nL\n( )\n6(1\ne\n)V\n(\n0 )\n( )\n3\n2e\nA\n(\n0 )\nt\nC\nt\nu\nt\nt\ni\nt\nt\n\n\n\n\n\n\n\n\n\n\n答案 \n  例：已知t <0时，原电路已稳定，t=0时合上Q， \n     求：       时的iL、uC和iS。 \n0\nt\n\n\n0.1H \nQ(t=0) \niL \n6V \n3Ω \n+ \n_ \n10kΩ \n1A \n3Ω \n+ \n_ uC \niS \n10μF \n4\n-10\n15\nS( )\n+\n+\n1\n6\n10\n+2\nA\n(\n0 )\n3\nt\nt\nC\nL\nL\ndu\ndi\nL\ni\nt\nC\ni\ne\ne\nt\ndt\ndt\n\n\n\n\n\n\n\n\n\n   含L和C \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.8 一阶电路的三要素法 \n0.1H \niL \n6V \n3Ω \n+ \n_ \n10μF \n10kΩ \n1A \n3Ω \n+ \n_ uC \n  t >0时: \niC \nuL \n+ \n_ \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n1.5\n1\n5\n1\n( )\n(\ne\n)V\n(\n0 )\n2\n3\n6\nt\nC\nu\ni t\nt\n\n\n\n\n\n\n   利用三要素法求出uC(t)和iL(t)： \n8\n2( )\n3\n(0.5\n0.25e\n)A\n(\n0 )\nt\nL\ni t\ni\nt\n\n\n\n\n\n\n一阶电路例题 \n1.5\n10\n1\n(\ne\n)V\n(\n0 )\n3\n3\nt\nC\nu\nt\n\n\n\n\n\n8\n(2.5\n0.25e\n)A\n(\n0 )\nt\nLi\nt\n\n\n\n\n\n   再求出i1(t)和i2(t)： \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    同时含L和C的特殊电路分析. \n    含受控源的一阶电路分析. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

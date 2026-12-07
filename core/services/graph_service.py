@@ -60,6 +60,7 @@ def _question_dict(q: Question) -> dict:
         "stem": q.stem, "options": json.loads(q.options_json or "[]"),
         "answer": q.answer, "explanation": q.explanation,
         "year": q.year, "source_document_id": q.source_document_id,
+        "code": q.code, "image_path": q.image_path,
         "status": q.status, "created_at": q.created_at.isoformat(),
     }
 
@@ -182,13 +183,15 @@ def approve_concept(concept_id: str) -> dict:
 def create_question(course_id: str, stem: str, qtype: str = "choice",
                     options: list[str] | None = None, answer: str = "",
                     explanation: str = "", year: str = "",
-                    source_document_id: str = "", status: str = "draft") -> dict:
+                    source_document_id: str = "", status: str = "draft",
+                    code: str = "", image_path: str = "") -> dict:
     with get_session() as s:
         q = Question(
             id=new_id("question"), course_id=course_id, qtype=qtype, stem=stem,
             options_json=json.dumps(options or [], ensure_ascii=False),
             answer=answer, explanation=explanation, year=year,
             source_document_id=source_document_id, status=status,
+            code=code, image_path=image_path,
         )
         s.add(q)
         s.commit()
@@ -423,8 +426,14 @@ def get_concept_graph(course_id: str, include_questions: bool = False) -> dict:
                                   "target": r.target_id,
                                   "relation_type": r.relation_type,
                                   "score": r.score})
+        # 层级边：parent_id 不是 relations 表里的边，但图需要它才能成树
+        for c in concepts:
+            if c.parent_id and c.parent_id in node_ids:
+                edges.append({"id": f"parent_{c.id}", "source": c.parent_id,
+                              "target": c.id, "relation_type": "parent_of",
+                              "score": 0.0})
         return {"course_id": course_id, "nodes": nodes, "edges": edges,
-                "note": "层级(parent_id)与前置(prerequisite_*)是不同关系，分别表达"}
+                "note": "parent_of 是层级(parent_id)，prerequisite_* 是前置依赖，两者不同"}
 
 
 def get_prerequisite_chain(entity_type: str, entity_id: str,

@@ -1,0 +1,245 @@
+{
+  "document_id": "doc_7dc4e0f49771ac16",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  作 业 1 \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  作 业 2 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nA \nC \nB \nZ1 \nZ1 \nZ1 \nA\nI\nC\nI\nB\nI\n1I\nZ \n. \n阻抗Z跨接在端线之间，不影响其他的负载阻抗Z1 \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nOC\n220 0 V\nU\n\n\n  例：已知对称三相电源（顺序）                          ， \n     负载                       ，试求:  \n     线电流     及A相负载消耗的平均功率P1. \nAB\n380 30 V\nU\n\n\n40\nj30\nZ \n\n\nA\nI\n3\neq\nZ\nZ\n\nA \nC \nB \nZ \nZ \nZ \nA\nI\nC\nI\nB\nI\n1I\nZ \n. \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \nA\n30\n60 A\nI\n\n\nA \nB \nC \nZ \nA\nI\nB\nI\nC\nI\n. \n. \n. \n. \n. \n. \nZ \nZ \n  例：已知对称三相电源电压（顺序）                           ， \n     负载阻抗                      ，试求各线电流                 及电路 \n     消耗的总平均功率P。若AB间负载断开，试求线电流    。 \n22 60\nZ \n\n\nAB\n380 30 V\nU\n\n\nA\nB\nC\nI\nI\nI\n、、\nA\nI\nB\n30\n180 A\nI\n\n\nC\n30 60 A\nI\n\n\n9900W\nP \nA\n17.3\n90 A\nI\n\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \n 例：已知对称三相电源的线电压Ul = 380V, r = 10Ω,  \n      R = 90Ω, Z = 21+j48Ω, 求IZ  \nr \n. \nA \nr \n. \nB \nr \n. \nC \nR \nR \nR \nZ \nA’ \nB’ \nC’ \nZI\n286 30\n4.77\n23.1 A\n4.77A\n36\nj48\nZ\nZ\nI\nI\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \n 解：利用戴维南定理求解 \noc\nU\n  1. 求 \n'\n'\noc\nBC\nBC\nBC\n30\n3\n30 10\n4\nU\nU\nU\nU\n\n\n\n\n令 BC\n380 0 V\nU\n\n\n, 则 oc\n286 0 V\nU\n\n\nR’ = 30Ω \nr \n. \nA \nr \n. \nB \nr \n. \nC \n. \nR’ \nR’ \nR’ \n. \n. \n. \nA’ \nB’ \nC’ \noc\nU\n+ \n_ \nN’ \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \neq\nZ\n  2. 求 \n10Ω \n10Ω  \n. \n10Ω  \n. \n30Ω  \n30Ω  \n30Ω \n. \n. \n. \nA’ \nB’ \nC’ \neq\nZ\nN’ \n×  \n×  \neq\n20 60\n15\n20\n60\nZ\n\n\n\n\n\n此时为一平衡电桥： \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.3 负载三角形联结的三相电路 \n  3.  \n286 0\n4.8\n53.1 A\n4.8A\n36\nj48\nZ\nZ\nI\nI\n\n\n\n\n\n\n\nZeq \noc\nU\n+ \n_ \n21+j48Ω \nZ\nI\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.5 三相功率的测量 \n 三相功率的测量（两瓦特表法） \nA A\nB B\nC C\nA A\nB B\nC\nA\nB\nA\nC\nA\nB\nC\nB\n( )\n(\n)\n(\n)\n(\n)\np t\nu i\nu i\nu i\nu i\nu i\nu\ni\ni\nu\nu\ni\nu\nu\ni\n\n\n\n\n\n\n\n\n\n\n\n\nAC\nA\nBC\nB\n0\nAC\nBC\nB\nA\n1\n( )\ncos(\n)\ncos(\n)\nT\nu\nu\ni\ni\nP\np t dt\nU\nI\nU\nI\nT\n\n\n\n\n\n\n\n\n\n\nA\nB\nC\n0\ni\ni\ni\n\n\n\n对称或 \n不对称 \n三相电路 \n. \n. \n. \n* * \n* \n* W2 \nW1 \n. \n. \n. \n. \nA \nB \nC \n  可见等式右端两式分别对应两个瓦特表的读数. \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.5 三相功率的测量 \n 三相功率的测量（两瓦特表法） \n对称或 \n不对称 \n三相电路 \n. \n. \n. \n* * \n* \n* W2 \nW1 \n. \n. \n. \n. \nA \nB \nC \n  可见等式右端两式分别对应两个瓦特表的读数. \n  电流线圈串联“*”：电流流入端； \n  电压线圈并联“*”：电压正极性端. \nAC A\nBC B\nAC\nBC\nB\nA\ncos(\n)\ncos(\n)\nu\nu\ni\ni\nP\nU\nI\nU\nI\n\n\n\n\n\n\n\n\n  “*”：同名端 \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.5 三相功率的测量 \n  实际中一般用三块表同时测量： \n 1. 电压表 \n 2. 电流表 \n 3. 功率表 \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9845.5W\nP \nA\n30\n60 A\nI\n\n\n  例：已知顺序对称三相电源线电压                             ，\n阻抗                         。试求线电流     ，电路消耗的总平均\n功率P及瓦特表的读数。 \nAB\n380 30 V\nU\n\n\n1\n22 60\nZ \n\n\nA\nI\nZ1 \nZ1 \nZ1 \nC \nA . \n. \n. \nB \nA\nI\nW \n*  \n*  \nW\n0W\nP \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第11章 非正弦周期电流电路 \n11.1 非正弦周期信号 \n11.2 非正弦周期函数分解为傅里叶级数 \n11.3  非正弦周期电流电路的有效值和平均功率 \n目   录 \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  电力工程和电子工程中，除了遇到前面已经讨论的直流与 \n     正弦信号激励外，还会遇到激励和响应随时间不按正弦 \n     规律变化的电路，如电信工程方面传输的各种信号大多 \n     就是按非正弦规律变动的。本章讨论非正弦周期电流电路 \n     的分析。 \n 非正弦周期交流信号的特点: \n  不是正弦波 \n 按周期规律变化 \n11.1 非正弦周期信号 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 信号发生器 \n 电路中有非线性元件 \n 由不同频率的正弦信号共同作用的电路等 \n 非正弦周期信号的产生： \n 半波整流电路的输出信号  \n11.1 非正弦周期信号 \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n T \nt \n脉冲信号 \n11.1 非正弦周期信号 \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n非线性负载 \n二极管、晶闸管只在半周导通，\n正弦电压被「切」出畸变电流。 \n开关器件 \n变频器、开关电源高频通断，\n输出天生就是脉冲与方波。 \n铁芯饱和 \n变压器励磁电流因磁化曲线非线\n性，正弦电压下仍是尖顶波。 \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n常见的四类非正弦周期波形（都满足 f(t) = f(t + T)） \n方波 · 逆变器 \n三角波 · 扫描 \n全波整流 · 直流电源 \n锯齿波 · 时基 \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n  狄里赫利(Dirichlet)条件： \n  1. 在一个周期内只含有有限个第一类不连续的点； \n  2. 在一个周期内只含有有限个极值点； \n  3. 在一个周期内函数绝对值的积分为有限值： \n\n\n\nT\ndt\nt\nf\n0\n)\n(\n     任何一个满足狄利赫利条件的非正弦周期信号f(t),\n均可以分解成傅里叶级数。 \n0\nm\n1\n( )\ncos(\n)\nk\nk\nk\nf t\nF\nF\nk\nt\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n  设一个非正弦周期信号(函数)可分解为： \n     一个恒定分量与一系列不同角频率的正弦量之和 \nF0 — 恒定分量（直流分量）: ( )\nf t 在一周内的平均值 \n展开式可用公式计算或查表 \n1m\n1\ncos(\n):\nF\nt\n\n\n\n基波，一次谐波: \n为基波频率 \n2\nT\n\n\n  :高次谐波 \nk\n(\n2,3,\n)\nk \n：\nm cos(\n)\nk\nk\nF\nk t\n\n\n\n为k次谐波角频率 \n0\nm\n1\n( )\ncos(\n)\nk\nk\nk\nf t\nF\nF\nk\nt\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.1 非正弦周期信号 \n+ \n_ \n含有R、 \nL、C \n的线性 \n电路 \nus(t) \ns\n0\nm\n1\n( )\ncos(\n)\nk\nk\nk\nu t\nU\nU\nk t\n\n\n\n\n\n\n\n\n+ \n_ \n+ \n_ \n+ \n_ \n含有R、 \nL、C \n的线性 \n电路 \nus(t) \n… \n+ \n_ \nU0 \nu1(t) \nu2(t) \n0\n1\n2\n( )\n( )\nU\nu t\nu t\n\n\n\n\n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n  1. 根据线性电路的叠加原理，非正弦周期信号作用下的线 \n         性电路稳态响应可以视为一个恒定分量和无穷多个正弦 \n        分量单独作用下各稳态响应分量之叠加。因此，非正弦 \n         周期信号作用下的线性电路稳态响应分析可以转化成直 \n         流电路和正弦电路的稳态分析  \n 分析方法：谐波分析法 \n  2. 应用电阻电路计算方法计算出恒定分量作用于线性电路 \n         时的稳态响应分量  \n   利用直流稳态方法：C — 断路， L — 短路 \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n  3. 应用相量法计算出不同频率正弦分量作用于线性电路时 \n        的稳态响应分量  \n 谐波分析法 \n  4. 对各分量在时间域(瞬时值形式)进行叠加，即可得到 \n    线性电路在非正弦周期信号作用下的稳态响应 \n   各次谐波单独作用时，利用相量法： \n1\n,\nLk\nCk\nX\nX\nk C\nL\nk\n\n\n\n\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n 谐波分析法 \n① \n分解激励 \n把 u(t) 展开成直流分量 + 基波 + 各次谐波。 \n② \n逐次单独计算 \n每个频率单独用相量法，阻抗按 kω 重新取值。 \n③ \n时域叠加 \n各次响应写回瞬时值，再相加得到真实波形。 \n红线：不同频率的相量不能直接相加，只能在时域把瞬时值叠加。 \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n方波的频谱 \n基波 \n取到 5 次谐波的叠加 \n幅值为 Uₘ 的方波 \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n幅度频谱（离散谱线） \n① 周期信号的频谱是离散谱线，只出现在 kω 上。 \n② 幅度按 1/k 衰减，高次谐波贡献越来越小。 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n  例: 已知 \n  求： \n1\n2 , ( )\n(10 100cos\n40cos3\n)V,\nR\nL\nu t\nt\nt\nC\n\n\n\n\n\n\n\n\n\n\n( ),\n( ),\n( )\nC\nL\ni t i t i t\n. \n. \n. \n. \nR \nL  \nR \nC  \ni(t) \niL(t) \niC(t) \nu(t) \n+ \n_ \n0\n0\n0\n5A,\n0A,\n5A\nL\nC\nI\nI\nI\n\n\n\n1\n1\n1\n25\n45 A,\n25 45 A,\n25 2A\nL\nC\nI\nI\nI\n\n\n\n\n\n2\n2\n2\n4.5\n71.6 A,\n13.5 18.4 A,\n14.2\n0.04 A\nL\nC\nI\nI\nI\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n  例: 已知 \n  求： \n1\n2 , ( )\n(10 100cos\n40cos3\n)V,\nR\nL\nu t\nt\nt\nC\n\n\n\n\n\n\n\n\n\n\n( ),\n( ),\n( )\nC\nL\ni t i t i t\n. \n. \n. \n. \nR \nL  \nR \nC  \ni(t) \niL(t) \niC(t) \nu(t) \n+ \n_ \n( )\n5\n25 2 cos(\n45 )\n4.5 2 cos(3\n71.6 ) A\nLi t\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n( )\n25 2 cos(\n45 ) 13.5 2 cos(3\n18.4 ) A\nCi\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n( )\n5\n50cos\n14.2 2 cos(3\n0.04 ) A\ni t\nt\nt\n\n\n\n\n\n\n\n\n\n\n各分量以瞬时值叠加 ! \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n  例：已知                                \n求： \ns\ns\n( )\n(2 10cos5 ) V, ( )\n4cos4 A ,\nu t\nt\ni t\nt\n\n\n\n( )\nLi\nt\n+ \n_ \n. \n. \n. \n. \n1Ω \nus(t) \n1H \n1F \nis(t) \niL(t) \n( )\n[2\n0.41cos(5\n168.2 )\n0.26cos(4\n165.1 )] A\nLi t\nt\nt\n\n\n\n\n\n0\n2A\nLI\n\n1\n0.29\n168.2 A\nL\nI\n\n\n2\n0.18\n165.1 A\nL\nI\n\n\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.2 非正弦周期函数分解为傅里叶级数 \n  例：已知                          , 若u0(t)中\n不含 \n  基波，与ui(t)中的三次谐波完全相同，试确定C1和C2 \n4\n10 rad/s ,\n1mH ,\n1k\nL\nR\n\n\n\n\n. \n. \n. \n. \nR \nL  \nC2  \nui(t) \n+ \n_ \nC1  \nu0(t) \n+ \n_ \n1\n2\n1\n10μF\nC\nL\n\n\n\n\n\n2\n2\n1\n1\n1.25μF\n1\n3\nC\nL\nC\n\n\n\n\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n  例：已知 \n                                              \n      求： \n( )\n(60\n60 2 cos\n60 2 cos2\n) V,\n60 ,\nu t\nt\nt\nR\n\n\n\n\n\n\n\n1\n2\n( ),\n( ),\n( )\nC\ni t i t\nu t\n1\n2\n1\n2\n1\n1\n100 ,\n400 ,\n100 ,\nL\nL\nC\nC\n\n\n\n\n\n\n\n\n\n\n\n. \n. \nL2 \nR \ni1(t) \nuC(t) \nu(t) \n+ \n_ \nC1  \nL1  \ni2(t) \nC2  \n+ \n_ \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n  1：60V作用： \n. \n. \nI10 \nUC0 \n60V \n+ \n_ \nI20 \n+ \n_ \n60Ω \n10\n20\n0\n1A,\n0,\n60V\nC\nI\nI\nU\n\n\n\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n  2：                     作用： \n60 2 sin\nV\nt\n\n. \n. \nR \n+ \n_ \n+ \n_ \n60V\nj100Ω \n11\nI\n21\nI\nj100Ω \n-j400Ω \n-j100Ω \n1\nC\nU\n11\n21\n1\n0.6\n90 A,\n0.45\n90 A,\n45 180 V\nC\nI\nI\nU\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n  3：                     作用： \n60 2 sin\nV\nt\n\n. \n. \nR \n+ \n_ \n+ \n_ \n60V\nj200Ω \n12\nI\n22\nI\nj200Ω \n-j200Ω \n-j50Ω \n2\nC\nU\n12\n22\n2\n0.3\n90 A,\n0A,\n0V\nC\nI\nI\nU\n\n\n\n\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n1( )\n[1\n0.6 2 cos(\n90 )\n0.3 2 cos(2\n90 )] A\ni t\nt\nt\n\n\n\n\n\n\n\n2( )\n0.45 2 cos(\n90 ) A\ni t\nt\n\n\n\n( )\n[60\n45 2 cos(\n180 )] V\nC\nu\nt\nt\n\n\n\n\n例题 \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n非正弦周期量的有效值 \n 非正弦周期量幅值、平均值、有效值 \n  周期量有效值的定义：  \n2\n0\n1\n( )\nT\nF\nf\nt dt\nT \n  平均值：  0\n0\n1\n( )d\nT\nF\nf t\nt\nT\n\n  幅值：峰值  \n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n 非正弦周期量有效值 \n  非正弦周期量：  \n0\nm\n1\n( )\ncos(\n)\nk\nk\nk\nf t\nF\nF\nk t\n\n\n\n\n\n\n\n\n  将f(t)代入有效值定义式，并利用三角函数的正交性:  \n2\n2\n0\n0\n0\nd\n,\n1\nT\nT\ni\nF\nt\nF\n\n\n0\nm\n0\n1\n2\ncos(\n)\n,\nd\n0\nT\nk\nk\nF F\nk t\nt\nT\nii\n\n\n\n\n\n2\n2\n2\n2\nm\nm\n0\n1\ncos (\n)d\n,\n2\nT\nk\nk\nk\nk\nF\nF\nk\ni\nt\nt\nF\nT\nii\n\n\n\n\n\nm\nm\n0\n1\n2\ncos(\n)\ncos(\n)d\n0 (\n,\n)\nT\nk\nk\nq\nq\nF\nk t\nF\nq t\nt\nk\nq\ni\nT\nv\n\n\n\n\n\n\n\n\n\n2\n0\n1\n( )\nT\nF\nf\nt dt\nT \nm\n2\nk\nk\nF\nF\n\n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n  则有：  \n2\n2\n2\n2\n2\n0\n1\n0\n1\nk\nk\nk\nF\nF\nF\nF\nF\nF\n\n\n\n\n\n\n\n\n\n…\n…\n  非正弦周期电流的有效值:  \n2\n2\n2\n2\n2\n2\n0\n1\n2\n3\n0\n1\n...\nk\nK\nI\nI\nI\nI\nI\nI\nI\n\n\n\n\n\n\n\n\n  非正弦周期电压的有效值:  \n2\n2\n2\n2\n2\n2\n0\n1\n2\n3\n0\n1\n...\nk\nK\nU\nU\nU\nU\nU\nU\nU\n\n\n\n\n\n\n\n\n\n  以上两式表明，非正弦周期电流或电压的有效值为其直流 \n    分量和各次谐波分量有效值的平方和的平方根  \n  注意：使用公式时一定要准确  \n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例： ( )\n(2\n6 2 cos\n4 2 cos3\n) A\ni t\nt\nt\n\n\n\n\n\n求其有效值 \n2\n2\n2\n2\n6\n4\n56\n7.48A\nI \n\n\n\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n 非正弦周期电流电路的平均功率 \n  如图所示一端口N的端口电压u(t)和电流i(t)的关联参考 \n    方向下，一端口电路吸收的瞬时功率和平均功率为：  \n0\n1\n( )\n( )\n( ),\n( )\nT\np t\nu t\ni t\nP\np t dt\nT\n\n\n\nN \ni(t) \nu(t) \n+ \n_ \n. \n. \n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n 非正弦周期电流电路的平均功率 \n  一端口电路的端口电压u(t)和电流i(t)均为非正弦周期量， \n    其傅里叶级数形式分别为 : \n0\nm\n1\n( )\ncos(\n)\nk\nuk\nk\nu t\nU\nU\nk t\n\n\n\n\n\n\n\n\n0\nm\n1\n( )\ncos(\n)\nk\nik\nk\ni t\nI\nI\nk t\n\n\n\n\n\n\n\n\n  在图示关联参考方向下，一端口电路吸收的平均功率 : \n0\n0\n1\n1\n( )\n( )\n( )\nT\nT\nP\np t dt\nu t\ni t dt\nT\nT\n\n\n\n\n\n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n 非正弦周期电流电路的平均功率 \n 将上式进行积分，并利用三角函数的正交性：  \n0 0\n0 0\n0\n0\n,\n1\nTU I dt\nU I\nP\nT\ni\n\n\n0\nm\n0\n1\ncos(\n)\n0\n,\nT\nk\nik\nU I\nk t\ndt\nii\nT\n\n\n\n\n\n0\nm\n0\n1\ncos(\n)\n0\n,\nT\nk\nuk\nI U\nk t\ndt\nT\niii\n\n\n\n\n\nm\nm\n0\nm\nm\n1\ncos(\n)\ncos(\n)\ncos(\n)\nos\n,\nc\n2\nT\nk\nuk\nk\nik\nk\nk\nuk\nik\nk\nk\nZk\nk\nU\nk t\nI\nk t\ndt\nT\nU\nI\nv\nU I\nP\ni\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n11.3 非正弦周期电流电路的有效值、平均值和平均功率 \n 非正弦周期电流电路的平均功率 \nm\nm\n0\n1\ncos(\n)\ncos(\n)\n0\n,\n(\n)\nT\nk\nuk\nq\niq\nU\nk t\nI\nq t\ndt\nk\nq\nT\nv\n\n\n\n\n\n\n\n\n\n\n故：  \n0\n0\n0\n1\n1\ncos\nk\nk\nZk\nk\nk\nk\nP\nP\nP\nU I\nU I\n\n\n\n\n\n\n\n\n\n\n 上式表明：不同频率的电压与电流只构成瞬时功率，不能 \n  构成平均功率，只有同频率的电压与电流才能构成平均功\n率  \n 电路的平均功率等于直流分量和各次谐波分量各自产生的 \n  平均功率之和，即平均功率守恒  \n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3\n3\n( )\n50+400 2 cos(10\n90 ) +\n2cos(2 10\n180 )V\nu t\nt\nt\n\n\n\n\n\n5.22kW\nP \n413V\nU \n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n100 μF\n3\nC \n+\n—\nL\nC1\nC2\nR3\ni\nR\niR\nS( )\nu t\nS( )\ni t\n+\n—\n( )\nu t\n10\nR \n\n3\n30\nR \n\n3\n( )\n15 6cos(2 10\n45 ) V\nu t\nt\n\n\n\n\n\n 11-19 \n10mH\nL \n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    非正弦周期电流电路分析. \n  非正弦周期电流电路平均值计算. \n  非正弦周期电流电路平均功率计算. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

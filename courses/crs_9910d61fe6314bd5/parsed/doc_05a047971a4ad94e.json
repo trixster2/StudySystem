@@ -1,0 +1,165 @@
+{
+  "document_id": "doc_05a047971a4ad94e",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 作  业 \n  13-23"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第13章 二端口网络 \n13.1 二端口网络概述 \n13.2 二端口网络的方程和参数 \n13.3  二端口网络的等效电路 \n13.4  二端口网络的网络函数 \n13.5  二端口网络的特性阻抗与实验参数 \n13.6  二端口网络的连接 \n13.7  回转器 \n目   录"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n\n\n1\n1\n1\n1\n1\n2\n2\n2\n2\n2\n1\n1\n1\n1\n1\n2\n1\n2\n2\n2\n2\n2\nU\nU\nU\nU\nU\nU\nU\nU\nU\nU\nI\nI\nI\nI\nZ\nZ\nZ\nZ\nZ\nI\nI\nI\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nN1 \n1 \n1' \n2 \n2' \n+ \n_ \n+ \n_ 2\nU\nN2 \n1 \n1' \n2 \n2' \n+ \n_ \n+ \n_ \n2\nI\n+ \n_ \n1\nU\n+ \n_ \n1I\n2\nI\n2\nU\n1\nU\n1\nU\n1I\n2\nU"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 二端口网络的并联 \n满足并联的特点：端口电压相等； \n                                端口总电流为两子网络端口电流之和。 \nN1 \n1 \n1' \n2 \n2' \n1I\n+ \n_ \n+ \n_ \nN2 \n1 \n1' \n2 \n2' \n+ \n_ \n+ \n_ \n+ \n_ 1\nU\n+ \n_ \n1I\n2\nU\n2\nU\n1\nU\n2\nU\n1\nU\n2I\n2I\n2I\n1I\n1\n2\nY\nY\nY\n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n. \n. \n+ \n_ \n2\nU\n2I\n. \n. \n+ \n_ \n1\nU\n1I\n N2 \n. \n. \n+ \n_ \n2\nU\n2I\n. \n. \n+ \n_ \n1\nU\n1I\n N1 \n1I\n+ \n_ \n1\nU\n+ \n_ \n2\nU\n2I\n1 \n1’ \n2’ \n2 \n N \n \n \n[T] \n 二端口网络的级联 \n1\n1\n2\n2\n1\n2\n1\n2\n1\n2\n1\n2\n1\n2\n1\n1\n2\n2\n1\n2\n1\n2\n1\n2\n1\n2\nA\nB\nA\nB\nA A\nB C\nA B\nB D\nT\nT T\nC\nD\nC\nD\nC A\nD C\nC B\nD D\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 注意：等效T参数是由级联二端口网络从左向右乘！"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 二端口网络的串并联 \n1\n2\nH\nH\nH\n\n\n N2 \n. \n. \n1 \n1’ \n+ \n_ \n1\nU\n1I\n. \n. \n. \n. \n2’ \n2 \n+ \n_ \n2\nU\n2I\n N1"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n二端口网络如图所示，求短路导纳矩阵Y和开路阻抗矩阵Z。 \n1\n0\n2\nS\n3\n5\n4\n4\nY\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n0\n6\n4\n5\n5\nZ\nY \n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 13-16：已知                                          , 求ZL=? 时可获得 \n    最大平均功率，并求此Pmax值 \n0.5\nj25\nj0.02S\n1\nA\nB\nC\nD\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA\nB\nC\nD\n\n\n\n\n\n\n N \ns\n1 0 A\nI\n\n\nZL \n15Ω \n10Ω \nmax\n200\n1W\n4\n50\nP\n\n\n\n  当ZL= 50Ω时可获最大平均功率， \ns\neq\ns\nDZ\nB\nZ\nCZ\nA\n\n\n\ns\noc\ns\nU\nU\nCZ\nA\n\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 解： \n2\n1\n2 15(\n)\nU\nU\nI\n\n\n\n15Ω \n10Ω \n+ \n_ \n2\nU\n2I\n+ \n1\nU\n1I\n. \n. \n. \n. \n_ \n1\n2\n2\n0.1\n2.5(\n)\nI\nU\nI\n\n\n\n*\n1\n15\n0.1S\n2.5\nT\n\n\n\n\n\n\n\n\n'\n'\n'\n*\n'\n'\n0.5\nj0.3\n15\nj25\n0.05\nj0.05S\n2.5\nj2.5\nA\nB\nA\nB\nT\nT\nC\nD\nC\nD\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'\n2\n'\ns\noc\n2\n'\n0\n1\n10 2\n45 V\n|\nI\nU\nU\nI\nC\n\n\n\n\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n'\n2\n'\nsc\ns\n2\n'\n0\n1\n|\nU\nI\nI\nI\nD\n\n\n\n'\noc\neq\n'\nsc\n50\nU\nD\nZ\nC\nI\n\n\n\n\n则 \nmax\n200\n1W\n4\n50\nP\n\n\n\n故当ZL= 50Ω时可获最大平均功率，"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 理想回转器（线性、非互易二端口网络） \n一、电路模型及其方程 \n1 \n1' \n2 \n2' \n1i\n2i\n+ \n_ \n+ \n_ \n1u\n2\nu\ng(r) \n        回转器是一种二端口元\n件，可以用晶体管或运算放\n大器的电路来实现。理想回\n转器的电路模型如图所示，\n图中箭头表示回转方向。 \n 在图示参考方向下，理想回转器端口的伏安关系为： \n1\n2\n1\n2\n2\n1\n2\n1\ni\ngu\nu\nri\ni\ngu\nu\nri\n\n\n\n\n\n\n\n\n\n\n或\n r——回转电阻 \n g——回转电导"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n. \n. \n. \n. \n1 \n1’ \n2 \n2’ \ng(r) \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \n1\n2\ni\ngu\n\n2\n1\n1\n(\n)\ni\ng u\ngu\n\n\n 如果回转方向相反， \n(\n)\ng\ng\n\n1 \n1' \n2 \n2' \n1i\n2i\n+ \n_ \n+ \n_ \n1u\n2\nu\ng(r) \n1\n2\n2\n1\ni\ngu\ni\ngu\n\n\n\n\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n1 \n1' \n2 \n2' \n1i\n2i\n+ \n_ \n+ \n_ \n1u\n2\nu\ng(r) \n1\n2\n2\n1\ni\ngu\ni\ngu\n\n\n\n\n\n( )\n(S)\n\ng\nT\ng\n1\n0\n0\n\n\n\n\n\n\n\n\n\n\nu\nri\nu\nri\n1\n2\n2\n1\n\n\n\n\n\n( )\n(S)\n\nr\nT\nr\n0\n1\n0\n\n\n\n\n\n\n\n\n 回转器的传输参数 \n1\n2\n2\n1\n2\n2\n(\n)\n(\n)\nu\nAu\nB\ni\ni\nCu\nD\ni\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 由端口方程，可作出回转器的等效电路： \n1\n2\n2\n1\ni\ngu\ni\ngu\n\n\n\n\n\n+ \n_ \n+ \n1 \n1' \n2 \n2' \n1i\n2i\n+ \n_ \n+ \n_ \n1u\n2\nu\n_ \n1\nri\n2\nri\n1\n2\n2\n1\nu\nri\nu\nri\n\n\n\n\n\n1 \n1' \n2 \n2' \n1i\n2i\n+ \n_ \n+ \n_ \n1u\n2\nu\n2\ngu\n1\ngu"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 功 率 \n1 1\n2 2\n1\n2\n2\n1\n(\n)\n(\n)\n0\np\nu i\nu i\nu gu\nu\ngu\n\n\n\n\n\n\n既不储能也不耗能. \n1 \n1' \n2 \n2' \n1i\n2i\n+ \n_ \n+ \n_ \n1u\n2\nu\ng(r) \n1\n2\n2\n1\ni\ngu\ni\ngu\n\n\n\n\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 例：求Zi = ? \n. \n. \ng \n+ \n_ \n+ \n_ \n1\nU\n2\nU\n1I\nZ2 \n2I\nZi \n1\ni\n2\n2\n1\n1\nU\nZ\ng Z\nI\n\n＝\n阻抗倒换性质"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 解： \n2\n1\ni\n2\n2\n1\n2\n2\n2\n2\n1\n1\n1\n(\n)\nI\nU\ng\nZ\ng Z\nI\ngU\nU\ng\nI\n\n\n\n\n\n＝\n阻抗倒换性质 \n2\nZ (端口2开路)，          (端口1短路) \ni\n0\nZ \n2\n0\nZ \n(端口2短路)，          (端口1开路) \niZ \n2\n1\nj\nZ\nC\n\n\n取 \n, 则： \n2\n2\nj\nj\n,\ni\nC\nC\nZ\nL L\ng\ng\n\n\n\n\n3\n1μF,\n10 S,\n1H\nC\ng\nL\n\n\n\n\n(取 \n, 用回转器构成电感可使电路小型化）"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n1\ni\n2\n2\n1\n2\n2\n2\n2\n1\n1\n1\n(\n)\nI\nU\ng\nZ\ng Z\nI\ngU\nU\ng\nI\n\n\n\n\n\n＝"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n1\ni\n2\n2\n1\n2\n2\n2\n2\n1\n1\n1\n(\n)\nI\nU\ng\nZ\ng Z\nI\ngU\nU\ng\nI\n\n\n\n\n\n＝"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "XSC 1电路VC C四． OV 1k0 O.5Vrms 50Hz R5 1 kQ 3584S M G REF3 VDD · 9 V VCC 9 ． OV R3 U2 · 9 ． OV 3584sM 10pF 1 kQ南京理工大学"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n蓝色：电压；红色：电流。电压超前电流90度。"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n  理想回转器具有把一个端口的电压（流）回转成另一个\n端口的电流（压）的功能。 \n  理想回转器的一个重要用途是将电感回转成电容，或反\n之。 \n  在微电子学中，常将集成电容回转成较难集成的电感。 \n  理想回转器也具有变换阻抗的功能，但与理想变压器\n有着本质的区别。 \n  用两个回转器可实现一个理想变压器。"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n3、变阻抗  \n 从副边→原边：阻抗乘以n2\n  \n 变换前为并(串)联，变换后依然为并(串)联  \n 从副边→原边  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nL\nZ\n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nn2ZL"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n3、变阻抗  \n 变换前为并(串)联，变换后依然为并(串)联.  \n 从原边→副边  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nZL \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n2\n1\nL\nZ\nn\n 从原边→副边：乘以 \n2\n1\nn"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n1\n:\n:1\ng\ng\nn\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n1\no\n1\ni\nu\nR\n\n2\nS\n1\ni\nu\nR\n\nus \nuo \n 回转器的实现"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 例：电路如图所示，求R=？时，i = ui/R？ \ng=0.1S \ni \n+ \n_ \nus \ng=0.1S \nR \n0.5S \n0.5S \n0.5S \n2\n1\n3\niZ\ng\n\n0\n2\n1\n4\niZ\ng\n\n4\n2\n1\n1\n50\n3\n3\n12\n6\n3\nC\nZ\nR\ng\ng\n\n\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 例：二端口网络N如图所示，试求：(1)该二端口网络\n的传输参数矩阵T；(2)如在端口3-3’接入电阻𝑹𝑳=5Ω时，\n端口1-1’处的输入阻抗𝒁𝟏𝟏′和电压传输比𝑼𝟑 /𝑼𝟏 。 \n13.7 理想回转器 \n+ \n_ \n-j5Ω \n. \n. \n. \n. \n𝑼𝟏  \n𝑼𝟑  \n1 \n1’ \n3’ \n3 \n𝑰𝟏  \n_ \n𝑰𝟐  \nj2.5Ω \nj10Ω \n* \n* \nj5Ω \n+ \n. \n. \n𝑼𝟐  \n2’N \n2 \n_ \n+ \ng=0.2S \n𝑰𝟑"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.7 理想回转器 \n 解：(1) 原图可以看成两个二端口网络级联： \n分别求出𝑵𝟏和𝑵𝟐网络的传输参数矩阵𝐓𝟏和𝐓𝟐，则\nT=𝐓𝟏𝐓𝟐；再利用二端口网络具有端接时的网络函数\n计算公式求𝒁𝟏𝟏′和𝑼𝟑 /𝑼𝟏 。 \n图（a） \n图（b） \n+ \n_ \n. \n𝑼𝟏  \n1 \n1’ . \n𝑰𝟏  \nj2.5Ω \n. \n. \n+ \n_ \n2 \n2’ \n𝑼𝟐  \n𝑰𝟐\n∗  \n-j5Ω \nj10Ω \nj5Ω \n𝑵𝟏 \n* \n* \n+ \n𝑼𝟐  \n_ \n. \n. \n. \n. \n+ \n_ \n𝑼𝟑  \n𝑵𝟐 \n2 \n2’ \n3 \n3’\n𝑰𝟑  \n𝑰𝟐  \ng=0.2S"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 解：对于图(a)中的网络𝑵𝟏： \n+ \n_ \n. \n𝑼𝟏  \n1 \n1’ . \n𝑰𝟏  \n-j2.5Ω \n. \n. \n+ \n_ \n2 \n2’ \n𝑼𝟐  \n𝑰𝟐\n∗  \n-j5Ω \nj5Ω \nj5Ω \n𝑰𝟐\n∗  \n. \n𝑼𝟏  \n1 \n1’ . \n𝑰𝟏  \n. \n. \n+ \n_ \n2 \n2’ \n𝑼𝟐  \nj5Ω \n-j2.5Ω \n*\n*\n1\n2\n2\n2\n2\n*\n*\n1\n1\n2\n2\n2\nj5\n+j5(\n)\nj0.4\n(\n)\nj2.5\nU\nU\nI\nU\nI\nU\nI\nI\nU\nI\n\n\n\n\n\n\n\n\n\n则： \n1\n1\nj5( )\nj0.4(S)\n1\nT\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 解：对于图(b)中的网络𝑵𝟐： \n即 \n2\n3\n3\n2\n0.2\n0.2\nI\nU\nI\nU\n\n\n2\n3\n5(\n)\nU\nI\n\n\n2\n0\n5( )\n0.2(S)\n0\nT\n\n\n\n\n\n\n\n\n+ \n𝑼𝟐  \n_ \n. \n. \n. \n. \n+ \n_ \n𝑼𝟑  \n𝑵𝟐 \n2 \n2’ \n3 \n3’ \n𝑰𝟑  \n𝑰𝟐  \ng=0.2S"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.6 二端口网络的连接 \n 解：二端口网络N的传输参数矩阵为： \n1 2\n1\nj5\n0\n5\nj1\n5( )\nj0.4\n1\n0.2\n0\n0.2(S)\nj2\nT\nTT\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(2) 当端口3-3’接入𝑹𝑳=5Ω时： \n11\nj5\n5\n1\nj2\n3.16\n71.6\nL\nL\nAR\nB\nZ\nCR\nD\n\n\n\n\n\n\n\n\n\n\n输入阻抗： \n. \n+ \n_ \n3\nU\n3I\n3 \n3’ \n N \n+ \n_ \n1\nU\n1I\n1 \n1’ \nRL \n. \n. \n. \n电压传输比： \n3\n1\n5\n0.707\n45\nj5\n5\nL\nL\nU\nR\nAR\nB\nU\n\n\n\n\n\n"
+    }
+  ]
+}

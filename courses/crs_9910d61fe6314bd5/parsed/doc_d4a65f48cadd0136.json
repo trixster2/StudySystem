@@ -1,0 +1,375 @@
+{
+  "document_id": "doc_d4a65f48cadd0136",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n作业\n1-5 (a, c)\n1-11\n1-14\n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电流的参考方向\n是一种任意选定的方向\n.\n.\ni\nA\nB\n1.2 电路的基本物理量及其参考方向\n电压的参考方向\n.\n.\nu\nA\nB\nu\n+\n_\nuAB\n电压与电流的关联参考方向\n.\n.\ni\nA\nB\nu\n+\n_\n重点\n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n0\ni\nu\n线性电阻\n.\n.\ni\nu\n+\n_\nR\n（关联）\nu\nR\ni\n\n量纲：欧姆（Ω）\n1kΩ =103 Ω\n1.3 电阻元件\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n0\ni\nu\n线性电阻\n.\n.\ni\nu\n+\n_\nR\n（关联）\nu\nR\ni\n\n量纲：欧姆（Ω）\n1kΩ =103 Ω\n1.4 电阻元件\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n在电子设备中使用的碳膜电位器、实心电位器和线绕电位器\n是一种三端电阻器件，它有一个滑动接触端和两个固定端[图(a)]。\n在直流和低频工作时，电位器可用两个可变电阻串联来模拟[图\n(b)]。电位器的滑动端和任一固定端间的电阻值，可以从零到标称\n值间连续变化，可作为可变电阻器使用. \n1.4 电阻元件\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n欧姆定律\n.\n.\ni\nu\n+\n_\nR\nu\nRi\n\n.\n.\ni\nu\n+\n_\nR\nu\nRi\n\n只有线性电阻才遵守欧姆定律. \n1.4 电阻元件\n欧姆定律的另一种形式\n.\n.\ni\nu\n+\n_\nR (G)\n1\ni\nu\nGu\nR\n\n\n1\nG\nR\n\n量纲：西门子(S)\nG — 电导\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电阻功率的计算\n2\n2\nu\np\nui\nRi\nR\n\n\n\n.\n.\ni\nu\n+\n_\nR\n.\n.\ni\nu\n+\n_\nR\n2\n2\n(\n)\nu\np\nui\nRi i\nRi\nR\n\n\n\n\n, 电阻元件始终不产生功率.\n2\n0\np\nRi\n\n\n电源在电路中可能吸收功率，也可能发出功率.\n1.4 电阻元件\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n10欧，1/4W,接5V直流电压\n10欧，3W, 接5V直流电压\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例题1\n例：求uab和uad及各段电路的功率，\n并指明吸收还是发出功率。\n2\n+\n_\nc\nb\n1\n1V\n+\n_\n4\n+\n_\n6\n-3V\n+\n_\n5\n+\n_\nd\nf\na\ne.\n.\n3\n+\n_\n-3V\n-4V\n8V\n7V\n2A\n1A\n-1A\n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例题1\n解：uab= uac + ucb = -(1) + (-3) = -4V\nuad= -3V; p1= -2W<0 (发出)\np2= -6W<0 (发出); p3= 16W>0 (吸收)\np4= -4W<0 (发出); p5= -7W<0 (发出)\np6= 3W>0 (吸收)\n2\n+\n_\nc\nb\n1\n1V\n+\n_\n4\n+\n_\n6\n-3V\n+\n_\n5\n+\n_\nd\nf\na\ne.\n.\n3\n+\n_\n-3V\n-4V\n8V\n7V\n2A\n1A\n-1A\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n电路中的耗能器件或装置有电流流动时，会不断消耗\n能量，电路中必须有提供能量的器件或装置——电源.\n常用的直流电源有干电池、蓄电池、直流发电机、直\n流稳压电源和直流稳流电源等.\n常用的交流电源有电力系统提供的正弦交流电源、交\n流稳压电源和产生多种波形的各种信号发生器等.\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.4 独立电源\n•直流稳压电源\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n电压源\n若一个二端元件输出电压恒定则称为理想电压源. \n理想电压源\n电路符号: \n.\n.\nus(t)\n+\n_\n.\n.\nUs\n为了得到各种实际电源的电路模型，定义两种理想的\n电路元件——理想电压源和理想电流源.\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n基本性质:\n理想电压源\nUs\n+\n_\nI\nU\n+\n_\n输出电压恒定，和外电路无关.\n其流过的电流由外电路决定.\n伏安特性曲线:\n0\nU\nI\nUs\n思考：什么情\n况下U的曲线\n会出现在第二\n象限？\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n若一个二端元件所输出的电压随流过它的电流\n变化而变化就称为实际电压源. \n一般地讲，实际电压源输出电压都会随其电流的\n增大而降低，故可用一个电压源Us和一个电阻Rs的\n串联组合作为其电路模型. \n实际电压源\n电路模型:\nUs\n+\n_\nRs\nI\n.\n.\nU\n+\n_\ns\ns\nU\nU\nR I\n\n\n重点\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\ns\ns\nU\nU\nR I\n\n\n对R: 当其流过的电流I与压降方向相同则取正，\n当不一致则取负。\nUs\n+\n_\nRs\nI\n.\n.\nU\n+\n_\n总结\n对Us: 先遇到+号则取正，先遇到负号则取负。\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n伏安特性曲线: \n实际电压源\n0\nU\nI\nUs\nsR I\ns\ns\nU\nU\nR I\n\n\nUs\n+\n_\nRs\nI\n.\n.\nU\n+\n_\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n三种工作状态\n实际电压源\n加载: \ns\ns\nU\nU\nR I\n\n\nUs\n+\n_\nRs\nI\n.\n.\nU\n+\n_\nR\n开路: open circuit \noc\ns\n0,\nI\nU\nU\n\n\n(Uoc: 开路电压) \nUs\n+\n_\nRs\n.\n.\n+\n_\nI = 0\nUoc\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n三种工作状态\n实际电压源\n短路: short circuit \ns\nsc\ns\n0,\nU\nU\nI\nR\n\n\n(Isc: 短路电流) \nUs\n+\n_\nRs\nIsc\nU = 0\n+\n_\n实际电压源器件不允许短路!\n×\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电压源，如化学电池，其内电阻Ro非常小，而电压\n源电压Us值一定，故短路电流Isc非常大，短时间内即\n可毁坏此电源。因此，实际生活中，实际电压源器件不\n允许短路.\nUs\n+\n_\nRo\nIsc\nU = 0\n+\n_×\n1.5 电压源和电流源\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n加载: \ns\ns\nU\nU\nR I\n\n\n开路:\noc\ns\n0,\nI\nU\nU\n\n\n短路:\ns\nsc\ns\n0,\nU\nU\nI\nR\n\n\n×\nUs\n+\n_\nRs\nI\n.\n.\nU\n+\n_\nR\nUs\n+\n_\nRs\n.\n.\n+\n_\nI = 0\nUoc\nUs\n+\n_\nRs\nIsc\nU = 0\n+\n_\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n电流源\n若一个二端元件输出电流恒定则称为理想电流源. \n电路符号: \n理想电流源\n.\n.\nis(t)\n.\n.\nIs\n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n基本性质:\n理想电流源\n输出电流恒定，和外电路无关.\n其两端电压由外电路决定.\nIs\nI\nU\n+\n_\n伏安特性曲线:\n0\nU\nI\nIs\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n若一个二端元件所输出的电流随其端电压变化\n而变化称为实际电流源. \n一般地讲，实际电流源输出电流都会随着其电压的\n升高而降低，故可用一个电流源Is和一个电导Gs的\n并联组合作为其电路模型.\n实际电流源\n电路模型:\ns\ns\nI\nI\nGU\n\n\nIs\nGs\nI .\n.\nU\n+\n_\ns\nGU\n重点\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n伏安特性曲线\n实际电流源\n0\nU\nI\nIs\ns\nG U\ns\ns\nI\nI\nGU\n\n\nIs\nGs\nI .\n.\nU\n+\n_\ns\nGU\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n三种工作状态\n实际电流源\n加载: \ns\ns\nI\nI\nGU\n\n\nIs\nGs\nI\nR\n+\n_\nU\n开路: open circuit \ns\ns\noc\n0,\nI\nI\nU\nG\n\n\n(Uoc: 开路电压)\nIs\nGs\n.\n.\nUoc\n+\n_\nI = 0\n实际电流源器件不允许开路!\n×\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n×\n有些电流源，如光电池，其并联电导Go非常小，即并联\n电阻Ro非常大，而电流源电流Is值一定，故开路电压Uoc\n非常大，短时间内即可毁坏此电源。因此，实际生活中，\n实际电流源器件不允许开路.\nIs\nRo\nI .\n.\nU\n+\n_\n(Go)\n.\n.\n1.5 电压源和电流源\n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.4 独立电源\n三种工作状态\n实际电流源\n短路: short circuit \nsc\ns\n0,\nU\nI\nI\n\n\n(Isc: 短路电流) \nIs\nGs\n.\n.\n+\n_\n.\n.\nIsc\nU = 0\n直流电流源\n（有开路保护）\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.4 独立电源\nIs\nGs\n.\n.\n+\n_\n.\n.\nIsc\nU = 0\n会有电流值\n可用于判断导线是否ok\n接导线\n打开开关\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n加载: \ns\ns\nI\nI\nGU\n\n\n开路:\ns\ns\noc\n0,\nI\nI\nU\nG\n\n\n短路:\nsc\ns\n0,\nU\nI\nI\n\n\n×\nIs\nGs\nI\n.\n.\nR\n+\n_\nU\nIs\nGs\n.\n.\nUoc\n+\n_\n.\n.\nI = 0\nIs\nGs\n.\n.\n+\n_\n.\n.\nIsc\nU = 0\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n电压源和电流源\n实际电流源的产生：可由稳流电子设备产生。有些\n电子器件输出具备电流源特性，如晶体管的集电极电\n流与负载无关；光电池在一定光线照射下被激发产生\n一定值的电流等.\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n受控源\n受控源是一种非常有用的电路元件，常用来模拟\n含晶体管、运算放大器等多端器件的电子电路。从\n事电子、通信类专业的工作人员，应掌握含受控源\n的电路分析.\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\ni1\nR1\nR2\ni2\n2\n1\ni\ni\n\n\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n若一个电源的输出电压（电流）受到电路中其\n它支路的电压（电流）控制时，称为受控源.\n由两条支路构成（四端元件).\n控制支路:开路或短路状态；\n被控支路:为一个电压源或电流源，其电压或电流\n的量值受某一条支路电压或电流的控制。\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n受控源的分类\n电流控制电压源\n（CCVS: Current Controlled Voltage Source）\n— 电阻量纲：转移电阻\nr\n.\n.\n.\n.\n1\n1’\n2\n2’\nu1= 0\n+\n_\ni1\n+\n_\n1\nri\ni2\n+\n_u2\n2\n1\nu\nri\n\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n受控源的分类\n电压控制电流源\n（VCCS: Voltage Controlled Current Source）\n— 电导量纲：转移电导\ng\n.\n.\n.\n.\n1\n1’\n2\n2’\nu1\n+\n_\ni1=0\n+\n_\n1\ngu\nu2\ni2\n2\n1\ni\ngu\n\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n受控源的分类\n电流控制电流源\n（CCCS: Current Controlled Current Source）\n(无量纲) — 转移电流比\n\n.\n.\n.\n.\n1\n1’\n2\n2’\nu1 = 0\n+\n_\ni1\n+\n_\n1i\n\nu2\ni2\n2\n1\ni\ni\n\n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n受控源的分类\n电压控制电压源\n（VCVS: Voltage Controlled Voltage Source）\n(无量纲) — 转移电压比\n\n.\n.\n.\n.\n1\n1’\n2\n2’\nu1\n+\n_\ni1=0\n+\n_\n1u\n\ni2\n+\n_u2\n2\n1\nu\nu\n\n\n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n1\n2\n1\n0  \nu\nu\nri\n\n\n\n\n\n1\n2\n1\n0\n \ni\ni\ngu\n\n\n\n\n\n1\n2\n1\n0\nu\ni\ni\n\n\n\n\n\n\n1\n2\n1\n0\n \n \ni\nu\nu\n\n\n\n\n\n\nCCVS：\nVCCS：\nCCCS：\nVCVS：\nr具有电阻量纲，称为转移电阻。\ng具有电导量纲，称为转移电导。\n无量纲，称为转移电流比。\n亦无量纲，称为转移电压比。\n1i\n\n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\ni1\nR1\nR2\ni2\n三极管在一定条件下可用下图所示的模型表示：\n2\n1\ni\ni\n\n\ni1\n1i\n\ni2\nR2\nR1\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n当这些控制系数为常数时，被控制量与控制量成正比，\n这类受控源称为线性受控源.\n本书只考虑线性受控源，并采用菱形符号来表示受控\n源，以便与独立电源相区别。\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 受控源\n受控源与独立源的区别\n受控源则描述电路中两条支路电压和电流间的\n一种约束关系，它的存在可以改变电路中的电压\n和电流，使电路特性发生变化。\n独立电源可作电路的输入或激励，它为电路提\n供按给定时间函数变化的电压和电流，从而在电\n路中产生电压和电流。\n当受控源的控制量一定时，受控源的特性与独\n立源相似。\n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n第1章电路模型和电路定律\n1.1 电路和电路模型\n1.2 电流和电压的参考方向\n1.3  功率和能量\n1.4  电阻元件\n1.5  电压源和电流源\n1.6  受控源\n1.7  基尔霍夫定律\n目录\n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n电路联接的两种约束\n元件性质约束.\n联接方式约束（拓扑约束）.\n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 基尔霍夫定律\n21岁时他发表了第一篇论文，提出了稳恒电\n路网络中电流、电压、电阻关系的两条电路\n定律，即著名的基尔霍夫电流定律(KCL)和基\n尔霍夫电压定律(KVL)，解决了电器设计中电\n路方面的难题。\n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 基尔霍夫定律\n基尔霍夫定律是任何集中参数电路都适用的基本\n定律，它包括电流定律和电压定律。基尔霍夫电流\n定律描述电路中各电流的约束关系，基尔霍夫电压\n定律描述电路中各电压的约束关系。\n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n几个常用名词\n支路：流过同一个电流的一段无分支的电路.\n+\n_\n5Ω\n10V\n2Ω\n3Ω\n2A\na\nb\nc\nd\n.\n.\n.\n.\n1Ω\n2Ω\n"
+    },
+    {
+      "page": 49,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n几个常用名词\n节点：三条或三条以上支路的联接点. \n+\n_\n5Ω\n10V\n2Ω\n3Ω\n2A\na\nb\nc\nd\n.\n.\n.\n.\n1Ω\n2Ω\n"
+    },
+    {
+      "page": 50,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n几个常用名词\n回路：电路中的任一闭合路径. \n+\n_\n5Ω\n10V\n2Ω\n3Ω\n2A\na\nb\nc\nd\n.\n.\n.\n.\n1Ω\n2Ω\n"
+    },
+    {
+      "page": 51,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n几个常用名词\n网孔：当回路中不包括其他支路时称为网孔. \n+\n_\n5Ω\n10V\n2Ω\n3Ω\n2A\na\nb\nc\nd\n.\n.\n.\n.\n1Ω\n2Ω\n"
+    },
+    {
+      "page": 52,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n几个常用名词\n网络：复杂电路. \n"
+    },
+    {
+      "page": 53,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n基尔霍夫电流定律：KCL\n定律：任一时刻，流入电路中任一节点的电流\n代数和恒为零: \n约定：流入取负，流出取正. \n.\ni1\ni2\ni3\ni4\ni5\n1\n2\n3\n4\n5\n0\ni\ni\ni\ni\ni\n\n\n\n\n\n0\nki \n\nKCL的另一种表达方式：\n流入节点的电流之和= 流出该节点的电流之和.\n2\n3\n5\n1\n4\ni\ni\ni\ni\ni\n\n\n\n\n\n重点\n"
+    },
+    {
+      "page": 54,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n"
+    },
+    {
+      "page": 55,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n基尔霍夫电流定律\n物理实质：电荷守恒.\n推广：节点→封闭面（广义节点）. \n例：已知i1、i2求i3\n1\n4\n5\n2\n4\n6\n7\n3\n7\n8\n5\n6\n8\na :\n0\nb :\n0\nc :\n0\nd :\n0\ni\ni\ni\ni\ni\ni\ni\ni\ni\ni\ni\ni\ni\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.\n.\n.\n.\ni1\ni2\ni3\ni5\ni6\ni8\ni4\ni7\na\nb\nc\nd\n1\n2\n3\n0\ni\ni\ni\n\n\n\n"
+    },
+    {
+      "page": 56,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n1\n1\n4\n7\n0\n3A\ni\ni\n\n\n\n\n节点a:\n1\n2\n2\n10\n( 12)\n0\n25A\ni\ni\ni\n\n\n\n\n\n\n节点b:\n.\n.\n7A\n4A\n10A\n-12A\ni1\ni2\na\nb\n3Ω\n1Ω\n2Ω\n10Ω\n2Ω\n2\n2\n7 10\n4\n( 12)\n0\n25A\ni\ni\n\n\n\n\n\n\n例：求i2的值。\n"
+    },
+    {
+      "page": 57,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n基尔霍夫电压定律：KVL\n定律：任一时刻，沿任一闭合回路电压降\n代数和恒为零:\n约定：电压降与回路绕行方向一致取正，\n反之取负.\nu1\n+\n_\nu3\n+\n_\nu2\n+\n_\nu4\n+\n_\n1\n2\n3\n4\n0\nu\nu\nu\nu\n\n\n\n\n0\nku \n\nKVL的另一种表达方式：\n回路中电压降之和=回路中电压升之和.\n1\n2\n3\n4\nu\nu\nu\nu\n\n\n\n\n重点\n"
+    },
+    {
+      "page": 58,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n"
+    },
+    {
+      "page": 59,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n100Ω10Ω\n电流源两端电压值变化了吗？\n"
+    },
+    {
+      "page": 60,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n含电流源的电路\n1、在电流源两端任\n意假设一个电压.\n2、暂时把它当作电压\n源处理，列写方程.\n2 2\n2\n3 3\n1\n1 1\n0\nS\nS\nR I\nU\nR I\nU\nU\nR I\n\n\n\n\n\n\n_\n+\nU\n_\n+\nR1\nR2\nR3\nUS2\nUS1\nIS\n+\n+\n_\n_\nI1\nI2\nI3\n"
+    },
+    {
+      "page": 61,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\nUAB (沿l1)=UAB  (沿l2）\n电压的唯一性\n2\n3\nAB\nU\nU\nU\n\n\n1\n1\n4\n4\nAB\nS\nS\nU\nU\nU\nU\nU\n\n\n\n\n广义KVL：电路中任意两点间的电压等于两点间任意一\n条路径经过的各元件电压的代数和。\nA\nB\n\n\nl1\nl2\nEx：\nI1\n+\nUS1\nR1\nI4\n_\n+\nUS4\nR4\nI3\nR3\nR2\nI2\n_\nU4+\n_\nU3+\n_\nU2\n+\n_\nU1\n+\n_\nA\nB\n"
+    },
+    {
+      "page": 62,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n基尔霍夫电压定律\n物理实质：两点之间电压单值性. \n推广：闭合路径→假想回路. \nus\n+\n_\nRs\ni\n.\n.\nu\n+\n_\ns\ns\n0\nu\nu\nR i\n\n\n\n"
+    },
+    {
+      "page": 63,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例：\n例题2\n10Ω\nI\n+\n_\n5V\nU\n+\n_\n10\n5=15V\nU\nI\n\n\nI=1A，U =？V\n"
+    },
+    {
+      "page": 64,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例题2\n5=6A\n10\nu\ni \n\n10Ω\n5A\nI\nU\n+\n_\nU=10V，I =？A\n例：\n"
+    },
+    {
+      "page": 65,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例题2\n10Ω\nI\n+\n_ 5V\nU\n+\n_\n10\n5= -5V\nU\nI\n\n\nI=1A，U =？V\n例：\n"
+    },
+    {
+      "page": 66,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例题2\n5\n=4A\n10\nu\ni\n\n\n10Ω\n5A\nI\nU\n+\n_\nU=10V，I =？A\n例：\n"
+    },
+    {
+      "page": 67,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例：写出下列电路的伏安关系。\n例题2\nS\n(1\n)\nu\nRi\nu\n\n\n\n\n+\n_\nR\ni\n+\n_\ni\n\nu\nSu\n"
+    },
+    {
+      "page": 68,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n附加题：写出下列电路的伏安关系。\n2\n1\n2\n(\n)\n1\nR\nu\nR\nr\ni\ngR\n\n\n\nR2\ni\n+\n_\n2\ngu\nu\n+\n_\nri\n2u+\n_\nR1\n"
+    },
+    {
+      "page": 69,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例：试求电路中各元件所吸收的功率。\n(a)                                              (b)\n2V\n2Ω\nU\nI\n2A\n+\n_\n+\n_\n2V\n2Ω\n2A\n+\n_\n例题2\n"
+    },
+    {
+      "page": 70,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n解:(a):\n2Ω电阻吸收功率：8W\n2V电压源吸收功率：-4W\n2A电流源吸收功率：-4W\n(b):\n2Ω电阻吸收功率：2W\n2V电压源吸收功率：2W\n2A电流源吸收功率：-4W\n例题2\n"
+    },
+    {
+      "page": 71,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n含受控源的回路\n例：已知：R1=R2=2Ω, I1=3.5A, Ubd=5V, 求：Ubc和I2\n对bcdb回路，设定回路方向如图：\n处理方法：和对应的独立源一样处理\nR1\nR2\nUS\n+\n_\nI1\nI2\nU3= 2I1\n+\n_\na\nb\nc\nd\n2\n2\n3\nbd\n0\nR I\nU\nU\n\n\n\n2\nbc\n2\n1\n1A\n2V\nI\nU\nR I\n\n\n\n"
+    },
+    {
+      "page": 72,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n例：已知u=4.9V，求us＝？\ns\ns\n6\n0.1 0.02\n4.9\n0.98\n1A\n5\n6.002V\nu\ni\ni\ni\ni\nu\n\n\n\n\n\n\n\n解：\nu\n6Ω\n0.1Ω\n5Ω\n0.98i\nus\n+\n_\n+\n_\n.\n.\ni\n"
+    },
+    {
+      "page": 73,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例：电路如图所示, 求：电流I和电压Uab\n+\n_\n4V\n+\n_ 6V\n+\n_ 24V\n1\n.a\n.\nb\nUab\n2\n4\n+\n_\nI\n2A\nI \nab\n4\n2 2\n4 2\n16V\nU\n\n\nab\n1 2\n24 6\n16V\nU\n\n\n\n沿右边路径求电压uab得到：\n也可由左边路径求电压uab得到\n"
+    },
+    {
+      "page": 74,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n理想电压源、理想电流源性质2\nKCL、KVL.\n受控电源.\n本次课重点\n"
+    }
+  ]
+}

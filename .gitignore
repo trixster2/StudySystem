@@ -1,25 +1,26 @@
 # Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 *.egg-info/
 
-# 运行时数据（数据库、原始文件、索引、日志）
-# 注意：courses/_assets 是用户提供的真实课程资料，需要入库；
-# 其余 courses/<course>/raw 由系统生成，不入库。
-courses/*/raw/
-courses/*/parsed/
-database/*.db
-database/*.db-shm
-database/*.db-wal
+# 运行时产物（可重建）
 indexes/
 logs/
-!courses/_assets/
+database/*.db-shm
+database/*.db-wal
 
-# 本地配置
+# 本地配置与密钥
 config/local.yaml
 .env
 
-# 审计产物
+# 审计临时产物
 spec/report.json
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
+nul

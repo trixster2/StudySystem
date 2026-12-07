@@ -1,0 +1,200 @@
+{
+  "document_id": "doc_661576a0965091e6",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n6-2 (b)（求各支路电流和uC初始值） \n附加：求RL=？时可获最大功率，并求此最大功率值。 \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n        对于任意一个线性含源二端网络N，就其端口而\n言，可以用一条最简单的有源支路对外进行等效： \n         用一条实际电压源支路对外部进行等效， \nN0 \na \nb \nReq \nN \na \nb \n+ \n_ uOC \n              其串联电阻等于该含源二端网络中所有独立源\n置零时，由端钮看进去的等效电阻Req。此即为戴维\n南定理。    \n                                                                                     其中\n电压源的电压等于该含源二端网络在端钮处的开路电\n压uOC； \nuS=uOC \nRS=Req \n+ \n_ uS \nRS \na \nb \n+ \n_ \na \nb \n戴\n维\n南\n等\n效\n电\n路 \n2.6 等效电源定理 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 求等效电阻Req时，若电路为纯电阻网络，可以用串、 \n  并联化简时，直接用串、并联化简的方法求.  \n  说明 \n 无法用串并联化简时，则用一般方法求.  \n 当电路中含受控源时，则一定要用一般方法求其戴维南 \n  等效电阻.  \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 注意：u与i的方向向内部关联 \n 求等效电阻的一般方法 \n  外加激励法（原二端网络中独立源全为零值）  \nN0 \ni \nu \n+ \n_ \nN0 \ni \nu \n+ \n_ \ni \neq\nu\nR\ni\n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 注意：uoc与isc的方向在断路与短路支路上关联 \n 求等效电阻的一般方法 \n  开路短路法 \nN \nuoc \n+ \n_ \n. \n. \nisc \nN \noc\neq\nsc\nu\nR\ni\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n诺顿定理 \n        对于任意一个线性含源二端网络N，就其两个端\n钮a、b而言，都可以用一条实际电流源支路对外部进\n行等效，其中电流源的电流等于该含源二端网络在端\n钮处的短路电流iSC，其并联电阻等于该含源二端网络\n中所有独立源置零时，由端钮看进去的等效电阻Req。 \nN0 \na \nb \nReq \nN \na \nb \niSC \niS=iSC \nRS=Req \na \nb \nN \na \nb \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 最 大 功 率 传 输 \n2\n2\n)\n(\nL\neq\nOC\nL\nL\nR\nR\nU\nR\nI\nR\np\n\n\n\n得\n令：\n0\n\nL\ndR\ndp\neq\nOC\neq\nL\nR\nU\np\np\nR\nR\n4\n2\nmax \n\n\n时\n当\n+ \n_ uOC \nReq \na \nb \nRL \nI \n+ \n_ \nU \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 求：电路中的R为多大时，它吸收的功率最\n大，并求此最大功率。 \n_ \n18V \n+ \n12Ω \n6Ω \n12Ω \n   R \na \nb \n当R=12Ω时， \n2\n2\noc\nmax\neq\n9\n=\n1.69W\n4\n4 12\nU\nP\nR\n\n\n\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  求: 电路中的R为多大时，它吸收的功率最\n大，并求此最大功率。 \n_ \n18V \n2A \n+ \n9Ω \n9Ω \n9Ω \n9Ω \nI \n9Ω \nA \nB \n   R \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n_ \n18V \n2A \n+ \n9Ω \n9Ω \n9Ω \n9Ω \nI \n9Ω \nA \nB \n   R \n解 \n第一步：移去A、B\n支路,求出AB端的开\n路电压UOC。 \n+ \n_ \nUOC \n显然：UOC=0 \n第二步：令电流源\n开路，求Req。 \n              Req \n显然：Req=9Ω \n第三步：画出戴氏\n等效电路，并接上\n所移支路。 \n9Ω \n_ \n18V \n+ \n   R \nA \nB \nI \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n9Ω \n_ \n18V \n+ \n   R \nA \nB \nI \n9Ω _    \n18V \n+ \n   R \nA \nB \nI \n整理得 \n最后的等\n效电路 \n所求最大\n功率为： \n2\n2\nmax\neq\n18\n9W\n4\n4 9\nOC\nU\nP\nR\n\n\n\n\n所以当R=9 Ω时，R可获得最大功率 \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nR \n2\n2\nmax\neq\n8\n16 W\n4\n4 3\n3\nOC\nU\nP\nR\n\n\n\n\n当RL=3 Ω时，获得最大功率： \n试求图示RL两端的戴维南等效电路。 \n例 \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例：RL=?时, 可获最大功率，并求此功率值. \n2\n2\nmax\neq\n6\n3.75W\n4\n4 2.4\nOC\nU\nP\nR\n\n\n\n\n当RL=2.4 Ω时，获得最大功率： \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 课 堂 练 习 \noc =12V\nU\neq=6\nR\n\n=4.5V\nU\n4-38： 开关S倒向1: 电压表: 3V；S倒向位2: 电压表:18V。 \nS倒向位3时，电压表读数=？。 \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例：如图所示电路中，在R=10 Ω时，有U=5V, \nU2=3V,在R=40 Ω时，有U=8V, U2=6V, 试问: \n(1)当R=?时, R可获最大功率，并求此功率值； \n(2)当R=?时, R2可获最小功率，并求此功率值； \nU\n\nR1 \nR3 \nR2 \nR4 \n_ \n+ \nU2 _ \n+ \n_ \n+ \nU \nIs \na \nb \nR \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n2\noc\nmax\neq\n10\n=\n2.5W\n4\n4 10\nU\nP\nR\n\n\n\noc =10V\nU\neq=10\nR\n\n(1) \n      \n           \n2min\n=2.5 ,\n0W\nR\nR\nP\n\n\n(2) \n      \n           \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \neq=60\nR\n\noc =50V\nU\n=12.5 V\nU\n 例：已知 \n1\n=20V; \n3\n=25V;\n时，\n时，\nU\nU\n\n\n\n\n1\n=\n求\n时，\n？\nU\n\n10 \nI\n\nI \n20 \nN \nU \n+ \n_ \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第6章 一阶电路和二阶电路 \n6.1    电容元件 \n6.2    电感元件 \n6.3    一阶电路 \n6.4    电路的初始条件 \n6.5    一阶电路的零输入响应 \n6.6    一阶电路的零状态响应 \n6.7    一阶电路的全响应 \n6.8    一阶电路的三要素法 \n6.9    一阶电路的阶跃响应 \n6.10  一阶电路的冲激响应 \n6.11  卷积积分 \n6.12  二阶电路的零输入响应 \n6.13  二阶电路的零状态响应和阶跃响应  \n目   录 \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 线 性 电 容 \n0 \nu \nq \nC\nq\nC\nu\n\n3.5 正弦交流电路中的电容元件 \n. \n. \nuC \n+ \n_ \niC \n+ _ q \nd[\n]\nd\nd\nd\nd\nd\nC\nC\nC\nC u\nu\nq\ni\nC\nt\nt\nt\n\n\n\n\n\n单位：F(法拉) \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.1 电容元件 \niC \nuC \nC \n        根据电磁学理论，电压变化时，电容器极板上的\n电荷量也将发生变化，从而在电路中会引起电流。 \nd\nd\nd\nd\nC\nC\nu\nq\ni\nC\nt\nt\n\n\n伏安关系 \n 电容量纲：F（法拉）  \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.1 电容元件 \n 0s<t<1s：  \n2\n2V,\n1s,\n2\n4A\n1\nC\nC\nu\nt\ni\n\n\n\n\n\n\n 例：已知uC ，求iC \n. \n. \niC \nuC \n+ \n_ \n2F \n. . \n. \n. \n. . . . . . \n0 \n1 2 3 4 5 6 \n2V \n－2V \n4A \n－4A \nuC(t) \nt(s) \niC \n 1s<t<3s：  \n4\n4V,\n2s,\n2\n4A\n2\nC\nC\nu\nt\ni\n\n\n\n\n\n\n\n 解： \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.1 电容元件 \n0\n0\n1\n1\n( )\n( )\n( )\nt\nt\nC\nC\nC\nC\nt\nu\ni\nd\nu\nt\ni\nd\nC\nC\n\n\n\n\n\n\n\n\n\n\n1、电压与电流全部过去历史有关； \n2、若电压初始时刻值已知，则就能确定该初始时\n刻以后任意时刻的电压值。 \nd\nd\nd\nd\nC\nC\nu\nq\ni\nC\nt\nt\n\n\niC \nuC \nC \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.1 电容元件 \n 电容元件的储能 \n2\n1\n2\nC\nC\nW\nCu\n\n( )\n2\n2\n(\n)\n2\nd\n( )\n( ) /\n( )d\n( )\nd\n( )d\n( )\n[\n( )\n(\n)]\n2\n( )\n0\n2\nC\nC\nt\nt\nt\nC\nC\nC\nC\nu\nt\nC\nC\nC\nC\nu\nC\nu\nW\nt\np\nC u\nd\nC\nC u\nu\nu\nt\nu\nC u\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\niC \nuC \nC \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.1 电容元件 \n结论： \n1、电容具有记忆电流的作用。 \n2、电容是储能元件。 \n3、电容是无源元件。 \n0\n0\n1\n1\n( )\n( )\n( )\nt\nt\nC\nC\nC\nC\nt\nu\ni\nd\nu\nt\ni\nd\nC\nC\n\n\n\n\n\n\n\n\n\n\n2\n1\n2\nC\nC\nW\nCu\n\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.1 电容元件 \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.2 电感元件 \n0 \ni \nΨL \n线性电感 \n非线性电感 \n. \n. iL \nuL \n+ \n_ \nL\nL\nL\ni\n\n\n 电感量纲：H（亨利）  \n. \n. \nd\nd[\n]\nd\nd\nd\nL\nL\nL\nL\nLi\ni\nu\nL\nt\ndt\nt\n\n\n\n\n. \n. \n+ \n_ \niL \nuL \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.2 电感元件 \n 电感元件的伏安关系 \n0\n0\n1\n1\n( )\n( )d\n( )\n( )d\nt\nt\nL\nL\nL\nL\nt\ni t\nu\ni t\nu\nL\nL\n\n\n\n\n\n\n\n\n\n\n. \n. \n+ \n_ \niL \nuL \n 电感元件的储能 \n2\n2\n2\n( )/\n[ ( )\n(\n)]\n( )\n0\n2\n2\nt\nL\nL\nL\nL\nL\nL\nW t\ni t\ni\ni t\n\n\n\n\n\n 从      的储能  \nt\n\nd\nd\nL\nL\ni\nu\nL\nt\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.2 电感元件 \n结论： \n1、电感具有记忆电压的作用。 \n2、电感是储能元件。 \n3、电感是无源元件。 \n0\n0\n1\n1\n( )\n( )d\n( )\n( )d\nt\nt\nL\nL\nL\nL\nt\ni t\nu\ni t\nu\nL\nL\n\n\n\n\n\n\n\n\n\n\n2\n2\nL\nL\nL\nW\ni\n\n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n 例：已知u的波形，求i的波形。 \n0\n0\nt\n1S\n1V 1S\nt\n2S\n( )\n0\n2S\nt\n3S\n2V 3S\nt\n4S\n0\nt\n4S\nu t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ni \nu \n0.5H \n1 \n3 \n2 \n4 \n1 \n2 \n0 \nu/V \nt /s \n0\n0\n1\n( )\n(\n)\n( )\nt\nt\ni t\ni t\nu\nd\nL\n\n\n\n\n\n解 \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n0\n1\n2\n3\n4\n(1)\n( )\n(0)\n2\n0\n0 (0\n1s)\n(1)\n0\n(2)\n( )\n(1)\n2\n1\n2( -1) A\n(1s\n2s)\n(2)\n2A\n(3)\n( )\n(2)\n2\n0\n2 A\n(2s\n3s)\n(3)\n2A\n(4)\n( )\n(3)\n2\n2\n4 -10 A\n(3s\n4s)\n(4)\n6A\n(5)\n( )\n(4)\n2\n0\n6 A\n(4s\n)\nt\nt\nt\nt\nt\ni t\ni\nd\nt\ni\ni t\ni\nd\nt\nt\ni\ni t\ni\nd\nt\ni\ni t\ni\nd\nt\nt\ni\ni t\ni\nd\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1 \n3 \n2 \n4 \n2 \n4 \n0 \ni/A \nt /s \n6 \n1 \n3 \n2 \n4 \n1 \n2 \n0 \nu/V \nt /s \n 例：已知u的波形，求i的波形。 \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.2 电感元件 \nL \nC \nuL \niC \n 对 偶 关 系 \niL \nuC \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.3 一阶电路 \n 一 阶 电 路 \n 指用一阶微分方程描述的电路 \nus \n+ \n_ \nR \nC \nuC \n+ \n_ \nuR \n+ \n_ \niC \ns\nd\nd\n,\nd\nd\nC\nC\nC\nC\nu\nu\ni\nC\nRC\nu\nu\nt\nt\n\n\n\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.4 电路的初始条件 \n  换路定理 \n换路:改变电路状态的统称。如： \n1 . 电路接通、断开电源. \n2 . 电路中电源电压的升高或降低. \n3 . 电路中元件参数的改变. \n………….. \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.4 电路的初始条件 \n换路定理: 在换路瞬间，电容上的电压、\n电感中的电流不能突变。 \n设：t=0  时换路 \n0\n0\n---  换路前瞬间 \n---  换路后瞬间 \n(0 )\n(0 )\nC\nC\nu\nu\n\n\n\n(0 )\n(0 )\nL\nL\ni\ni\n\n\n\n则： \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.4 电路的初始条件 \n  初始值的确定  \n求解要点： \n(0 )\n(0 )\n(0 )\n(0 )\nC\nC\nL\nL\nu\nu\ni\ni\n\n\n\n\n\n\n初始值（起始值）：设t =0时换路，则电路中 u、i在 \nt =0+ 时的大小就称电路的初始值。 \n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.4 电路的初始条件 \n 初 始 值 的 计 算 \n 1. 求uC(0－) ,iL(0－)  \n   给定uC(0－) ,iL(0－)  \n   t = 0-时: 原电路为直流稳态 \n   C — 断路， L — 短路 \n   t = 0－时: 原电路未进入稳态： \n0\n0\n(0 )\n( ) |\n,\n(0 )\n( ) |\nC\nC\nt\nL\nL\nt\nu\nu\nt\ni\ni t\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.4 电路的初始条件 \n 初 始 值 的 计 算 \n 2. 画0＋时的等效电路  \n   若uC(0－) =0, iL(0－) = 0, 则: \n   C — 电压源， L — 电流源 \n   换路前后电压（流）不变的为电压（流）源： \n(0 )\n(0 ),\n(0 )\n(0 )\nC\nC\nL\nL\nu\nu\ni\ni\n\n\n\n\n\n\n   C — 短路， L — 断路 \n 3. 利用电阻电路的计算方法求初始值.  \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.4 电路的初始条件 \n 例：已知：t<0时，原电路已稳定，t=0时，打开开关S。 \n             求： uR1(0+), uL(0+), iR2(0+), iC(0+)  \n. . \n10V \n10Ω \n10Ω \n15Ω \nC \nL \n. \n. \n. \nS (t=0) \nuR1 \nuL \niR2 \nuC \niC \niL \n+ \n_ \n+ \n+ \n_ \n_ \n1\n2\n(0 )\n2.5V\n(0 )\n0.5A\n(0 )\n0.25A\n(0 )\n0V\nR\nR\nC\nL\nu\ni\ni\nu\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  诺顿定理. \n  最大功率分析. \n  初始值的求解. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

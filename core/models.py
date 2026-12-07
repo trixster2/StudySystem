@@ -101,6 +101,10 @@ class Question(Base):
     explanation: Mapped[str] = mapped_column(Text, default="")
     year: Mapped[str] = mapped_column(String(20), default="")
     source_document_id: Mapped[str] = mapped_column(String(40), default="")
+    # 卷内题号，如 "一、1"、"二、2"
+    code: Mapped[str] = mapped_column(String(40), default="")
+    # 原题裁剪图（相对项目根目录），交互层直接展示
+    image_path: Mapped[str] = mapped_column(String(500), default="")
     # draft / approved
     status: Mapped[str] = mapped_column(String(20), default="draft", index=True)
     created_at: Mapped[datetime] = mapped_column(default=utcnow)

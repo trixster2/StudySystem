@@ -1,0 +1,370 @@
+{
+  "document_id": "doc_3c8b973da17e1430",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n作业2：如图所示电路中，当RL=?时, RL可获\n最大功率，并求此功率值. \n作业1：4-15（c） \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \nG1 \nG2 \nG3 \nG4 \nG5 \nIs \n. \n. \n. \n. \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \n1\n5\n1\n5\nn1\ns\n1\n1\n2\n3\n3\nn2\n5\n3\n3\n4\n5\nn3\n0\n0\nG\nG\nG\nG\nU\nI\nG\nG\nG\nG\nG\nU\nG\nG\nG\nG\nG\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGkk——第k个节点的自电导 \nGkj——k节点和j节点公共支路上的互电导（一律为负） \nISkk——流入节点k的所有电流源电流的代数和（流入取正） \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 电路中含电压源的节点法 \n 第1类情况：含实际电压源：作一次等效变换. \nG3 \nG5 \nG2 \nIS2 \nIS1 \nUn1 \nUn2 \nUn3 \nG4 \n_ \n+ \nUS \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \nG1 \nG2 \nG3 \nG4 \nG5 \nUs \n. \n. \n. \n. \n+ \n_ \n  a: 选取电压源的一端作参考点: Un1＝Us   \n  b: 对不含有电压源支路的节点利用直接观察法列方程  \n 第2类情况：含理想电压源支路  \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含多条不具有公共端点的理想电压源支路  \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \nG1 \nG2 \nUs3 \nG4 \nG5 \nUs \n. \n. \n. \n. \n+ \n_ \n+ \n_ \nI \n 可选其他方法分析 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含受控源时的节点法 \nUn1 \nUn2 \nR1 \nR2 \nR3 \nR4 \nR5 \ngU \nU \n+ \n_ \nUs \n+ \n_ \n. \n. \n. \n. \n. \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含电流源串联电阻时的节点法  \nR1 \nR2 \nR3 \nIs \nUs \n+ \n_ \nUn . \n. \ns\nn\ns\n1\n2\n1\n1\n1\n(\n)\nU\nU\nI\nR\nR\nR\n\n\n\n  结论: 与电流源串联的电阻不出现在自导或互导中！ \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n 注 意！ \n 只适用于线性电路中求电压、电流，不适用于求功率；\n  也不适用非线性电路  \n 某个独立电源单独作用时，其余独立电源全为零值， \n  电压源用“短路”替代，电流源用“断路”替代  \n 受控源不可以单独作用，当每个独立源作用时均予以 \n  保留  \n “代数和”指分量参考方向与原方向一致取正，不一致 \n  取负  \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n在线性电路中，有： \n即：线性电路中的响应实质上是各个独\n立电源的线性组合。 \n\n\n\n\n\n\nm\ni\nn\nj\nSj\nj\nSi\ni\ni\nu\ny\n1\n1\n\n\ny——响应（u、i） \nm——独立电压源的个数 \nn——独立电流源的个数 \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n叠加定理 \n  例：电路如图所示，NS 为线性含源电阻网络，Is=3A时, \n      I=5A，U=2V ；Is=6A时，I=6A，U=0V。 \n求：（1）I=0A时， Is=？U=？ \n        （2）U=6V时，Is=？I=？  \nIs \nNS \nI \nU \n+ \n_ \n1Ω \n1Ω \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n叠加定理 \n   解： \n 其中：kIs可看作为是Is单独作用时引起的分量I’, \n I” 可看作是Ns中所有独立电源共同作用引起。 \nS\n\"\nU\nrI\nU\n\n\n 其中：rIs可看作为是Is单独作用时引起的分量U’, \n U” 可看作是Ns中所有独立电源共同作用引起。 \nS\n\"\nI\nkI\nI\n\n\n设：  \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n叠加定理 \n   根据已知条件有：  \n5\n3\n\"\nk\nI\n\n\n故: \ns\n1\n4\n3\nI\nI\n\n\n则:（1）I=0A时， S\n12A,\nI \n6\n6\n\"\nk\nI\n\n\n2\n3\n\"\nr\nU\n\n\n故: \ns\n2\n4\n3\nU\nI\n\n\n0\n6\n\"\nr\nU\n\n\n12V\nU \n     （2）U=6V时， S\n3A,\nI \n3A\nI \n1\n3\nk \n\"\n4A\nI\n\n2 (\n)\n3\nr \n\n\"\n4V\nU \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第4章 电路定理 \n4.1 叠加定理 \n4.2 替代定理 \n4.3  戴维南定理和诺顿定理 \n4.4  特勒根定理 \n4.5  互易定理 \n4.6  对偶定理 \n目   录 \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nU~I \nNs \na \nb \nU \n+ \n_ \nI \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 复杂的线性电阻电路 \nUoc=3.93V \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 复杂的线性电阻电路 \nV\n10\nIsc=505mA \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 复杂的线性电阻电路 \nReq \nReq \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \nN0 \na \nb \nReq \nb \na \nReq \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 复杂的线性电阻电路 \neq\n/ .\n.\n10 1 285\n7 8\nR \n\n\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 1.复杂的含源线性二端电路 \n 2.封装的含源线性二端电路 \n+ \n_ \nUs=Uoc \nRs=Req \na \nb \n实际电压源电路 \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n     1883年，26岁的戴维南提出了戴维南定理，利用它解\n决了电报网络的衰减问题。 \n莱昂·夏尔·戴维南 \n电信工程师 \n戴维南的伟大，不在于算得快，而在于他敢于把复杂系统\n抽象化。 \n建模思维 \n抓住端口特性 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nNS \na \nb \n+ \n_ uS \nRS \na \nb \niS \nRS \na \nb \n? \n? \n2.6 等效电源定理 \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n   1882年，他为巴黎高等电信学院讲授一门用于培训\n工程部门检查员的课程。 \n     为了帮助工程师更容易地分析复杂电路，他提出了著\n名的戴维南定理，将复杂线性电路简化为戴维南等效电\n路。 \n     1883年，戴维南定理在法国科学院学术期刊发表。 \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \n3.93V\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n        对于任意一个线性含源二端网络N，就其端口而\n言，可以用一条最简单的有源支路对外进行等效： \n         用一条实际电压源支路对外部进行等效， \nN0 \na \nb \nReq \nN \na \nb \n+ \n_ uOC \n              其串联电阻等于该含源二端网络中所有独立源\n置零时，由端钮看进去的等效电阻Req。此即为戴维\n南定理。    \n                                                                                     其中\n电压源的电压等于该含源二端网络在端钮处的开路电\n压uOC； \nuS=uOC \nRS=Req \n+ \n_ uS \nRS \na \nb \n+ \n_ \na \nb \n戴\n维\n南\n等\n效\n电\n路 \n2.6 等效电源定理 \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ \nUoc \n1. 电压源的电压Us等于该含源二端网络\n在端钮处的开路电压Uoc；   \n+ \n_ Us \nRs \nb \na \n=Uoc \nN \na \nb \ns \n+ \n_ \n戴 维 南 定 理 \n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \na \nb \nNs \nUoc \n+ \n_ \nI = 0 \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ Us \nRs \nb \na \n=Uoc \n2. 串联电阻Rs等于该网络中所有独立源\n置零时，由端钮看进去的等效电阻Req。 \nN \na \nb \n0 \nReq \n=Req \n电压源置零：短路 \n电流源置零：开路 \n戴 维 南 定 理 \n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \na \nb \nN0 \nReq \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \n1、断开待求支路，求开路电压uOC。 \nN \na \nb \nR \ni \n步骤: \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \n1、断开待求支路，求开路电压uOC 。 \nN \na \nb \n2、令N中所有的独立源置零，求出等效电阻Req。 \nuOC \n+ \n \n_ \nN0 \na \nb \nReq \nR \nR \nR \nR \n步骤: \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \n1、断开待求支路，求开路电压uOC 。 \n2、令N中所有的独立源置零，求出等效电阻Req。 \n3、画出戴维南等效电路，接上待求支路，求出电流i。 \nN \na \nb \nuOC \n+ \n \n_ \nN0 \na \nb \nReq \nR \na \n+ \n_ uOC \nReq \nb \n步骤: \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \n1、断开待求支路，求开路电压uOC 。 \n2、令N中所有的独立源置零，求出等效电阻Req。 \n3、画出戴维南等效电路，接上待求支路，求出电流i。 \nN \na \nb \nuOC \n+ \n \n_ \nN0 \na \nb \nReq \n+ \n_ uOC \nReq \na \nb \nR \ni \nR \nR \nR \n步骤: \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.6 等效电源定理 \n 方法 \n1、等效变换法 。 \n2、求参数的方法。 \n3、实验法（开路短路法） 。 \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n+ \n_ \nR5 \nI5 \n4 \n8 \n8 \n4 \n12V \n  求：当                     时，I5=?            \nR\n和\n\n\n\n5\n2\n8\n3\n3\n1、等效变换法； \n2、支路电流法； \n3、网孔电流法； \n4、回路电流法； \n5、节点电压法； \n6、叠加定理； \n7、替代定理； \n8、戴维南定理。 \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  1.求：                             \nOC\nU\n：\n+ \n_ \nUOC \n4 \n8 \n8 \n4 \n12V \n+ \n_ \n+ \n_ \nR5 \nI5 \n4 \n8 \n8 \n4 \n12V \nOC\nV\nU\n4\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  2.求：                             \neq\nR ：\neq\nR\n\n\n16\n3\n4 \n8 \n8 \n4 \nReq \n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \nI \n\n\n5\n4\n2\n \nA\n16\n2\n3\n3\n3\n 戴维南等效电路 \n16\n3 \nR5 \nI5 \n+ \n_ 4V \nR\n时：\n\n\n5\n2\n3\n+ \n_ \nR5 \nI5 \n4 \n8 \n8 \n4 \n12V \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \nI \n\n\n5\n4\n1\n \nA\n16\n8\n2\n3\n3\n 戴维南等效电路 \n16\n3 \nR5 \nI5 \n+ \n_ 4V \nR\n时：\n\n\n5\n5\n3\n+ \n_ \nR5 \nI5 \n4 \n8 \n8 \n4 \n12V \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求当                      时，I=?            \nL\n1\n5\n3\n3\n和\nR \n\n\nRL \n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \nI \nNs \n1. 求开路电压Uoc。 \n解: \nUoc \n+ \n_ \n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求当                      时，I=?            \nL\n1\n5\n3\n3\n和\nR \n\n\n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \nNs \nUoc \n+ \n_ \n观察电路特点 \n1. 求开路电压Uoc。 \n解: \n0A \n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n运用戴维南定理分析电路 \n解: \n2. 求等效电压Req。 \n1. 求开路电压uoc。 \n所有独立源置零 \n电流源：等效为开路；电压源：等效为短路 \neq\n12 4\n2\n5\n12\n4\nR\n\n\n\n\n\noc = 12V\nU\n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \na \nb \nN0 \nReq \n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n运用戴维南定理分析电路 \n解: \n2. 求等效电压Req。 \n1. 求开路电压Uoc。 \noc = 4V\nU\neq\n5\nR\n\n3. 画戴维南等效电路。 \n+ \n_ 12V \n5Ω \na \nb \n4. 接回负载RL，求支路电流 I。 \nI \nR L \nL\n12\n5\nI\nR\n\n\n,\n,\nL\nL\n1\n9 A\n3\n4\n5\n9 A\n3\n5\nR\nI\nR\nI\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n注意事项： \n画戴维南等效电路时，注意等效电压源极性应和\n所求开路电压的极性保持一致。 \n+ \n_ 12V \n5Ω \na \nb \nI \nR L \n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \nUoc \n+ \n_ \n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  例: 求图所示电路的戴维南等效电路 \n. \n. \n1Ω \n1Ω \n1Ω \n2Ω \n1Ω \n1A \n1V \n+ \n_ \na \nb \n1、等效变换法； \n2、支路电流法； \n3、网孔电流法； \n4、回路电流法（舍）； \n5、节点电压法； \n6、叠加定理。 \n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n第一步：求开路电压Uoc。 \n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \na \nb \n1A \n+ \n \n \n_ \n \nUoc \n方法：叠加定理 \n解 \n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n第一步：求开路电压Uoc。 \n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \na \nb \n1A \n+ \n \n \n_ \n \nUoc \n方法：叠加定理 \n1、电压源单独作用， \n求U’oc。 \n’ \n'\nV\n2\n1\n1\n1\n1\n1\n2\n1 1\n6\nOC\nU\n\n\n\n\n\n解 \n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n第一步：求开路电压Uoc。 \n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \na \nb \n1A \n+ \n \n \n_ \n \nUoc \n方法：叠加定理 \n1、电压源单独作用， \n求U’oc。 \n'\nV\n1\n6\nOC\nU\n\n2、电流源单独作用， \n求U”oc。 \n’ \n’ \n''\nV\nOC\nU\n\n\n\n\n\n1\n1\n7\n1 2\n1 1\n1\n2\n1 1\n6\n解 \n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n第一步：求开路电压Uoc。 \n方法：叠加定理 \n1、电压源单独作用， \n求U’oc。 \n'\nV\n1\n6\nOC\nU\n\n2、电流源单独作用， \n求U”oc。 \n''\nV\n7\n6\nOC\nU\n\n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \na \nb \n1A \n+ \n \n \n_ \n \nUoc \n'\n''\nV\nOC\nOC\nOC\nU\nU\nU\n\n\n4\n3\n由叠加定理得： \n解 \n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n第一步：求开路电压Uoc。 \n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \na \nb \n1A \n第二步：求等效电阻Req。 \nV\nOC\nU\n4\n3\neq\nR\n\n\n\n\n\n\n\n\n1 2\n1 1\n7\n1\n2\n1 1\n6\nReq \n解 \n"
+    },
+    {
+      "page": 49,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n第一步：求开路电压Uoc。 \na \nb \n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \n1A \n第二步：求等效电阻Req。 \nV\nOC\nU\n4\n3\neq\nR\n\n\n\n\n\n\n\n\n1 2\n1 1\n7\n1\n2\n1 1\n6\n第三步：画出戴维南等效电路。 \n+ \n_ 4/3 V \n7/6 Ω \na \nb \n解 \n"
+    },
+    {
+      "page": 50,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n_ \n1V \n+ \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \na \nb \n1A \n+ \n \n \n \n_ \n \nUoc \n+ \n_ 4/3 V \n7/6 Ω \na \nb \n注意事项： \n1、和电流源串联的电阻无论是在求开路电压，还\n是在求等效电阻时，均未起作用。 \n2、画戴维南等效电路时，注意等效电压源极性\n应和所求开路电压的极性保持一致。 \n+ \n_ \n+ \n_ \n+ \n_ \n+ \n_ \n+ \n \n \n \n_ \n \n+ \n \n \n \n_ \n \n+ \n \n \n \n_ \n \n+ \n \n \n \n_ \n \n"
+    },
+    {
+      "page": 51,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  例: 求图所示电路的戴维南等效电路 \n. \n. \na \nb \n. \n. \n. \n. \n. \n. \n. \n. \n2Ω \n1Ω \n0.8Ω \n2Ω \n1Ω \n1Ω \n1Ω \n1A \n+ \n_ \n1 V\n5\n× \n× \n  解: 本题可将原电路分成左右两部分，先求出左面部分的 \n          戴维南等效电路，然后求出整个电路的戴维南等效电路 \nc \nd \n. \n. \n"
+    },
+    {
+      "page": 52,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  例: 求图所示电路的戴维南等效电路 \n. \n. \na \nb \n. \n. \n. \n. \n. \n. \n2Ω \n0.8Ω \n2Ω \n1Ω \n1Ω \n1Ω \n1A \n+ \n_ \n1 V\n5\n  解: 本题可将原电路分成左右两部分，先求出左面部分的 \n          戴维南等效电路，然后求出整个电路的戴维南等效电路 \nc \nd \n. \n. \n"
+    },
+    {
+      "page": 53,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n解 \n1、先求左边部分电路 \n的戴维南等效电路。 \n_ \n0.2V \n+ \n1Ω \n1Ω \n2Ω \n1Ω \n2Ω \na \nb \n1A \n1Ω \n0.8Ω c \nd \na、求开路电压Uoc。 \n* \n*\n. V\n2\n3\n1 2\n1 1\n0 2\n3\n2\n3\n2\nOC\nU\n\n\n\n\n\n\n\n4.3 戴维南定理和诺顿定理 \n* \n+ \n \n \n_ \n \nUoc \n"
+    },
+    {
+      "page": 54,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n1、先求左边部分电路 \n的戴维南等效电路。 \na \nb \na、求开路电压Uoc。 \n* \n*\n. V\nOC\nU\n0 2\nb、求等效电阻Req。 \n* \n.\neq\nR\n\n\n\n\n\n3 2\n0 8\n2\n3\n2\n* \n_ \n0.2V \n+ \n1Ω \n1Ω \n2Ω \n1Ω \n2Ω \n1A \n1Ω \n0.8Ω c \nd \nReq \n* \n解 \n"
+    },
+    {
+      "page": 55,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n1、先求左边部分电路 \n的戴维南等效电路。 \n_ \n0.2V \n+ \n1Ω \n1Ω \n2Ω \n1Ω \n2Ω \na \nb \n1A \n1Ω \n0.8Ω c \nd \na、求开路电压Uoc。 \n* \n*\n. V\nOC\nU\n0 2\nb、求等效电阻Req。 \n* \n.\neq\nR\n\n\n\n\n\n3 2\n0 8\n2\n3\n2\n* \n2、所以原电路可等效为： \n+ \n_ 0.2V \n2Ω \n+ \n_ 0.2V \n1Ω \na \nb \n解 \n"
+    },
+    {
+      "page": 56,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n   例：试求ab端的戴维南等效电路。 \n+ \n_ \n4Ω \n16V \n8Ω \n2Ω \n4Ω \n2A \na \nb \n+ \n_ \n12V \n5Ω \na \nb \n"
+    },
+    {
+      "page": 57,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 求等效电阻Req时，若电路为纯电阻网络，可以用串、 \n  并联化简时，直接用串、并联化简的方法求.  \n  说明 \n 无法用串并联化简时，则用一般方法求.  \n 当电路中含受控源时，则一定要用一般方法求其戴维南 \n  等效电阻.  \n"
+    },
+    {
+      "page": 58,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 注意：u与i的方向向内部关联 \n 求等效电阻的一般方法 \n  外加激励法（原二端网络中独立源全为零值）  \nN0 \ni \nu \n+ \n_ \nN0 \ni \nu \n+ \n_ \ni \neq\nu\nR\ni\n\n"
+    },
+    {
+      "page": 59,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 注意：uoc与isc的方向在断路与短路支路上关联 \n 求等效电阻的一般方法 \n  开路短路法 \nN \nuoc \n+ \n_ \n. \n. \nisc \nN \noc\neq\nsc\nu\nR\ni\n\n"
+    },
+    {
+      "page": 60,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 利用戴维南定理分析含受控源的电路 \n2.8 含受控源电路的分析 \n+ \n_ Uoc \nReq \n+ \n_ U \nI \neq\nOC\neq\nOC\n和\nU\nR\nI\nU\nR\nU\n\n\n\n\n从而得到戴维南等效电路 \n"
+    },
+    {
+      "page": 61,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n 利用戴维南定理分析含受控源的电路 \n  原则 ：  \n1. 控制量和被控量在一个电路中. \n2. 求Req要用一般方法（外加激励法、开路短路法）\n"
+    },
+    {
+      "page": 62,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n例 \n试求图示线性含源二端网络的戴维南等效电路。 \n_ \n+ \n6Ω \na \nb \n9V \n_ \n+ \n3Ω \na \nb \n9V \n+ \n_ \n 6Ω \n6I \nI \n"
+    },
+    {
+      "page": 63,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n例 \n试求图示线性含源二端网络的戴维南等效电路。 \n_ \n+ \n3Ω \na \nb \n8V \n2Ω \na \nb \n1A \n+ \n_ \n 6Ω \n4I \nI \n_ \n+ 10V \n4Ω \n"
+    },
+    {
+      "page": 64,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n例 \n_ \n+ \n5Ω \na \nb \n30V \n试求图示RL两端的戴维南等效电路。 \n"
+    },
+    {
+      "page": 65,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 例：试用戴维南定理求20Ω电阻中电流I \na \nb \n0.1A\nI \n3U \n10Ω \n10Ω \n5Ω \n20V _ \n+ \n2I \n_ \n+ \n_ \n+ \nI \nU \n20Ω \n2.5V,\n5\nOC\neq\nU\nR\n\n\n"
+    },
+    {
+      "page": 66,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n诺顿定理 \n        对于任意一个线性含源二端网络N，就其两个端\n钮a、b而言，都可以用一条实际电流源支路对外部进\n行等效，其中电流源的电流等于该含源二端网络在端\n钮处的短路电流iSC，其并联电阻等于该含源二端网络\n中所有独立源置零时，由端钮看进去的等效电阻Req。 \nN0 \na \nb \nReq \nN \na \nb \niSC \niS=iSC \nRS=Req \na \nb \nN \na \nb \n"
+    },
+    {
+      "page": 67,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \nN \nu \n. \n. \ni \n+ \n_ \n. \nus=uoc \n+ \n_ \nRs=Req \ni \n. \nu \n+ \n_ \n戴维南等效电路 \nis=isc \ni \n. \n. \nu \n+ \n_ \nRs=Req \n. \n. \n 诺顿等效电路 \n"
+    },
+    {
+      "page": 68,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n  求：当 R5=10  时，I5=? \n             当 R5=24  时，I5=?  \n+ \n_ \nR5 \nI5 \n20 \n30 \n30 \n20 \n10V \n"
+    },
+    {
+      "page": 69,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n+ \n_ \nISC \n20 \n30 \n30 \n20 \n10V \n第一步：移去R5支路,求出短路电流ISC。 \nSC\n1\n \nA\n12\nI\n\n4.3 戴维南定理和诺顿定理 \n"
+    },
+    {
+      "page": 70,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第二步：求等效电阻Req。 \neq\n24\nR\n\n\nReq \n20 \n30 \n30 \n20 \n4.3 戴维南定理和诺顿定理 \n"
+    },
+    {
+      "page": 71,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n+ \n_ \nR5 \nI5 \n20 \n30 \n30 \n20 \n10V \n. \n. \n 诺顿等效电路 \n1 A\n12\n24 \nR5 \nI5 \n5\n1\n24\n \n0.059 A\n12\n24\n10\nI \n\n\n\n"
+    },
+    {
+      "page": 72,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.3 戴维南定理和诺顿定理 \n+ \n_ \nR5 \nI5 \n20 \n30 \n30 \n20 \n10V \n. \n. \n 诺顿等效电路 \n1 A\n12\n24 \nR5 \nI5 \n5\n1\n24\n \n0.042 A\n12\n24\n24\nI \n\n\n\n"
+    },
+    {
+      "page": 73,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  戴维南定理. \n  诺顿定理. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

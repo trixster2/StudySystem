@@ -1,0 +1,230 @@
+{
+  "document_id": "doc_d0883cf50b584e9b",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 1 \n     10-1           \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n     9-24 \n           \n作 业 2 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n  将图中的1’、2’ 两点相联接如图所示，由于该联接线中无 \n    电流流过，故对原电路并无影响. \n* \n* \njωM \nR2 \n2I\nZl \n2\nj L\n\n1\nj L\n\nR1 \n1I\ns\nU\n+ \n_ \n. \n. \n. \n. \n1 \n1’ \n2’ \n2 \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n  此时的耦合电感被化为三端联接形式，得到空心变压器的 \n     去耦等效电路。 \nR2 \n2I\nZl \n2\nj (\n)\nL\nM\n\n\n1\nj (\n)\nL\nM\n\n\nR1 \n1I\ns\nU\n+ \n_ \n. \n. \n. \n. \n1 \n1’ \n2’ \n2 \nj M\n\n. \n. \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n1\n2\nU\nnU\n\n1\n2\n1\nI\nI\nn\n\n相量形式： \n 注意：若参考方向改变，其对应的定义式也要改变  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* \n* \nn : 1 \n1\nU\n2\nU\n1I\n2I\n1\n2\nU\nnU\n\n1\n2\n1\nI\nI\nn\n\n相量形式： \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n3、变阻抗  \n 从副边→原边：阻抗乘以n2\n  \n 变换前为并(串)联，变换后依然为并(串)联  \n 从副边→原边  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nL\nZ\n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nn2ZL \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n3、变阻抗  \n 变换前为并(串)联，变换后依然为并(串)联  \n 从原边→副边  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nZL \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n2\n1\nL\nZ\nn\n 从原边→副边：乘以 \n2\n1\nn\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第10章 三相电路 \n10.1 三相电源 \n10.2 负载星形联结的三相电路 \n10.3  负载三角形联结的三相电路 \n10.4  三相电路的功率 \n10.5  三相功率的测量 \n目   录 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第10章 三相电路 \n10.1 三相电源 \n三组错开 120° 的正弦，撑起整个电网. \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n  所有电源都工作在同一频率正弦的电路或系统为多相系统， \n   三相系统的电源只有三个特定的电源相位 \n  三相系统是目前最普遍且最经济的多相系统 \n  几乎所有发电和输电都采用三相制，工作频率50或60Hz, \n    需要单相或两相可以直接从三相电源获得，无需单独产生 \n 三相电源的每一相瞬时功率恒定（无波动），因此，功率 \n   传输平稳，且避免了三相设备的振动 \n 同样能量的功率传输，三相比单相更经济（节省输电线材） \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 在两磁极中间，放一个线圈 \n 根据右手定则可知， \n  线圈中产生感应电动势， \n  其方向由AX \n让线圈以   的速度顺时 \n \n针旋转 \n   合理设计磁极形状，使磁通按正弦规律分布， \n     线圈两端便可得到单相交流电动势 \n2\ncos\nAX\ne\nE\nt\n\n\nN \nS \n \nA \nX \ne \n 三相电动势的产生 \n 电动势的产生  \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 若保持线圈位置不动，让磁极等速旋转， \n  线圈中同样可得到单相交流电动势  \nN \nS \n \nA \nX \ne \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n定子 \n机座 \nA \nY \nC \nB \nZ \nX \n三个定子绕组\nAX、BY和CZ\n对称地安放在\n定子铁心的内\n圆周的槽中 \n 三相电动势的产生  \n A、B、C为首端； \n    X、Y、Z为末端。 \n   三绕组在空间上 \n   彼此间隔120 \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n转子是旋转的电磁铁。它的\n铁心上绕有励磁绕组。选择\n合适的铁心端面形状和励磁\n绕组分布规律，使励磁绕组\n中通以直流时，产生在转子\n和定子间气隙中的磁感应强\n度，沿圆周按正弦规律分布。\n当转子恒速旋转时，AX、\nBY、CZ 三绕组的两端将分\n别感应振幅相等、频率相同\n的三个正弦电压uA(t)、uB(t)、\nuC(t)。如果指定它们的参考\n方向都由首端指向末端，则\n它们的初相互相差120。 \n定子 \n机座 \nA \nY \nC \nB \nZ \nX \n转子 \nI \n \nN \nS \n• \n• \n• \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 三相电动势的产生 \n 三相电动势的产生 \nA\nm cos\nu\nU\nt\n\n\nB\nm cos(\n120 )\nu\nU\nt\n\n\n\nC\nm\nm\ncos(\n240 )\ncos(\n120 )\nu\nU\nt\nU\nt\n\n\n\n\n\n\n三个正弦电源幅度、频率相同，\n但相位各相差 120º \nu  \nB\nu\nA\nu\nC\nu\nt\n\n0 \n定子 \nA\nX\nB\nC\nY\nZ\n转子 \nA\nB\nC\nX\nY\nZ\n三相发电机 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 三相电压 \n   若将一组对称三相电压作为一组电源的输出，则构成 \n      一组对称三相电源  \n+ \n_ \nA\nU\n. \n. \nA \nX \nA相 \n+ \n_ \nB\nU\n. \n. \nB \nY \nB相 \n+ \n_ \nC\nU\n. \n. \nC \nZ \nC相 \n   A、B、C为始端，X、Y、Z为末端  \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n三相电的工作原理_哔哩哔哩_bilibili \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 三相电压 \n 有效值相量表示为： \nA\nU\nA\n0\nU\nU\n\n\n\nA\nm cos\nu\nU\nt\n\n\n\nB\n120\nU\nU\n\n\n\nB\nm cos(\n120 )\nu\nU\nt\n\n\n\n\nC\n240\n120\nU\nU\nU\n\n\n\n\n\n\nC\nm cos(\n120 )\nu\nU\nt\n\n\n\n\nB\nU\n120\nC\nU\n120\n120\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \nuA+ uB + uC＝0  \nA\nB\nC\n0\nU\nU\nU\n\n\n\n 对称三相电压到达正（负）最大值的先后次序  \n   A→B→C→A：顺序  \n   A→C→B→A：逆序  \n 本章无特殊说明，三相电源的相序均是顺序  \nu  \nB\nu\nA\nu\nC\nu\nt\n\n0 \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 对称三相电路的星形联结 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN\nI\nCA\nU\nBC\nU\nAB\nU\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 对称三相电路的星形联结 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN\nI\nCA\nU\nBC\nU\nAB\nU\n 端线：由电源始端引出的连接线  \n 中线：节点N、N’的连接线  \n10.1 三相电源 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 对称三相电路的星形联结 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN\nI\nCA\nU\nBC\nU\nAB\nU\n 相电压：每相电源（负载）的端电压  \n 线电压：两端线之间的电压 \n10.1 三相电源 \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 对称三相电路的星形联结 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN\nI\nCA\nU\nBC\nU\nAB\nU\n 相电流：流过每相电源（负载）的电流 \n 线电流：流过端线的电流 \n10.1 三相电源 \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 对称三相电路的星形联结 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN\nI\nCA\nU\nBC\nU\nAB\nU\n 中线电流：流过中线的电流 \n10.1 三相电源 \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 线电压与相电压的关系 \nAB\nA\nB\nA\nA\n(1 1\n120 )\n3 30\nU\nU\nU\nU\nU\n\n\n\n\n\n\nBC\nB\nC\nB\n3 30\nU\nU\nU\nU\n\n\n\n\nCA\nC\nA\nC\n3 30\nU\nU\nU\nU\n\n\n\n\nA\nU\nB\nU\nC\nU\nB\nU\n\nAB\nU\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n  相电压对称，线电压也对称 \nP\nl\n3\nU\nU\n\n   \n  线电压超前对应相电压 30\nA\nU\nB\nU\nC\nU\nAB\nU\nCA\nU\nBC\nU\n1\np\nI\nI\n\n 线电压与相电压的关系 \n 对称三相电路的星形联接 \n 线电流与相电流的关系 \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n 对称三相电路的三角形联结 \nAB\nU\n+ \n_ \n+ \n_ \n+ \n_ \nBC\nU\nCA\nU\nA \nB \nC \nZ \nZ \nZ \nA’ \nB’ \nC’ \nA\nI\nB\nI\nC\nI\nA'B'\nI\nC'A'\nI\nB'C'\nI\n. \n. \n. \n. \n. \n. \np\nl\nU\nU\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n'\n'\n'\n'\nA\nA B\nCA\nA'B'\n3\n30\nI\nI\nI\nI\n\n\n\n\n'\n'\n'\n'\nB\nBC\nA B\nB'C'\n3\n30\nI\nI\nI\nI\n\n\n\n\n'\n'\n'\n'\nC\nCA\nBC\nC'A'\n3\n30\nI\nI\nI\nI\n\n\n\n\nA'B'\nI\nB'C'\nI\nC'A'\nI\nC'A'\nI\n\nA\nI\n 线电流与相电流的关系 \n 对称三相电路的三角形联接 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n  相电流对称，线电流也对称 \nl\nP\n3\nI\nI\n\n   \n  线电流滞后对应相电流 30\nA'B'\nI\nB'C'\nI\nC'A'\nI\nB\nI\nA\nI\nC\nI\n 线电流与相电流的关系 \n 对称三相电路的三角形联接 \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.1 三相电源 \n  工程上根据线电压和负载额定工作电压决定联结方式 \n;\n;\n;\nY\nY\nY\nY\n\n\n\n   \n  我国供电系统线电压为380V，相电压为220V，用电 \n    负载应按额定电压要求决定其联结方式 \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  1. 三相四线制 \n  求负载的相电流和相电压（其中Zl为端线间阻抗） \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nN\nI\nZl \nZN \nZl \nZl \nA'N'\nI\nC'N'\nI\nB'N'\nI\nN'N\nU\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n 对称三相电路星形联结的等效电路 \n  1. 三相四线制 \n+ \n_ \n+ \n_ \nA\nU\nA . \nZl \nA’ . \nZ \nB\nU\nB . \nZl \nB’ . \nZ \n+ \n_ \nC\nU\nC . \nZl \nC’ . \nZ \nN \nN’ \nZN \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  1. 三相四线制 \nC\nA\nB\nA\nB\nC\nl\nl\nl\nl\nN'N\nl\nl\nl\nN\nl\nN\n1\n(\n)\n0\n1\n1\n1\n1\n3\n1\nU\nU\nU\nU\nU\nU\nZ\nZ\nZ\nZ\nZ\nZ\nZ\nZ\nU\nZ\nZ\nZ\nZ\nZ\nZ\nZ\nZ\nZ\nZ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA'N'\nA'N'\nN'N\nl\nA\nZ I\nZ I\nU\nU\n\n\n\nA\nA'N'\nA'N'\nA'N'\nA\nl\nl\n,\nU\nZ\nI\nU\nZ I\nU\nZ\nZ\nZ\nZ\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  1. 三相四线制 \n'\n'\n'\n'\n'\n'\n'\n'\nB N\nA N\nC N\nA N\n120 ,\n120\nI\nI\nI\nI\n\n\n\n\n  一相计算等效电路  \n 中线阻抗不起作用  \n'\n'\n'\n'\n'\n'\n'\n'\nB N\nA N\nC N\nA N\n120 ,\n120\nU\nU\nU\nU\n\n\n\n\nZl \nA\nU\n+ \n_ \nA'N'\nU\n+ \n_ \nZ \nA’ \nN’ \nA \nN \nA'N'\nI\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （对称三相电路）星形联结 \n  2. 三相三线制 \n        ,其余与四线相同  \nN'N\n0\nU\n\n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZ \nZ \nZ \nA’ \nB’ \nC’ \nN’ \nN \nZl \nZl \nZl \nA'N'\nI\nC'N'\nI\nB'N'\nI\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n 对称三相电路星形联结的等效电路 \n  2. 三相三线制 \n+ \n_ \n+ \n_ \n+ \n_ \nA\nU\nA . \nZl \nA’ . \nZ \nB\nU\nB . \nZl \nB’ . \nZ \nC\nU\nC . \nZl \nC’ . \nZ \nN \nN’ \n  星形联结的对称三相电路（三相四线制）（三相三线制）：\n     抽出一相进行计算（中线阻抗不起作用），其余两相利用    \n     对称关系得到 \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \n380V\n3\nj4\nl\nU\nZ\n\n\n\n\n已知三相对称电源线电压：\n，对称三相星形\n负载：\n，求各线电流。\nA \nC \nN \nZ \nZ \nZ \nNI\nAI\nCI\nBI\nB \n220 0 V\n220\n120 V\n220\n120 V\n220 0\n44\n53.1 A\n3\nj4\n44A\nA\nB\nC\nA\nA\nA\nB\nC\nU\nU\nU\nU\nI\nZ\nI\nI\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n解：\n设\n则\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \nN\n380V\n3\nj4\nl\nl\nU\nZ\nZ\nZ\n\n\n\n\n\n\n已知三相对称电源线电压：\n，对称三相星形负载：\n，\n端线阻抗：\n=2+j1 ，中线阻抗：\n=3+j3 ，求各线电流。\n分析： \n    因负载为对称负\n载，故负载中点和电\n源中点为等电位，所\n以中线上负载可短路\n处理。 \nA \nC \nN \nZ \nZ \nZ \nNI\nAI\nCI\nBI\nB \nZl \nZN \nZl \nZl \nZN \nZN \n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \nN\n380V\n3\nj4\nl\nl\nU\nZ\nZ\nZ\n\n\n\n\n\n\n已知三相对称电源线电压：\n，对称三相星形负载：\n，\n端线阻抗：\n=2+j1 ，中线阻抗：\n=3+j3 ，求各线电流。\nA \nC \nN \nZ \nZ \nZ \nNI\nAI\nCI\nBI\nB \nZl \nZN \nZl \nZl \nZN \n220 0 V\n3\nj4\n2\nj1\n5\nj5\n220 0\n22 2\n45 A\n5\nj5\n22 2A\nA\nA\nB\nC\no\nA\nA\nA\nA\nB\nC\nU\nZ\nZ\nZ\nU\nI\nZ\nI\nI\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n解：\n设\n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  1. 三相四线制 \n  特点：三相相互独立，互不影响（形成各自的独立回路）  \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZA \nZC \nZB \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nN\nI\nC\nI\nA\nB\nC\nZ\nZ\nZ\n\n\n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  1. 三相四线制 \n  上式表明：中线上有电流通过  \nA\nB\nA\nB\nA\nA\nB\n,\n120\nU\nU\nI\nI\nI\nZ\nZ\n\n\n\n\nC\nC\nA\nC\n120\nU\nI\nI\nZ\n\n\n\nN\nA\nB\nC\n0\nI\nI\nI\nI\n\n\n\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n. \nA\nU\n+ \n_ \n+ \n_ \n+ \n_ \nB\nU\nC\nU\nA \nB \nC \n. \nZA \nZC \nZB \nA’ \nB’ \nC’ \nN’ \nN \nA\nI\nB\nI\nC\nI\nN'N\nU\nA\nB\nC\nZ\nZ\nZ\n\n\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n  上式表明：负载中性点N’与电源中性点N之间有电位差， \n    使得负载的相电压不再对称  \n'\nA\nB\nC\nA\nB\nC\nN N\nA\nB\nC\n0\n1\n1\n1\nU\nU\nU\nZ\nZ\nZ\nU\nZ\nZ\nZ\n\n\n\n\n\n\n中性线的作用不是\"供电\"，而是钳住负载中性点的\n电位——所以它平时闲着，出事时救命。 \n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10.2 负载星形联结的三相电路 \n （不对称三相电路）星形联结 \n  2. 三相三线制 \n  特点：三相相互影响，互不独立  \nA\nU\nB\nU\nC\nU\nN'N\nU\nA'N'\nU\nB'N'\nU\nC'N'\nU\n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n \n•   三相电路的一些基本概念. \n•   三相电路的分析. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

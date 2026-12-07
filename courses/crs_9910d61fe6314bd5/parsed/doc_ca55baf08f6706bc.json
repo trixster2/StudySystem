@@ -1,0 +1,140 @@
+{
+  "document_id": "doc_ca55baf08f6706bc",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业（两题） \n 6-28(d) \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n附加题 \n  附加题3：已知t <0时，原电路已稳定，t=0时打开S， \n                时合上S，求：       时的u0(t)和其变化曲线 \n0\nt\n\n\n2μs\nt \n+ \n_ \n5kΩ \n. . \nS (t=0) \nS(\n2μs)\nt \n10kΩ \n5kΩ \n100pF \n12V \nuC(t) \n+ \n_ \n. \n. \nu0(t) \n+ \n_ \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.8 一阶电路的三要素法 \n  初始值 f(0+) \n  稳态值 f(∞) \n 三 要 素 \n  时间常数τ \n\n\n( )\n( )\n(0 )\n( ) e\n(\n0 )\nt\nf t\nf\nf\nf\nt\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.7 一阶电路的完全响应 \n全响应＝零输入响应＋零状态响应\n这是线性动态电路的一个基本性质，是响应可以叠加的一种体现。 \n\n\n( )\n( )\n(0 )\n( ) e\n(\n0 )\nt\nf t\nf\nf\nf\nt\n\n\n\n\n\n\n\n\n\n 注意：零状态只对uC(t)和 iL(t)而言！ \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.7 一阶电路的完全响应 \n        以上两种叠加的关系，可以用波形曲线来表示。 \n(a) 全响应分解为固有响应与强制响应之和 \n(b) 全响应分解为零输入响应与零状态响应之和 \n瞬态响应 \n稳态响应 \n全响应 \n零输入响应 \n零状态响应 \n全响应 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第6章 一阶电路和二阶电路 \n6.1    电容元件 \n6.2    电感元件 \n6.3    一阶电路 \n6.4    电路的初始条件 \n6.5    一阶电路的零输入响应 \n6.6    一阶电路的零状态响应 \n6.7    一阶电路的全响应 \n6.8    一阶电路的三要素法 \n6.9    一阶电路的阶跃响应 \n6.10  一阶电路的冲激响应 \n6.11  卷积积分 \n6.12  二阶电路的零输入响应 \n6.13  二阶电路的零状态响应和阶跃响应  \n目   录 \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 单 位 阶 跃 函 数 \n0\n0\n( )\n1\n0\nt\nt\nt\n\n\n\n\n\n\nε(t) \n0 \n1 \nt \n   阶跃函数是一种奇异函数，也是一种开关函数 \n   奇异函数：信号本身或其导数有不连续点 \n   单位阶跃函数是在t = 0时起始的阶跃函数 \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 作 用 \nε(t)V \n+ \n_ \n动态 \n电路 \n+ \n_ \n动态 \n电路 \n1V \nb \na \nS (t=0) \n动态 \n电路 \n1A \na \nb \nS (t=0) \nε(t)A \n动态 \n电路 \n 开关作用 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n2\n(0 )\n0,\n( )\n4\n2e\nV (\n0 )\nt\nC\nC\nu\nu\nt\nt\n\n\n\n\n\n\n\n2\n2\n0\n(\n0)\n( )\n(4\n2e\n) ( )V\n4\n2e\nV (\n0)\nt\nC\nt\nt\nu\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n 作 用 \n 起始波形作用 \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 一阶电路的单位阶跃响应 \n 一阶电路在唯一的单位阶跃激励下所产生的 \n  零状态响应, 用s(t)表示  \n 零状态响应： (0 )\n0V,\n(0 )\n0A\nC\nL\nu\ni\n\n\n\n\n( )\n(1\ne\n) ( )V\nt\nRC\nC\ns\nt\nt\n\n\n\n\n( )\n(1\ne\n) ( )A\nR t\nL\nL\ns\nt\nt\n\n\n\n\n+ \n_ \nR \nuC \n+ \n_ \nε(t)V \nC \nR \niL \nε(t)A \nL \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n  例：求如图所示电路的单位阶跃响应sC(t), sR(t) \n_ \nε(t)V \nsC(t) \nsR(t) \n6Ω \n3Ω \n1F \n+ \n_ \n+ \n_ \n+ \n. \n. \n2\n1\n( )\n(1 e\n) ( )V\n3\nt\nCs\nt\nt\n\n\n\n\n2\n2\n1\n( )\n(\ne\n) ( )V\n3\n3\nt\nRs\nt\nt\n\n\n\n\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 延 时 单 位 阶 跃 函 数 \n0\n0\n0\n0\n(\n)\n1\nt\nt\nt\nt\nt\nt\n\n\n\n\n\n\n\nε(t-t0) \n0 \nt \nt0 \n1 \n 作 用 \n 开关作用 \n 起始波形作用 \n 表示任意一个阶跃波形 \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \nt \n0 \n( ) ( )\nf t\nt\n\n0 \nt \n( ) (\n)\n0\nf t\nt\nt\n\n\nt0 \nt \n0 \n(\n) (\n)\n0\n0\nf t\nt\nt\nt\n\n\n\nt0 \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n0 \nus(t) \nt \n1V \n2V \n-1V \n1s \n2s \n3s \n4s \n. \n. \n. \n. \n. \n. \n. \ns( )\n( )\n(\n1) 3 (\n2)\n(\n4)V\nu t\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n0\n0\n1V\n0\n1s\n( )\n2V\n1s\n2s\n1V\n2s\n4s\n0\n4s\nS\nt\nt\nu\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n分段表示\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \ns( )\n2 ( )\n(\n1)\n2 (\n2)V\nu t\nt\nt\nt\n\n\n\n\n\n\n\n\n 慕 课 练 习 \nt \n0 \nus(t) \n1V \n2V \n-1V \n1s \n2s \n3s \n. \n. \n. \n. \n. \n. \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 一阶电路的延时单位阶跃响应 \n 一阶电路在唯一的延时单位阶跃激励下所产生 \n  的零状态响应  \n0\n0\n2\n0\n1\n(\n)\n(1 e\n) (\n)V\n3\nt t\nCs\nt\nt\nt\nt\n\n\n\n\n\n\n2\n1\n( )\n(1 e\n) ( )V\n3\nt\nCs\nt\nt\n\n\n\n\n 则在延时单位阶跃函数        激励下:  \n0\n(\n)V\nt\nt\n\n\n 如前例电路在单位阶跃函数     激励下:  \n( )V\nt\n\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 由于零状态响应为线性响应，满足齐性定理和叠加 \n  定理，所以前例电路在上述分段函数激励作用下的\n零 \n  状态响应为：  2\n2\n4\n2\n2\n2\n1\n1\n1\n1\n( )\n(1 e\n) ( )\n(1 e\n) (\n)\n3\n3\n1\n1\n( 3)\n(1 e\n) (\n)\n(1 e\n) (\n)V\n3\n3\n2\n4\nt\nt\nt\nC\nt\nu\nt\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2\n1\n( )\n(1 e\n) ( )V\n3\nt\nC\nS\nt\nt\n\n\n\n\n\n\ns( )\n( )\n(\n1)\n3 (\n2)\n(\n4) V\nu t\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n 若激励变为： \n 前例电路在单位阶跃函数     激励下的单位阶跃响应\n   为:  \n( )V\nt\n\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 全响应 = 零输入响应 + 零状态响应 \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n 若该电路中已知：        ,则:    \n(0)\n2V\nC\nu\n\n'\n\"\n( )\nC\nC\nC\nu\nt\nu\nu\n\n\n 其中:uC”为零输入响应：              ,uC’为零状态\n响应 \n\"\n2\n2e\n( )V\nt\nC\nu\nt\n\n\n\n 前例电路在上述分段函数作用下的零状态响应为：  \n2\n2\n4\n2\n2\n2\n1\n1\n1\n1\n' ( )\n[ (1 e\n) ( )\n(1 e\n) (\n)\n3\n3\n1\n1\n( 3)\n(1 e\n) (\n)\n(1 e\n) (\n)]V\n3\n3\n2\n4\nt\nt\nC\nt\nt\nu\nt\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2\n2\n2\n2\n1\n2\n2\n4\n1\n1\n( )\n[2\n( )\n(1 e\n) ( )\n(1 e\n) (\n)\n3\n3\n1\n1\n( 3)\n(1 e\n) (\n)\n(1 e\n) (\n)]\n1\n2\n4 V\n3\n3\nt\nt\nt\nt\nC\nt\nt\nt\nt\nt\nt\nu\nt\ne \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.9 一阶电路的阶跃响应 \n *步骤 \n1.  先求任意阶跃函数作用下一阶电路的零状态响应. \n        首先求电路的单位阶跃响应，其次利用延时性、齐次\n性求出各阶跃分量激励下的电路零状态响应，最后根据叠\n加性求得任意阶跃函数作用下的总零状态响应。  \n2. 求初始储能作用下一阶电路的零输入响应. \n3. 任意阶跃函数作用下一阶电路的全响应. \n全响应 = 零输入响应 + 零状态响应 \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶电路例题 \n  例：已知          ,uC(0-) = 1V, 求uC(t) \nm\n1\nS\n6000\ng\n\nt \n0 \nus(t) \n2V \n6V \n1ms \n.  \n. \n. \n_ \n2kΩ \ngmuC \n+ \n2kΩ \n2kΩ \n2kΩ \n_ \n+ \nF\n1\nus(t) \n1µF  \nuC(t) \n3\n3\n3\n3\n'\n\"\n10\n10 (\n10\n)\n3\n10\n4\n( )\n( )\n( )\n(1 e\n) ( )\n3\n8 1 e\n(\n10 )+1 e\n( )V\n3\nt\nC\nC\nC\nt\nt\nu\nt\nu\nt\nu\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶电路例题 \nt\n2( )\n(0.625\n0.125e ) ( )V\nu t\nt\n\n\n\n\n答案 \n 例：已知N0为电阻电路，uS(t)=ε(t)，C=2F，其\n零状态响应u2(t)=(0.5+0.125e-0.25t)ε(t)V，如果用\nL=2H的电感替代电容，求其零状态响应u2(t)。 \n+ \n- \n+ \nN0 \n- \nu2 \nC \n+ \n- \n+ \nN0 \n- \nu2 \nL \n(a) \n(b) \nuS(t) \nuS(t) \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求：       时的iL(t) \n0\nt\n\n\n6Ω \n6Ω \n36ε(t)V \n3Ω \n18V \n12Ω \n2.7H \niL(t) \n. \n. \n. \n. \n+ \n_ \n一阶电路例题 \n2\n( )\n(3\n2e\n) ( )A\nt\nLi t\nt\n\n\n\n\n0 \niL/A \nt \n. \n. \n3A \n1A \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一阶电路例题 \n  例：已知t <0时，原电路已稳定，t=0时合上S，NR为线性 \n             电阻网络，us, is为直流电源，已知u(0-) = 10V,  \n             当t = 0.5s时uC(0.5) = 18V, 求：        时的u(t) \n0\nt\n\n\n+ \n_ \n+ \n_ \nNR \nuS(t) \niS(t) \nu(t) \n+ \n_ \n0.1F \nuC(t) + \n_ \n10Ω \n3A \n. . \nS (t=0) \n10Ω \n20V \n( )\n(10\n2.5e )V\n(\n0 )\nt\nu t\nt\n\n\n\n\n\n( )\n(15\n5e )V\n(\n0 )\nt\nC\nu\nt\nt\n\n\n\n\n\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知t <0时，原电路已稳定，t = 0时合上S， \n      t =10µs又打开S,  求：       时的iL(t) \n0\nt\n\n\n1kΩ \n. . \nS (t=0) \n3kΩ \n0.01H \n6V \n2kΩ \nS (t=10µs) \niL(t) \n+ \n_ \n. \n6.8 一阶电路的三要素法 \n4\n12 10\n( )\n2e\nmA\n(0\n10μs)\nt\nLi t\nt\n\n\n\n\n4\n5\n15 10 (\n10\n)\n( )\n2 1.4e\nmA\n(\n10μs)\nt\nLi t\nt\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n0 \niL \nt \n. \n. \n2mA \n0.6mA \n10µs \n1\n2\n\n1\n2\n\n\n\n6.8 一阶电路的三要素法 \n4\n12 10\n( )\n2e\nmA\n(0\n10μs)\nt\nLi t\nt\n\n\n\n\n4\n5\n15 10 (\n10\n)\n( )\n2 1.4e\nmA\n(\n10μs)\nt\nLi t\nt\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    阶跃响应. \n \n 本 次 课 重 点 \n"
+    }
+  ]
+}

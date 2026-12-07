@@ -1,0 +1,145 @@
+{
+  "document_id": "doc_b074c261f8cb81dd",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  附加题：已知t <0时，原电路已稳定，求           时的        \n                     iL(t)及i(t) \n0\nt\n\n\n   作 业（两题） \n 6-40 \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第6章 一阶电路和二阶电路 \n6.1    电容元件 \n6.2    电感元件 \n6.3    一阶电路 \n6.4    电路的初始条件 \n6.5    一阶电路的零输入响应 \n6.6    一阶电路的零状态响应 \n6.7    一阶电路的全响应 \n6.8    一阶电路的三要素法 \n6.9    一阶电路的阶跃响应 \n6.10  一阶电路的冲激响应 \n6.11  卷积积分 \n6.12  二阶电路的零输入响应 \n6.13  二阶电路的零状态响应和阶跃响应  \n目   录 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 二阶电路：用二阶微分方程描述的电路. \n 二阶电路的典型例子是RLC电路.  \n 一阶电路：用一阶微分方程描述的电路. \n 二阶电路中输入为零，初始状态不为零所产生的响应. \n 二阶电路的零输入响应 \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \nR \nuR(t) \nuL(t) \nS (t=0) \niL(t) \n+ \n_ \n+ \n_ \nL \n. . \nC \nuC(t) \n+ \n_ \n  例：已知：uC(0) = U0, iL(0) = I0 = 0, 求uC(t), iL(t), uL(t)  \n0 (\n0 )\nL\nR\nC\nu\nu\nu\nt\n\n\n\n\n\nKVL： \n2\n2\n0\n0\n0\nd\nd\n0\n(\n0 )\nd\nd\nd\n(0)\n(0)\n,\n0\nd\nC\nC\nC\nC\nL\nC\nt\nu\nu\nLC\nRC\nu\nt\nt\nt\nu\nI\ni\nu\nU\nt\nC\nC\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n2\n2\n0\n0\n0\nd\nd\n0\n(\n0 )\nd\nd\nd\n(0)\n(0)\n,\n0\nd\nC\nC\nC\nC\nL\nC\nt\nu\nu\nLC\nRC\nu\nt\nt\nt\nu\nI\ni\nu\nU\nt\nC\nC\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2\n1\n0\nLCp\nRCp\n\n\n 特征方程： \n2\n1,2\n(\n)\n4\n2\nRC\nRC\nLC\np\nLC\n\n\n\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n2\n1,2\n(\n)\n4\n2\nRC\nRC\nLC\np\nLC\n\n\n\n\n1\n2\n1\n2\n( )\ne\ne\np t\np t\nC\nu\nt\nK\nK\n\n\n — 过阻尼非振荡工作状态  \n2\nL\nR\nC\n\n 1.  p1, p2为一对不相等的负实根 (               ) \n1\n1\n1\n2\n( )\ne\ne\np t\np t\nC\nu\nt\nK\nK t\n\n\n — 临界阻尼非振荡工作状态  \n2\nL\nR\nC\n＝\n 2.  p1, p2为一对相等的负实根 (               ) \n2\nL\nR\nC\n\n 3.  p1, p2为一对共轭复根 (               ) \n1\n2\n( )\ne\n(\ncos\nsin\n)\nt\nC\nu\nt\nK\nt\nK\nt\n\n\n\n\n\n\n — 欠阻尼振荡工作状态  \n1,2\nj\np\n\n\n\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n2\n1\n1\n1\n(\n)\n2\n2\nR\nR\np\nL\nL\nLC\n\n\n\n\n\n2\nL\nR\nC\n\n 1.                 — 过阻尼非振荡工作状态 \n1\n2\n2\n1\n1 ,\nLC\n\n\n\n\n\n2\n1\n1\n(\n)\n0\n2\n2\nR\nR\nL\nL\nLC\n\n\n\n\n2\n2\n2\n1\n(\n)\n2\n2\nR\nR\np\nL\nL\nLC\n\n\n\n\n\n2\n2\n1\n(\n)\n0\n2\n2\nR\nR\nL\nL\nLC\n\n\n\n\n2\n2\n1,2\n(\n)\n4\n1\n2\n2\n2\nRC\nRC\nLC\nR\nR\np\nLC\nL\nL\nLC\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n1\n2\n( )\ne\ne\nt\nt\nC\nu\nt\nK\nK\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n1\n2\n1\n1\n2\n2\nd\n( )\ne\ne\nd\nt\nt\nC\nu\nt\nK\nK\nt\n\n\n\n\n\n\n\n\n1\n2\n2\n0\n1\n0\n2\n1\n2\n1\n( )\ne\ne\n(\n0 )\nt\nt\nC\nU\nU\nu\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2\n0\n1\n0\n1\n2\n2\n1\n2\n1\n,\nU\nU\nK\nK\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n1\n2\n( )\ne\ne\nt\nt\nC\nu\nt\nK\nK\n\n\n\n\n\n\n 表达式： \n1\n2\n0\n1\n1\n2\n2\n0\n(0)\nd\n0\nd\nC\nC\nt\nu\nK\nK\nU\nu\nK\nK\nt\n\n\n\n\n\n\n\n\n\n\n\n\n令t = 0: \nuC(0) = U0 \n \niL(0) = I0 = 0 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n1\n2\n1\n2\n0\n1\n2\n0\nL\n2\n1\n2\n1\nd\n( )\n( )\ne\ne\nd\nt\nt\nC\nu\nt\nCU\nCU\ni t\nC\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n0\n0\n2\n1\n2\n1\n(\n0 )\n(\n)\n(\n)\nt\nt\nU\nU\ne\ne\nt\nL\nL\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n1\n0\n2\n0\n2\n1\n2\n1\nd ( )\n( )\ne\ne\n(\n0 )\nd\nt\nt\nL\nL\nU\nU\ni t\nu\nt\nL\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n2\n0\n1\n0\n2\n1\n2\n1\n( )\ne\ne\n(\n0 )\nt\nt\nC\nU\nU\nu\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n1\n(\n)\nLC\n\n因\n＝\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 曲 线 \n1\n2\n2\n0\n1\n0\n2\n1\n2\n1\n( )\ne\ne\n(\n0 )\nt\nt\nC\nU\nU\nu\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0 \nuC \nt \n. \n1\n0\n2\n1\nU\n\n\n\n\n\n. \nU0 \n. \n2\n0\n2\n1\nU\n\n\n\n\nuC \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 曲 线 \n2\n1\n0\n0\n2\n1\n2\n1\n( )\n(\n0 )\n(\n)\n(\n)\nt\nt\nL\nU\nU\ni t\ne\ne\nt\nL\nL\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0 \niL \nt \n. \n0\n2\n1\n(\n)\nU\nL \n\n\n\n. \n0\n2\n1\n(\n)\nU\nL \n\n\niL \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 曲 线 \n1\n2\n1\n0\n2\n0\n2\n1\n2\n1\n( )\ne\ne\n(\n0 )\nt\nt\nL\nU\nU\nu\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0 \nuL \nt \n. \n2\n0\n2\n1\nU\n\n\n\n\n\n. \n1\n0\n2\n1\nU\n\n\n\n\n-U0 . \nuL \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 三条曲线在同一个坐标 \n2\n2\n2\n1\n2\n1\n1\nd\n( )\n2\n/\n0\nln\n2\nd\nL\nt t\nu\nt\nt\nt\nt\n\n\n\n\n\n\n\n\n\n0 \nt \nuC(t) \niL(t) \nuL(t) \nU0 \n-U0 \nt1 t2 \n2\n1\n1\n2\n1\n1\n1\n( )\n0\nln\nL\nu\nt\nt\n\n\n\n\n\n\n\n\n 因                ,故iL取得极值的时间等于uL取零值的时间 \nd\nd\nL\nL\ni\nu\nL\nt\n\n从图中可以看出，uC和iL始终\n不改变方向，即电容在整个\n过程中一直在释放储能，故\n称非振荡性放电，又称过阻\n尼放电。  \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 能 量 转 换 \n1\n0\n,\nC\nL\nt\nt\nu\ni\n：\nR \nC \nL \n0 \nt \nuC(t) \niL(t) \nuL(t) \nU0 \n-U0 \nt1 t2 \n1\n,\nC\nL\nt\nt\nu\ni\n：\nR \nC \nL \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n1\n2\n2\nR\np\np\nL\n\n\n\n\n2\nL\nR\nC\n＝\n 2.                 — 临界阻尼非震荡工作状态 \n1\n2\n2\nd\n( )\ne\ne\ne\nd\nt\nt\nt\nC\nu\nt\nK\nK t\nK\nt\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n( )\ne\ne\n(\n0 )\nt\nt\nC\nu\nt\nK\nK t\nt\n\n\n\n\n\n\n\n\n1\n0\n1\n0\n1\n2\n2\n0\n0\n(0)\nd\n( )\n0\nd\nC\nC\nt\nu\nK\nU\nK\nU\nu\nt\nK\nK\nK\nU\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n令t = 0: \n0\n( )\n(1\n)\ne\n(\n0 )\nt\nC\nu\nt\nt U\nt\n\n\n\n\n\n\n\n\nuC(0) = U0 \n \niL(0) = I0 = 0 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n0\n( )\n(1\n)\ne\n(\n0 )\nt\nC\nu\nt\nt U\nt\n\n\n\n\n\n\n\n0\nd\n( )\n( )\ne\n(\n0 )\nd\nt\nC\nL\nu\nt\nU\ni t\nC\nt\nt\nt\nL\n\n\n\n\n\n\n0\nd ( )\n( )\n(1\n)\ne\n(\n0 )\nd\nt\nL\nL\ni t\nu t\nL\nt U\nt\nt\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 曲 线 \n1\n2\n1\n1\n2\n,\n2\nt\nt\nt\n\n\n\n\n\n  变化曲线与情况1相类似  \n0 \nt \nuC(t) \niL(t) \nuL(t) \nU0 \n-U0 \nt1 t2 \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 能量转换 \n  能量转换与情况1相类似  \n1\n0\n,\nC\nL\nt\nt\nu\ni\n：\nR \nC \nL \n1\n,\nC\nL\nt\nt\nu\ni\n：\nR \nC \nL \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n2\nL\nR\nC\n\n 3.                 — 欠阻尼震荡工作状态 \n2\n1,2\n1\nj\n(\n)\nj\n2\n2\nR\nR\np\nL\nLC\nL\n\n\n\n\n\n\n2\n2\n2\n0\n1\n,\n2\nR\nL\nLC\n\n\n\n\n\n\n\n\n0\nu\nu\n\n\n\n\n\n\n\n\nC\nC\n衰减系数；愈大，\n衰减愈快\n衰减振荡角频率；愈大，\n振荡就愈快\n等幅振荡角频率；无阻尼振荡角频率\n1\n2\n( )\ne\n(\ncos\nsin\n)\nt\nC\nu\nt\nK\nt\nK\nt\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n1\n2\n1\n2\nd\n( )\ne\n(\ncos\nsin\n)\n(\nsin\ncos\n)\nd\nt\nt\nC\nu\nt\nK\nt\nK\nt\ne\nK\nt\nK\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n( )\ne\n(\ncos\nsin\n)\nt\nC\nu\nt\nK\nt\nK\nt\n\n\n\n\n\n\n 表达式： \n1\n0\n1\n0\n1\n2\n2\n0\n0\nK\nU\nK\nU\nK\nK\nK\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n令t = 0: \n0\n0\n( )\ne\n(\ncos\nsin\n) (\n0 )\nt\nC\nu\nt\nU\nt\nU\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n0\n0\n( )\ne\n(\ncos\nsin\n)\nt\nC\nu\nt\nU\nt\nU\nt\n\n\n\n\n\n\n\n\n0\n0\nsin\n,\ncos\n\n\n\n\n\n\n\n\n其中: \n0\n0\n0\n0\ne\n(\ncos\nsin\n)\nt\nU\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n0\n0 e\nsin(\n)\n(\n0 )\nt\nU\nt\nt\n\n\n\n\n\n\n\n\n\n\n0\n0 e\n(\nc\nsin\ncos\nos\nsin\n)\nt\nU\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n 曲  线 \n0\n0\n( )\ne\nsin(\n)\n(\n0 )\nt\nC\nU\nu\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n包络线 \nenvelope \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.12 二阶电路的零输入响应 \n  当电阻R = 0时，（理想情况下）响应为不衰减的 \n     等幅振荡，能量在L, C之间转换，这种情况又称为 \n     无阻尼情况. \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.13 一般二阶电路的分析 \n  例：已知 uC(0) = 1V, iL(0) = 1A, 求：       时的uC(t) \n0\nt\n\n\n1.1\n9.9\n( )\n(9.1 8.2e\n0.1e\n)V\n(\n0 )\nt\nt\nC\nu\nt\nt\n\n\n\n\n\n\n\n. . \nR1 \ni \niL \niC \nuC \n+ \n_ \n+ \n_ \nS (t=0) \nR \nL \nC \n1F \n1H \n1Ω \n10Ω \n10V \n1\n2\n1.1\n9.9\np\np\n\n\n0\n(0)\n1V\nd\n( )\n8V/s\nd\nC\nC\nt\nu\nu\nt\nt\n\n\n\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n6.13 一般二阶电路的分析 \n  例：已知 iL(0) = 1A, uC(0) = 1V, t=0时S由a合向b。试建立 \n     以uC(t)为未知量的电路方程，并确定电路为过阻尼非振荡 \n     工作状态时，元件参数应满足的条件。 \n2\nS\n2\n0\nd\nd\n(\n0 )\nd\nd\nd\n1\n1\n(0)\n1,\nd\nC\nC\nC\nC\nC\nt\nu\nu\nL\nLC\nu\nU\nt\nt\nR\nt\nu\nu\nt\nC\nRC\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\nL\nR\nC\n\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知t <0时，原电路已稳定，t = 0时合上S， \n      t =100ms又打开S,  求：       时的uAB(t) \n0\nt\n\n\n. . \n3kΩ \n2kΩ \n1kΩ \n2kΩ \n5µF \n30V \nuC(t) \n+ \n_ \n+ \n_ \nS (t=0) \nS (t=100ms) \n. \n. \n+ \n_ \nuAB(t) \nA \nB \n6.8 一阶电路的三要素法 \n250\n( )\n6\n9\nV\n(0\n100ms)\nt\nC\nu\nt\ne\nt\n\n\n\n\n3\n0.1\n17.5 10\n( )\n15 9\nV\n(\n100ms)\nt\nC\nu\nt\ne\nt\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n10 \nuAB/V \nt \n. \n. \n. \n18.8 \n15 \n11.1 \n12 \n18 \n. \n. \n100ms \n6.8 一阶电路的三要素法 \n250\nAB( )\n12\n6.75\nV\n(0\n100ms)\nt\nu\nt\ne\nt\n\n\n\n\n3\n0.1\n17.5 10\nAB( )\n15 3.9\nV\n(\n100ms)\nt\nu\nt\ne\nt\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  二阶电路的零输入响应. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

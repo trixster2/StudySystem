@@ -1,0 +1,135 @@
+{
+  "document_id": "doc_11df59723efe0de0",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n8-18  \n8-24 \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题2 \n1\n0\n2\n1\n2\n2\n1\n1\n2\n1\n2\n1\n.\ncos\n\n\n\n\n\n\n\n\nP\nP\ntg\nP\ntg\nP\nP\nP\nQ\nQ\ntg\n\n\n\n\n则：\n设电路总功率因数为\n5.71\ncos\n0.995\n\n\n\n\n\n，\nP1 \ncos1 \nP2 \ncos2 \n2I\n+ \n_ \n1I\nI\nU\n1\n1\n1\n70kw cos\n0.7(\n0),\nP\n\n\n\n\n\n，\n  例：已知一个负载的 \n             另一个负载的 \n             求此电路的总功率因数  \n2\n2\n2\n90kw cos\n0.85(\n0),\nP\n\n\n\n\n\n，\n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第8章 正弦稳态电路的分析 \n8.1 阻抗和导纳 \n8.2 简单正弦稳态电路的分析及相量图 \n8.3  正弦稳态电路的功率 \n8.4  正弦稳态电路的一般分析方法  \n8.5  最大平均功率的传输 \n8.6  正弦稳态电路的谐振 \n目   录 \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n 例：已知                                        , 求i1(t) , i2(t)   \n3\ns( )\n10 2 cos10 V\nu t\nt\n\nus(t) \n+ \n_ \ni1 \n3Ω \n4mH \n500μF\ni2 \n2i1 \n+ \n_ \n. \n. \n+ \n_ \n3Ω \nj4Ω \n+ \n_ \n. \n. \n-j2Ω \ns\nU\n1I\n1\n2I\n2I\naI\nbI\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n 解：首先画出时域电路对应的相量模型，并采用网孔法： \n1\na\n2\nb\n,\nI\nI\nI\nI\n\n\n+ \n_ \n3Ω \nj4Ω \n+ \n_ \n. \n. \n-j2Ω \ns\nU\n1I\n1\n2I\n2I\naI\nbI\na\nb\na\nb\nS\na\nb\n1\na\nb\n(3\nj4)\n(j4)\n10 0\n(3\nj4)\nj4\n10\nj4\n(j4\nj2)\n2\n(2\nj4)\nj2\n0\nI\nI\nU\nI\nI\nI\nI\nI\nI\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \na\n10\nj4\n0\nj2\nj20\n20 90\n1.24 29.74 A\n3\nj4\nj4\n8\nj14 16\n16.12 60.26\n2\nj4\nj2\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\nb\n3\nj4\n10\n2\nj4\n0\n20\nj40\n44.72 116.57\n2.77 56.31 A\n8\nj14\n8\nj14\n16.12 60.26\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\na\n1.24 29.74 A\nI\nI\n\n\n\n\n，即 \n3\n1( )\n1.24 2 cos(10\n29.74 )A\ni t\nt\n\n\n2\nb\n2.77 56.31 A\nI\nI\n\n\n\n，即 \n3\n2( )\n2.77 2 cos(10\n56.31 )A\ni t\nt\n\n\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n 例：试列出节点电压相量方程 \n. \n. \n. \n. \n-j10Ω \n5Ω \n. \n. \nj5Ω \n. \n. \n-j0.5A \n. \n. \n1 0 A\n\n-j5Ω \nj10Ω \n10Ω \nn1\nU\nn2\nU\n. \nn1\nn2\nn1\nn2\n(0.2\nj0.2)\nj0.1\n1\nj0.1\n(0.1\nj0.1)\nj0.5\nU\nU\nU\nU\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \nab\n227.3\n23.6 V \nU\n\n\n  例：已知                                                  ，试求电压      。 \ns\ns\n5\n30 A,\n100 60 V\nI\nU\n\n\n\nab\nU\n+ \n_ \ns\nU\nsI\n-j8Ω \n-j10Ω \nj8Ω \na \nb \n6Ω \n6Ω \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n 例：求 0I\n8Ω \n20 0 V\n\n+ \n_ \nj6Ω \nj16Ω \nj16Ω \n-j4Ω \n-j4Ω \n0I\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n. \nZ1 \n. \n. \n. \n. \n. \nZ2 \nZ3 \nZ4 \nZ5 \n 平衡条件： 1\n4\n2\n3,\n(\n1,2,3,4)\nk\nk\nk\nZ Z\nZ Z\nZ\nZ\nk\n\n\n\n\n\n1\n4\n1\n4\n2\n3\n2\n3\n(\n)\n(\n)\nZ\nZ\nZ\nZ\n\n\n\n\n\n\n\n\n\n1\n4\n2\n3\n1\n4\n2\n3\nZ Z\nZ\nZ\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n 解：分析：求中间桥臂电流用戴维南定理最好 \n1. 求 \noc\nU\noc\n20 53.1 V\nU\n\n\n8Ω \n20 0 V\n\n+ \n_ \nj6Ω \nj16Ω \nj16Ω \n-j4Ω \n-j4Ω \n0I\noc\nU\n. \n. \n+ \n_ \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n2. 求 sc\nI\nsc\n2.5 53.1 A\nI\n\n\nj6Ω \n8Ω \n20 0 V\n\n+ \n_ \nj16Ω \nj16Ω \n-j4Ω \n0I\n-j4Ω \nsc\nI\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.4 正弦稳态电路的一般分析方法 \n3. 求Zeq: \noc\neq\nsc\n20 53.1\n8\n2.5 53.1\nU\nZ\nI\n\n\n\n\n\n4. 求 \n0I\n8Ω \n20 53.1 V\n\n+ \n_ \nj6Ω \n0I\noc\n0\neq\n20 53.1\n2 16.2 A\nZ\nj6\n10 36.9\nU\nI\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.5 最大平均功率的传输 \n  即ZL= ? 时，ZL可获最大平均功率PLmax= ?  \nN \nZL \noc\nU\nZL \nZeq \n+ \n_ \n  RL, XL可独立变化 \nj\nL\nL\nL\nL\nL\nZ\nR\nX\nZ\n\n\n\n\n\n  |ZL| 可变,     不变 \nL\n\n  |ZL| 不变,     可变 \nL\n\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n8.5 最大平均功率的传输 \n  1. RL, XL可独立变化 \noc\neq\neq\neq\neq\n,\nj\n,\nj\nL\nL\nL\nL\nU\nI\nZ\nR\nX\nZ\nR\nX\nZ\nZ\n\n\n\n\n\n\n2\n2\noc\n2\n2\neq\neq\n(\n,\n)\n(\n)\n(\n)\nL\nL\nL\nL\nL\nL\nL\nU\nP\nR I\nR\nf R\nX\nR\nR\nX\nX\n\n\n\n\n\n\nd\nd\n0,\n0\nd\nd\nL\nL\nL\nL\nP\nP\nR\nX\n\n\neq\neq\neq\neq\neq\nj\nL\nL\nL\nR\nR\nZ\nR\nX\nZ\nX\nX\n\n\n\n\n\n\n\n\n\n— 共轭匹配 \n此时 \n2\noc\nLmax\neq\n4\nU\nP\nR\n\noc\nU\nZL \nZeq \n+ \n_ \nI\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n正弦稳态电路的功率守恒 \n 需要利用相量图分析的几种情况 \n  3.求某个响应的极值。 \n  2. 构成相量三角形的响应有效值已知 \n         或构成特殊三角形； \n  1. 相量之间存在超前或滞后的相位关系； \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.8 复杂正弦交流电路的分析与计算 \n26.3 ,\n78.9mH,\n34.6μF\nR\nL\nC\n\n\n\n\n 例：已知U = 100V，IR = 3A, IL = 1A,  \n       且UL超前U     。试求电路参数R、L、C的值。  \n60\n1000rad/s,\n\n. \n. \n+ \n_ \nU\n. \n. \nR \nL\nI\nj L\n\n1\nj C\n\nR\nI\nL\nU\n+ \n_ \n只画相量图 \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题 \nj5\n2\n0.1F\nC \n10A\nI \n100 2V\nV \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n 例：已知U=110V, f=50Hz, I1= I2=5A, I=6A, 求Z和C  \n+ \n_ \nU\n. \n. \nZ \nI\n1I\n2I\n1\nj C\n\n144.8μF,\n21.1\nj6.1\nC\nZ\n\n\n\n\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题6 \n 例：已知U1=60V, U2=180V, U=195V, f=50Hz,   \n              求R和C  \n1\n3A\n20\ncos\n0.3A\nR\nU\nI\nI\nI\n\n\n\n\n\n2\nsin\n3.0A,\n640\nC\nR\nU\nI\nI\nR\nI\n\n\n\n\n\n\n2\n1\n60.3 ,\n52.8μF\n2π\nC\nU\nC\nfC\nI\n\n\n\n\n+ \n_ \nU\n. \n. \nR \n1\nU\nR\nI\n2\nU\n1\nj C\n\nC\nI\n+ \n_ \n+ \n_ \nI\n20Ω \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例题6 \n 解：画出相量图 \n2\nU\nR\nI\n由余弦定理得： \n2\n2\n2\n1\n2\n1\n2\ncos\n95.38\n2\nU\nU\nU\nU U\n\n\n\n\n\n\n\n180\n84.62\n\n\n\n\n\n\n1\nU\nU\nI\nC\nI\n\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题 \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题3 \n0 ~ π\n 例：移相电路如图所示，调节变阻器R可改变控制      与 \n    之间的相位差，但      的值恒定不变。求R改变时，     与     \n   之间相位差变化的范围。 \nBC\nU\nBC\nU\nBC\nU\nU\nU\n+ \n_ \nU\n. \n. \nR1 \n1I\n2I\njXC \n. \n. \nA \nB \nC \nD \nR \nR1 \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n习题3 \n 例：电路如图所示，求R为何值时，电压UBC为最大， \n              并求此最大值. \nBC\n16 ,\nR\nU\nU\n\n\n\n+ \n_ \nU\n. \n. \nR1 \n1I\n2I\nj8Ω \n6Ω \n-j12Ω \n. \n. \nA \nB \nC \nD \nR \nL \nC \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 8-11：已知                           ，电路消耗平均功率 \n                           ，试求R、XC, 并以       为参考相量画相量图， \n     并求      。 \n1\n2\n3\n3\nI\nI\nI\n\n\n240 3W\nP \nC\nU\nS\nU\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    利用相量图辅助分析相量电路. \n   共轭匹配，最大平均功率. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

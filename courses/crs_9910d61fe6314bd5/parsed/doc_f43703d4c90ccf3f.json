@@ -1,0 +1,280 @@
+{
+  "document_id": "doc_f43703d4c90ccf3f",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业1 \n 9-20: (先求理想变压器原边\n看入的戴维南等效电路再求解) \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  作 业 2 \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n复习 \n  自感电压与互感电压的极性判断 \n 自感电压与电流取关联参考方向。  \n 互感电压极性根据同名端结合与之磁耦合线圈的 \n  自感电压极性判断。  \n+ \n_ \n+ \n_ \nN1 \nN2 \n. \n. \nu11 \n. \nu21 \n. \ni1 \n* \n* \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数 \n 耦 合 系 数 \n    耦合系数为两耦合线圈的互感磁链和\n自感磁链之比的几何平均值，用k表示。 \n1\n2\n1\n2\nM\nM\nk\nL L\nL\nL\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联 \n       综上所述，耦合电感串联时的等效电感为  \n1\n2\n2\nL\nL\nL\nM\n\n\n\n     其中，M同样为代数量：   电流从同名端流入时，M>0 \n                                                    电流从异名端流入时，M<0  \n* \n* \n. \n. \n1\nj L\n\n2\nj L\n\nj M\n\n* \n* \n. \n. \nI\n1\nj L\n\n2\nj L\n\nj M\n\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三端联接 \n    事实上，含公共节点的耦合电路均可用上图等效。     \n其中：同名端相联时：M取正； \n      异名端相联时：M取负。 \n3 \n. \n. \n1 \n2 \n. \n. \n2\nj (\n)\nL\nM\n\n\n4 \nj M\n\n1\nj (\n)\nL\nM\n\n\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例4 \n 例：电路如图所示，求           及支路1和支路2的平均功率 \n1\n2\n,\n,\nI I I\n120 0 V\n\n8Ω \n1I\n+ \n_ \n-j10Ω \nj10Ω \n* \nj8Ω \nI\nj8Ω \n* \n2I\n. \n. \n15 2\n45 A\nI \n\n1\n15 0 A\nI \n\n2\n15\n90 A\nI \n\n1\n1800 W\nP \n2\n0 W\nP \n 互感之间有能量传递、支路2上传递能量与电阻耗能相等 \n  故:有互感电路的支路平均功率用定义求!  \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例 \n_ \n 例：已知： \n                   \ns\n100 2 45 V,\nU \n\n求：  和 \n2I\n1\nL\nU\ns\nU\n+ \n_ \n* \n* \nj40\nj10\n2I\nΔ \nΔ \nj20\n1\nL\nU\n+ \n2\n0.5I\n50Ω \n-j70Ω \nj40\nj40\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2\n2\n100 2 45\n0.5\n4 0 A\n50\nj50\nI\nI\n\n\n\n\n\n1\n2\n2\n2\nj40 0.5\nj10 0.5\nj20\nj180V\nL\nU\nI\nI\nI\n\n\n\n\n\n\n\ns\nU\n+ \n_ \n2\n0.5I\n2I\n50Ω \nj50Ω \nj10Ω \n2\n0.5I\n例5 \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第9章 含耦合电感的电路 \n9.1 互感 \n9.2 含耦合电感的电路计算 \n9.3  空心变压器 \n9.4  理想变压器   \n目   录 \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第9章 含耦合电感的电路 \n 1. 初 识 空 心 变 压 器 \n没有铁芯的高频耦合电路：靠空气把两个线圈耦合在一起 \nM-空气磁路 \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第9章 含耦合电感的电路 \n空心骨架：塑料/陶瓷，无磁性. \n定义：原、副边绕组套在无磁性材料的骨架上，\n以空气为磁路，靠互感传递能量不信号. \n构成：原边绕组L1接激励，副边绕组L2接负载. \n最大特点—线性：无铁芯就没有磁饱和不磁滞，R、L、 \nM 都是常数——它是线性电路，可以精确求解。 \n \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第9章 含耦合电感的电路 \n空心变压器 \n芯体：空气 / 塑料 / 陶瓷，μ ≈ μ₀ \n耦合系数：k ≈ 0.1 – 0.6，典型弱耦合 \n工作频率：高频 / 射频，kHz – MHz 级 \n线性程度：完全线性，无饱和无磁滞 \n分析工具：耦合电感方程 + 等效电路 \n频率越高、磁通越小，铁芯的优势越难収挥——此时空心反而更\"干净\"， \n还免掉了铁损。 \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n空心变压器的电路模型如图所示，R1和R2表示初级和次级线\n圈的电阻。  \n一次侧 \n二次侧 \n原边 \n副边 \n  与电源相联的一边称为原边. \n  与负载相联的一边称为副边. \n 2. 电 路 模 型 与 分 析 \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n空心变压器次级接负载的相量模型: \n* \n* \nR2 \n2I\nZl \n2\nj L\n\n1\nj L\n\nR1 \n1I\ns\nU\n+ \n_ \njωM \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n  将图中的1’、2’ 两点相联接如图所示，由于该联接线中无 \n    电流流过，故对原电路并无影响. \n* \n* \njωM \nR2 \n2I\nZl \n2\nj L\n\n1\nj L\n\nR1 \n1I\ns\nU\n+ \n_ \n. \n. \n. \n. \n1 \n1’ \n2’ \n2 \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n  此时的耦合电感被化为三端联接形式，得到空心变压器的 \n     去耦等效电路。 \nR2 \n2I\nZl \n2\nj (\n)\nL\nM\n\n\n1\nj (\n)\nL\nM\n\n\nR1 \n1I\ns\nU\n+ \n_ \n. \n. \n. \n. \n1 \n1’ \n2’ \n2 \nj M\n\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \nZ11= R1+jL1是初级回路阻抗，Z22= R2+jL2+Zl是次级回路阻抗。 \n 初级等效电路 \nR2 \n2I\nZl \n2\nj (\n)\nL\nM\n\n\n1\nj (\n)\nL\nM\n\n\nR1 \n1I\ns\nU\n+ \n_ \nj M\n\niZ\n2\n2\n1\n1\n2\n2\n2\n2\n1\n1\n11\n11\n1\n2\n2\n22\nj\n[\nj (\n)]\nj (\n)\nj\n(\n)\n(\n)\nj\nj\nl\ni\nl\nf\nl\nM R\nZ\nL\nM\nZ\nR\nL\nM\nR\nL\nZ\nM\nM\nR\nL\nZ\nZ\nZ\nR\nL\nZ\nZ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n2\n11\n11\n1\n22\n(\n)\ni\nf\nM\nZ\nZ\nZ\nZ\nZ\n\n\n\n\n其中：                    反映了次级回路通过磁耦合对初级回路所 \n产生的影响，故称为次级对初级的反映阻抗. \n2\n1\n22\n(\n)\nf\nM\nZ\nZ\n\n\n 初级等效电路 \n1\n2\n11\n22\ns\n(\n)\nU\nI\nM\nZ\nZ\n\n\n\n+ \n_ \n1I\nR1 \njωL1 \nZ1f \ns\nU\n耦合越强（M 越大），副边对原边电流的影响越明显. \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n  它表明次级的感性阻抗反映到初级的反映阻抗为容性； \n    反之，次级的容性阻抗反映到初级的反映阻抗为感性.  \n2\n1\n22\n(\n)\nf\nM\nZ\nZ\n\n\n  显然，当次级回路开路时，反映阻抗Z1f＝0，则 \n    Zi＝Z11，次级对初级无影响。这个结论与          ，次级对 \n   初级无影响的结论是一致的.  \n2\n0\nI \n+ \n_ \n1I\nR1 \njωL1 \nZ1f \ns\nU\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n 次级等效电路 \nR2 \n2I\nZl \n2\nj (\n)\nL\nM\n\n\n1\nj (\n)\nL\nM\n\n\nR1 \n1I\ns\nU\n+ \n_ \nj M\n\n 利用戴维南定理分析 \ns\n1\noc\n1\n1\nj\nj\nj\nM U\nU\nM I\nR\nL\n\n\n\n\n\n\noc\nU\n+ \n_ \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \nR1 \nR2 \n1\nj (\n)\nL\nM\n\n\n2\nj (\n)\nL\nM\n\n\n. \n. \n. \n. \nj M\n\neq\nZ\n1\n1\neq\n2\n2\n1\n1\nj\n[\nj (\n)]\nj (\n)\nj (\n)\nj\nM R\nL\nM\nZ\nR\nL\nM\nR\nL\nM\nM\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2\n2\n2\n1\n1\n(\n)\nj\nj\nM\nR\nL\nR\nL\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n 3. 谐振与匹配： \n \n让弱耦合的空心变压器，跑出强传输. \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n 4. 典型应用 \n无线电能传输 \n手机无线充电、磁共振无线输电\n。原副边各自谐振，隔空完成反\n射阻抗匹配。 \n特斯拉线圈 \n空心高频升压，k 仅 0.1–\n0.2，靠双谐振把电压抬到\n数十万伏。 \n射频选频耦合 \n收音机磁性天线、中周变压\n器。副边 LC 谐振选台，原\n边只\"递\"信号丌耗功率。 \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.3 空心变压器 \n空心靠高频与谐振把能量通过空气送过去； \n铁芯靠高磁导率把磁收拢. \n方程不变，妙用在调。 \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第9章 含耦合电感的电路 \n 1. 理 想 变 压 器 \n没有损耗、没有漏磁的极限模型. \n \nk=1——全部交链 \n把铜损、铁损、漏磁全部抹掉， \n只留下一个变比n. \n \n得到一个既不损耗、也不储存能量的二端口元件. \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n理想变压器理想化条件 \n理想化条件 \n        理想变压器也是一种磁耦合元件，它是实际铁心变压\n器的理想化模型，是一种无损耗的全耦合变压器。 \n理想变压器应当满足下列三个条件： \n1、变压器本身无损耗；即电阻效应为零； \n2、k=1，即为全耦合； \n3、                     均为无穷大，但                         。 \n1\n2\nL\nL\nM\n、、\n1\n1\n2\n2\nL\nN\nn\nL\nN\n\n\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n       \n     \n11\n21\n22\n12\n1,\n,\nk\n\n\n\n\n\n\n\n\n全耦合：\n1\n11\n12\n1\n11\n12\n1\n2\n21\n22\n2\n21\n22\n2\n(\n)\n(\n)\nN\nN\nN\nN\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n主磁通 \n所以 \n+ \n_ \n12\n\n11\n\n1\nN\n1i\n. \n. \n+ \n_ \n1u\n. \n. \n+ \n_ \n2u\n21\n\n22\n\n2i\nL\nR\n2\nN\n1\n11\n12\n\n\n\n\n\n2\n22\n21\n\n\n\n\n\n 2. 端口伏安关系 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n       \n     \n1\n1\n1\n2\n2\n2\nd\nd\nu\nN\ndt\ndt\nd\nd\nu\nN\ndt\ndt\n\n\n\n\n\n\n\n\n所以 \n得： \n1\n1\n2\n2\nu\nN\nn\nu\nN\n\n\n1\n1\n2\n2\nN\nN\n\n\n\n\n\n\n+ \n_ \n12\n\n11\n\n1\nN\n1i\n. \n. \n+ \n_ \n1u\n. \n. \n+ \n_ \n2u\n21\n\n22\n\n2i\nL\nR\n2\nN\n1\n11\n12\n\n\n\n\n\n2\n22\n21\n\n\n\n\n\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n       \n     \n1\n1\n2\n2\nu\nN\nn\nu\nN\n\n\n用相量表示有： \n1\n1\n2\n2\nU\nN\nn\nU\nN\n\n\n+ \n_ \n12\n\n11\n\n1\nN\n1i\n. \n. \n+ \n_ \n1u\n. \n. \n+ \n_ \n2u\n21\n\n22\n\n2i\nL\nR\n2\nN\n1\n11\n12\n\n\n\n\n\n2\n22\n21\n\n\n\n\n\nn > 1 降压、n < 1 升压： \n电压从匝多的一侧降到匝少的一侧。 \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n       \n     \n另： \n1\n1\n1\n2\n1\n1\n2\n1\n1\n1\n2\n1\n2\n1\n2\n1\n1\n1\n1\n2\n1\n2\n1\n2\nj\nj\nj\n1\nj\n,\n1\n1\nU\nL I\nMI\nU\nM\nI\nI\nL\nL\nM\nL L\nU\nL\nI\nI\nL\nL\nL\nL\nn\nL\nI\nI\nn\ni\ni\nn\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n由\n得：\n或\n    电压比和电流\n比均是在图示参考\n方向下得到的。 \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n 电路符号和定义式 \n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\n2\nu\nnu\n\n1\n2\n1\ni\ni\nn\n\n时域形式： \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n1\n2\nU\nnU\n\n1\n2\n1\nI\nI\nn\n\n相量形式： \n 注意：若参考方向改变，其对应的定义式也要改变  \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n 3.电路符号和定义式 \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* \n* \nn : 1 \n1\nU\n2\nU\n1I\n2I\n1\n2\nU\nnU\n\n1\n2\n1\nI\nI\nn\n\n相量形式： \n 注意：若参考方向改变，其对应的定义式也要改变.  \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n     \n4、理想变压器的电路模型 \n\n\n\n\n\n\n1\n2\n2\n1\nni\ni\nnu\nu\n得含受控源的等效电\n路如右所示： \n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \n+ \n_ \nnu2 \nni1 \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n5、理想变压器的作用  \n(1)、变压  \n       \n1\n2\nu\nn\nu \n1\n2\nU\nn\nU \n1\n2\nU\nnU\n\n一般原边接电源，副边接负载。  \n当  n>1   U2<U1  降压变压器；  \nn<1   U2>U1  升压变压器；  \nn=1  U1=U2  隔离变压器。  \n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n(2)、变流  \n1\n2\n1\ni\ni\nn\n\n1\n2\n1\nI\nI\nn\n\n1\n2\n1\nI\nI\nn\n\nn>1   I2>I1   电流增大；  \nn<1   I2<I1   电流减小。  \nn=1, I2=I1  \n升压必降流 \n电压抬 n 倍，电流就缩 n 倍。高压侧导线细、低压侧导线粗， \n就是这个道理。 \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 发电厂 \n1.05万伏 \n输电线 \n22万伏 \n升压 \n变电站 \n1万伏 \n降压 \n 6.变压器应用举例 \n… \n降压 \n实验室 \n380 / 220\n伏 \n降压 \n仪器 \n36伏 \n降压 \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  电压互感器   用低量程的电压表测高电压 \n1. 副边不能短路，以 \n    防产生过流； \n2. 为了安全，铁心、 \n    低压绕组的一端应 \n    接地。 \n使用注意： \nV \nR \n   N1 \n（匝数多） \n保险丝 \n   N2 \n（匝数少） \n~u （被测电压） \n电压表 \n被测电压=电压表读数  N1/N2 \n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n   电流互感器     用低量程的电流表测大电流 \n（被测电流） \nN1 \n（匝数少） \nN2 \n（匝数多） \nA \nR \ni1 \ni2 \n电流表 \n被测电流=电流表读数  N2/N1 \n1. 副边不能开\n路，以防产生\n高电压； \n2. 为了安全，\n铁心副绕组的\n一端应接地。  \n使用注意事项： \n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  电流互感器： \n  钳形电流表 \n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n(3)、变阻抗  \n 从副边→原边：阻抗乘以n2\n  \n 变换前为并(串)联，变换后依然为并(串)联  \n 从副边→原边  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nL\nZ\n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nn2ZL \n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n(3)、变阻抗  \n 变换前为并(串)联，变换后依然为并(串)联.  \n 从原边→副边  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nZL \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n2\n1\nL\nZ\nn\n 从原边→副边：乘以 \n2\n1\nn\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n 阻抗变换性质 \n 从副边→原边：乘以n2\n  \n 从原边→副边：乘以 \n2\n1\nn\n 变换前为并(串)联，变换后依然为并(串)联.  \n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n7.含理想变压器电路分析  \n• \n• \nn2\n2R2 \nn1:1 \nRi \nR1 \n• \n• \nn1:1 \nRi \nR1 \n• \n• \nR2 \nn2:1 \nn1\n2(R1+n2\n2R2) \n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n  再如图阻抗从副边变换到原边，原则上先转移Z1 \n    后转移Z2 ，贴线圈转移贴线圈放置.  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nZ2 \nZ1 \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\nn2Z1 \nn2Z2 \n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n  例：电路如图所示，电阻8Ω要获得最大功率，变压 \n             器的变比n=？及最大功率值？  \n+ \n_ \n+ \n_ \n* * \nn : 1 \n+ \n_ \n*\n2\nU\n*\n1\nU\n8Ω \n72Ω \n6V \n+ \n_ \n+ \n_ \n1\nU\n72Ω \n6V \nn28 \n8Ω获得最大功率时： \n72\n3\n8\nn \n\nmax\n1 W\n8\nP\n\n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n20 : 1 \n输出变压器需要的匝比 \n折算后 8 × 20² = 3.2 kΩ，不原边内阻相等，功率全部送到喇叭. \nn 选错，喇叭照样响，只是大半功率留在管子内阻上发热。 \n3.2kΩ \n8Ω \n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n8、理想变压器特点 \n \n    既不耗能，也不贮能的二端口元件。  \n1 1\n2 2\n2\n2\n2 2\n1\n(\n)\n0\np\nu i\nu i\nnu\ni\nu i\nn\n\n\n\n\n\n\n理想变压器起着传递能量的桥梁作用。  \n"
+    },
+    {
+      "page": 49,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n        耦合电感和理想变压器是两种电路元件，它们都是从\n具有互感耦合的线圈抽象出的理想电路元件。 \n9、耦合电感和理想变压器的比较 \n"
+    },
+    {
+      "page": 50,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n\n\n\n\n\n\n\n\n\nt\ni\nL\nt\ni\nM\nu\nt\ni\nM\nt\ni\nL\nu\nd\nd\nd\nd\nd\nd\nd\nd\n2\n2\n1\n2\n2\n1\n1\n1\n\n\n\n\n\n\n1\n2\n2\n1\nni\ni\nnu\nu\n伏安关系 \n"
+    },
+    {
+      "page": 51,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n10、空心变压器和理想变压器的比较 \n1、骨架：a—非导磁材料； \n                  b—导磁率很高的材料。 \n2、参数：a—R1、R2、L1、L2、M； \n                  b—n； \n3、VAR：a—求导和积分的关系，故为线性记忆元件， \n                         同时也为耗能、储能型元件； \n                   b—代数关系，故为线性非记忆元件，既不耗能、 \n                          也不储能。 \n                      注意：两者电路模型的区别！ \n(a)                                                      (b) \n"
+    },
+    {
+      "page": 52,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.4 理想变压器 \n小 结 \n它不损耗、不储能， \n只按匝比搬运电压、电流与阻抗—— \n让电路两端，看见彼此需要的那个数。 \n"
+    },
+    {
+      "page": 53,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例4 \n100 2\n45 V\nab\nU\n\n\n4\n36.9 A\nI \n"
+    },
+    {
+      "page": 54,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例4 \n100 3\nR \n\n 例：已知I=2A,                 ,k=0.5,                      , Q= -200Var,     \n                        ，求R、XL、XC、电压有效值U。 \n4\nC\nL\nX\nX\n\n3A\nCI\n\n200 3W\nP \nU\nR \nCI\n+ \n_ \njXC \nj4XL \n* \njXM \nI\njXL \n* \nRI\nR1 \n25 3\n25\nL\nX \n\n175\nC\nX \n\n200V\nU \nKVL\n/\nU\nU\nS I\n\n可以通过\n，也可以\n"
+    },
+    {
+      "page": 55,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    耦合线圈的去耦等效变换. \n  空心变压器的去耦等效. \n  理想变压器. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

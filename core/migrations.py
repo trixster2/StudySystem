@@ -29,8 +29,19 @@ def _migrate_v1(conn: sqlite3.Connection) -> None:
     conn.execute("DROP TABLE IF EXISTS mastery")
 
 
+def _migrate_v2(conn: sqlite3.Connection) -> None:
+    """v2: 真题需要卷内题号与原题裁剪图。"""
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(questions)").fetchall()}
+    if "code" not in cols:
+        conn.execute("ALTER TABLE questions ADD COLUMN code VARCHAR(40) NOT NULL DEFAULT ''")
+    if "image_path" not in cols:
+        conn.execute("ALTER TABLE questions ADD COLUMN image_path VARCHAR(500) NOT NULL DEFAULT ''")
+    conn.execute("CREATE INDEX IF NOT EXISTS ix_questions_code ON questions(code)")
+
+
 MIGRATIONS = [
     (1, _migrate_v1),
+    (2, _migrate_v2),
 ]
 
 

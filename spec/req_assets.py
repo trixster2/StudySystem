@@ -126,9 +126,9 @@ def a4(ctx: Ctx) -> None:
     "审核门禁：正式数据必须完整",
     category=CAT,
     priority="P1",
-    statement="approved 知识点必须有定义；approved 选择题必须有选项，且至少关联一个知识点。",
-    acceptance="无「已批准但内容缺失」的知识点/题目。",
-    source="README「draft 草稿，审核后 approved」",
+    statement="approved 知识点必须有定义；approved 选择题必须有选项；例题需 illustrates 关联，其他题需 tested_by 关联。",
+    acceptance="无「已批准但内容缺失」的知识点/题目；每道 approved 题目至少有一条正确类型的关系。",
+    source="README「draft 草稿，审核后 approved」+ 例题/真题分型",
 )
 def a5(ctx: Ctx) -> None:
     concepts = ctx.graph.list_concepts(status="approved")["concepts"]
@@ -141,14 +141,15 @@ def a5(ctx: Ctx) -> None:
     for q in questions:
         if q["qtype"] == "choice":
             assert q["options"], f"已批准选择题缺少选项: {q['id']}"
+        rtype = "illustrates" if q["qtype"] == "example" else "tested_by"
         rels = [
             r
             for r in ctx.graph.get_relations()["relations"]
             if r["target_type"] == "question"
             and r["target_id"] == q["id"]
-            and r["relation_type"] == "tested_by"
+            and r["relation_type"] == rtype
         ]
-        assert rels, f"已批准题目未关联任何知识点: {q['id']}"
+        assert rels, f"已批准题目缺少 {rtype} 关联: {q['id']}"
 
 
 @requirement(

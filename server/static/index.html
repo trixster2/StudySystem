@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识库 · StudySystem</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" id="brand-mark">电</div>
+      <div class="brand-text">
+        <strong id="brand-name">电路知识库</strong>
+        <span>StudySystem</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-view="overview">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>总览</span>
+      </button>
+      <button class="nav-item" data-view="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <span>检索</span>
+      </button>
+      <button class="nav-item" data-view="graph">
+        <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="10" cy="18" r="2.5"/><path d="M8.2 7.2l7.6 .8M7.4 8.3l2 7.4M16.6 10.2l-5 6"/></svg>
+        <span>知识图谱</span>
+      </button>
+      <button class="nav-item" data-view="knowledge">
+        <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg>
+        <span>知识点</span>
+      </button>
+      <button class="nav-item" data-view="documents">
+        <svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>
+        <span>文档</span>
+      </button>
+      <button class="nav-item" data-view="examples">
+        <svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M13 6l3 3"/></svg>
+        <span>例题</span>
+      </button>
+      <button class="nav-item" data-view="exams">
+        <svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+        <span>真题</span>
+      </button>
+      <button class="nav-item" data-view="api">
+        <svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg>
+        <span>API</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="course-chip">
+        <span class="dot"></span>
+        <div>
+          <select id="course-select" class="course-select" title="切换科目"></select>
+          <small id="course-meta">—</small>
+        </div>
+      </div>
+      <a href="/docs" target="_blank" rel="noopener">OpenAPI 文档 ↗</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow" id="eyebrow">课程知识库</p>
+        <h2 id="page-title">总览</h2>
+      </div>
+      <button class="search-trigger" id="quick-search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <span>搜索知识点、原文、例题</span>
+        <kbd>/</kbd>
+      </button>
+    </header>
+
+    <section id="view-overview" class="view active">
+      <div class="hero">
+        <p class="eyebrow accent" id="hero-eyebrow">电路 · 26 章课件</p>
+        <h1>把每一页课件，<br>连成一张<em>可检索</em>的知识网络。</h1>
+        <p class="lede"><b id="lede-concepts">145</b> 个知识点、<b id="lede-evidence">236</b> 条原文证据、<b id="lede-prereq">98</b> 条前置关系、<b id="lede-exams">36</b> 道历年真题。人类可以查，Agent 也可以查。</p>
+        <div class="hero-actions">
+          <button class="btn primary" data-go="search">开始检索</button>
+          <button class="btn ghost" data-go="graph">打开知识图谱</button>
+        </div>
+      </div>
+      <div class="stats" id="overview-stats"></div>
+
+      <div class="section-head">
+        <div><h2 id="mod-title">六大模块</h2><p>从电阻电路到二端口网络，外加数学前置</p></div>
+        <button class="link-btn" data-go="knowledge">查看全部知识点 →</button>
+      </div>
+      <div class="module-grid" id="module-grid"></div>
+
+      <div class="section-head">
+        <div><h2>两条使用路径</h2><p>同一个知识库，两种入口</p></div>
+      </div>
+      <div class="path-grid">
+        <article class="path-card">
+          <span class="path-no">01</span>
+          <h3>人来查</h3>
+          <p>输入一个概念，直接落到课件页码；点开原文、例题和前置链，不用翻 26 个 PDF。</p>
+          <button class="link-btn" data-go="search">进入检索 →</button>
+        </article>
+        <article class="path-card">
+          <span class="path-no">02</span>
+          <h3>Agent 来查</h3>
+          <p>同一套检索以 HTTP 暴露：<code>GET /api/search?q=戴维南</code>。也可以继续用 MCP 工具。</p>
+          <button class="link-btn" data-go="api">查看 API →</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-search" class="view">
+      <div class="search-hero">
+        <p class="eyebrow accent">全文检索</p>
+        <h1>在 1,159 页课件里找一句话。</h1>
+        <form id="search-form" class="search-box">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="search-input" placeholder="输入概念、定理或方法，如：戴维南、网孔电流法、谐振" autocomplete="off">
+          <button class="btn primary" type="submit">检索</button>
+        </form>
+        <div class="filters">
+          <select id="search-doc"><option value="">全部章节</option></select>
+          <select id="search-type">
+            <option value="">全部类型</option>
+            <option value="courseware">课件</option>
+          </select>
+          <span class="meta" id="search-meta"></span>
+        </div>
+      </div>
+      <div id="search-results" class="results">
+        <div class="empty-state">
+          <div class="empty-mark">⌕</div>
+          <h3>从一句话开始</h3>
+          <p>检索按页返回原文，带章节、页码和匹配分数。点结果直接打开该页。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-graph" class="view">
+      <div class="graph-layout">
+        <div class="graph-main">
+          <div class="graph-toolbar">
+            <select id="graph-module"><option value="">全部模块</option></select>
+            <button id="graph-reset" class="btn ghost small">重置视图</button>
+            <div class="legend" id="graph-legend"></div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="graph-canvas"></canvas>
+            <div class="graph-hint">滚轮缩放 · 拖空白平移 · 拖节点调整 · 双击节点打开知识点</div>
+          </div>
+        </div>
+        <aside class="graph-panel" id="graph-panel">
+          <div class="empty-state small">
+            <h3>选一个节点</h3>
+            <p>点击图中的知识点，查看定义、原文证据和例题。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-knowledge" class="view">
+      <div class="knowledge-layout">
+        <aside class="tree-pane">
+          <input id="tree-filter" class="tree-filter" placeholder="筛选知识点…">
+          <div id="tree" class="tree"></div>
+        </aside>
+        <div class="detail-pane" id="concept-detail">
+          <div class="empty-state">
+            <div class="empty-mark">◫</div>
+            <h3>选择一个知识点</h3>
+            <p id="tree-empty-hint">在上方知识树里选一个知识点，右侧会显示定义、讲解、原文证据与相关真题。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-documents" class="view">
+      <div class="section-head">
+        <div><h2>26 章课件</h2><p>全部已解析为页级分块，可逐页阅读</p></div>
+        <span class="meta" id="doc-meta"></span>
+      </div>
+      <div class="doc-grid" id="doc-grid"></div>
+    </section>
+
+    <section id="view-examples" class="view">
+      <div class="section-head">
+        <div><h2>从课件原题整理</h2><p>每题都绑定知识点，并保留课件原始页面</p></div>
+        <span class="meta" id="example-meta"></span>
+      </div>
+      <div class="example-toolbar">
+        <label class="field-inline">
+          <span>知识点</span>
+          <select id="example-concept"><option value="">全部知识点</option></select>
+        </label>
+        <span class="meta" id="example-filter-meta"></span>
+      </div>
+      <div class="example-grid" id="example-grid"></div>
+    </section>
+
+    <section id="view-exams" class="view">
+      <div class="section-head">
+        <div><h2>历年期末考试真题</h2><p id="exam-lede">原题图片与参考答案逐题对齐</p></div>
+        <span class="meta" id="exam-meta"></span>
+      </div>
+      <div class="exam-toolbar">
+        <div class="exam-tabs" id="exam-tabs"></div>
+        <label class="field-inline">
+          <span>知识点</span>
+          <select id="exam-concept"><option value="">全部知识点</option></select>
+        </label>
+        <label class="field-inline">
+          <span>关键词</span>
+          <input id="exam-q" type="search" placeholder="如 最大功率、三相、二端口">
+        </label>
+      </div>
+      <div class="exam-list" id="exam-list"></div>
+    </section>
+
+    <section id="view-api" class="view">
+      <div class="api-hero">
+        <p class="eyebrow accent">HTTP API</p>
+        <h1>同一套检索，给 Agent 留一个入口。</h1>
+        <p class="lede">人类用网页，Agent 用 JSON。所有接口都复用同一套 core 服务，不维护第二份逻辑。</p>
+      </div>
+      <div class="api-grid">
+        <div class="api-card">
+          <span class="method get">GET</span>
+          <code>/api/search?q=戴维南&amp;top_k=5</code>
+          <p>全文检索，返回页码、章节、原文片段和分数。</p>
+        </div>
+        <div class="api-card">
+          <span class="method get">GET</span>
+          <code>/api/concepts/{id}</code>
+          <p>知识点详情：定义、证据、例题、前置与后继。</p>
+        </div>
+        <div class="api-card">
+          <span class="method get">GET</span>
+          <code>/api/graph</code>
+          <p>整张知识图谱的节点与边，可直接喂给可视化或 Agent。</p>
+        </div>
+        <div class="api-card">
+          <span class="method post">POST</span>
+          <code>/api/search</code>
+          <p>JSON body 检索，适合不方便拼 query string 的调用方。</p>
+        </div>
+        <div class="api-card">
+          <span class="method get">GET</span>
+          <code>/api/documents/{id}/page-image?page=49&amp;width=1200</code>
+          <p>课件原始页面图（PNG）。Agent 可以直接取图做多模态理解，或展示给用户。</p>
+        </div>
+        <div class="api-card">
+          <span class="method get">GET</span>
+          <code>/api/examples</code>
+          <p>例题列表：题干、答案、绑定知识点、来源页码与原图地址。</p>
+        </div>
+      </div>
+      <h3 class="subhead">curl 示例</h3>
+      <pre class="code">curl "http://127.0.0.1:8600/api/search?q=%E6%88%B4%E7%BB%B4%E5%8D%97&amp;top_k=3"
+
+curl -X POST http://127.0.0.1:8600/api/search \
+  -H "Content-Type: application/json" \
+  -d '{"query":"网孔电流法","top_k":5}'</pre>
+      <p class="api-note">完整 schema 见 <a href="/docs" target="_blank" rel="noopener">/docs</a>；MCP 的 <code>study-rag</code> 仍可用于工具型 Agent。</p>
+    </section>
+  </main>
+</div>
+
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <header class="drawer-head">
+    <div>
+      <p class="eyebrow" id="drawer-eyebrow">原文</p>
+      <h3 id="drawer-title">—</h3>
+    </div>
+    <button class="icon-btn" id="drawer-close" aria-label="关闭">✕</button>
+  </header>
+  <div class="drawer-tools">
+    <div class="seg" id="reader-mode" role="group" aria-label="阅读模式">
+      <button data-mode="image" class="active">原图</button>
+      <button data-mode="text">文字</button>
+    </div>
+    <div class="pager">
+      <button class="btn ghost small" id="page-prev">←</button>
+      <span id="page-indicator">— / —</span>
+      <button class="btn ghost small" id="page-next">→</button>
+    </div>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox-bar">
+    <span id="lightbox-caption">—</span>
+    <div class="lightbox-actions">
+      <a id="lightbox-open" href="#" target="_blank" rel="noopener">新标签打开</a>
+      <button class="icon-btn" id="lightbox-close" aria-label="关闭">✕</button>
+    </div>
+  </div>
+  <img id="lightbox-img" alt="课件原始页面">
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

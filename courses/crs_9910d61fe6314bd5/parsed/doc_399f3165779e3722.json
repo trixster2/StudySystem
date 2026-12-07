@@ -1,0 +1,250 @@
+{
+  "document_id": "doc_399f3165779e3722",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n     9-6 \n     9-9 \n           \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n谐振的概念 \n 谐 振 \n  指含有R、L、C的正弦稳态电路，端口所出现的电压与 \n    电流同相的现象.  \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n RLC串 联 谐 振 \n1\nj\nC\n\nR\nU\njL \nR \nL\nU\nC\nU\n+ \n_ \n+ \n_ \n+ \n_ \nI\n. \n. \nU\n+ \n_ \n. \n. \n0\nX\nU\n+ \n_ \n串联谐振特点 \n并联谐振 \njL \nR \n. \n. \nU\n+ \n_ \n1\nj\nC\n\nR\nI\nC\nI\nL\nI\n×  \n×  \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n0\n0\n0\n1\n1\nj\n0\nj\nC\nL\nLC\n\n\n\n\n\n\n\n  谐振时： \ns( )\ni t\n1 F\n5\nCi\n1 H\n5\n5\n 练习：已知                               ，若    为谐振频率， \n     则IC = ?A \ns\n0\n( )\n2 cos\nA\ni t\nt\n\n\n0\n\n5A\nCI \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第9章 含耦合电感的电路 \n9.1 互感 \n9.2 含耦合电感的电路计算 \n9.3  空心变压器 \n9.4  理想变压器   \n目   录 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  自 感 \n  在单个电感元件中，磁链Ψ和感应电压u均由流经本电感 \n    元件的电流所产生，此磁链和感应电压分别称为自感磁链 \n    和自感电压。  \n. \n. i \nu \n+ \n_ \n\nd\nd\nd\nd\ni\nu\nL\nt\nt\n\n\n\n0 \ni \nΨ \nL\ni\n\n\n线性电感 \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  互 感：两个线圈之间的“隔空”感应 \nN1 \nN2 \n. \n. \n+ \n_ u11 \n. \n+ \n_ u21 \n. \ni1 \n11\n\n21\n\n如果两个线圈的磁场存在相互作用，就称这两个线圈具\n有磁耦合。图示为两个相互有磁耦合关系的线圈。 \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  互 感 \nN1 \nN2 \n. \n. \n+ \n_ u11 \n. \n+ \n_ u21 \n. \ni1 \n11\n\n21\n\n  双下标：第一下标表示该物理量所在线圈的编号；第二\n下标表示产生该物理量的电流所在线圈的编号。 \n  i1:施感电流；     :自感磁通；    :耦合磁通或互感磁通。 \n11\n\n21\n\n        :自感电压；     :互感电压。 \n11\nu\n21\nu\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  互 感 \nN1 \nN2 \n. \n. \n+ \n_ u11 \n. \n+ \n_ u21 \n. \ni1 \n11\n\n21\n\n i1：线圈1：自感磁通Φ11和自感磁链11：11=L1i1，L1为线\n圈 l的自感； \n 线圈2：互感磁通Φ 21和互感磁链21：即21=M21i1，M21称\n为线圈 l与线圈2的互感。  \n  1、线圈1通电流： \n用 M 定量描述这种耦合的强弱。 \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \nN1 \nN2 \n. \n. \n+ \n_ u12 \n. \n+ \n_ u22 \n. \ni2 \n22\n\n12\n\n  互 感 \n   同理：i2：线圈2：自感磁链22：22=L2i2， \n      L2为线圈 2的自感； \n  线圈1：互感磁链12：12=M12i2，M12称为 \n     线圈 2与线圈1的互感。 \n  2、线圈2通电流 \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  互 感 \n  i1和i2：每个线圈中总磁链=自感磁链及互感磁链的代数和。  \nN1 \nN2 \n. \n. \n+ \n_ u1 \n. \n+ \n_ u2 \n. \ni2 \n22\n\n12\n\n11\n\n21\n\ni1 \n  3、线圈1和2通电流 \n11\n12\n21\n22\n1\n1 1\n12 2\n2\n21 1\n2 2\nL i\nM i\nM i\nL i\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        一般：M12=M21=M \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  互 感 \n  当i1和i2变化: 产生感应电动势。 \nN1 \nN2 \n. \n. \n+ \n_ u1 \n. \n+ \n_ u2 \n. \ni2 \n22\n\n12\n\n11\n\n21\n\ni1 \n1\n1\n2\n1\n1\n2\n1\n2\n2\n2\nd\nd\nd\nd\nd\nd\nd\nd\nd\nd\nd\nd\ni\ni\nu\nL\nM\nt\nt\nt\ni\ni\nu\nM\nL\nt\nt\nt\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n1\n1\n1\n2\n2\n2\nj\nj\nj\nj\nU\nL I\nM I\nU\nM I\nL I\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同名端 \n  “同名端”：给“极性”一个记号 \n1. 定义 \n两个线圈的电流分别从各自的某一端子流入时，若产生\n的磁通相互增强，这两个端子称为同名端，用 * 标记。 \n2. 判据 \n绕向相同、位置对应时\n，对应的端子就是同名\n端；绕向相反时，对应\n端子为异名端。 \nu21 \n+ \n_ \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同名端 \n  “同名端”：给“极性”一个记号 \nu21 \n+ \n_ \n3. 为什么必须标 \n同名端定了，互感电压的极性才唯一确定；\n不标，u₂₁ 的正负号就只能靠猜。 \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同名端 \n  “同名端”：给“极性”一个记号 \n   a、 通过绕向判别： \n4、同名端的判别 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同名端 \n   a、 通过绕向判别： \n4、同名端的判别 \n• \n• \n• \n• \n \n \n* \n* \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同名端 \n  同名端的判别 \n     b、直流法： \n0\nd\nd 1\nM\n2\n2\n\n\n\nt\ni\nM\nu\nu\n        如果发现电压表指针正向偏转，说明  \n                                        ，则可断定l和2是同名端. \n             测定同名端的电路  \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  同 名 端 \n+ \n_ \n+ \n_ \nN1 \nN2 \n. \n. \nu11 \n. \nu21 \n. \ni1 \n* \n* \n 自感电压与电流取关联参考方向。  \n 互感电压极性根据同名端结合与之磁耦合线圈的 \n  自感电压极性判断。  \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \nN1 \nN2 \n. \n. \n+ \n_ u11 \n. \n+ \n_ u21 \n. \ni1 \n11\n\n21\n\ne \nA \nB \ne \n. \n. \n结合磁场方向及楞次定律，利用右手定则判断 \n感应电动势方向： \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  耦合电感端口的伏安关系 \n1\n2\n1\n1\n1\n2\n2\n2\nd\nd\nd\nd\nd\nd\nd\nd\ni\ni\nu\nL\nM\nt\nt\ni\ni\nu\nM\nL\nt\nt\n\n\n\n\n1\n2\n1\n1\n1\n2\n2\n2\nd\nd\nd\nd\nd\nd\nd\nd\ni\ni\nu\nL\nM\nt\nt\ni\ni\nu\nM\nL\nt\nt\n\n\n\n\n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \nL1 \nL2 \n* * \nM \n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \nL1 \nL2 \n* \n* \nM \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n  耦合线圈的含受控源电路模型 \n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \nL1 \nL2 \n* * \nM \n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \nL1 \nL2 \n* \n* \nM \n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \nL1 \nL2 \n+ \n_ \n2\nd\nd\ni\nM\nt\n+ \n_ \n1\nd\nd\ni\nM\nt\n注：1. 受控源电压源电压和\n电流为关联参考方向。 \n        2. M为代数量。电流均\n从同名端流入时，M取正，\n否则取负。 \n1\n2\n1\n1\n1\n2\n2\n2\nd\nd\nd\nd\nd\nd\nd\nd\ni\ni\nu\nL\nM\nt\nt\ni\ni\nu\nM\nL\nt\nt\n\n\n\n\n1\n2\n1\n1\n1\n2\n2\n2\nd\nd\nd\nd\nd\nd\nd\nd\ni\ni\nu\nL\nM\nt\nt\ni\ni\nu\nM\nL\nt\nt\n\n\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.1 互感 \n 相量电路模型 \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n+ \n_ \n+ \n_ \n. \n. \nI1 \nI2 \n2\nj L\n\n1\nj L\n\nU1 \n. \nU2 \n. \n2\nj M I\n\n1\nj M I\n\n— 自感抗 \n1\n1\nL\nX\nL\n\n\n— 互感抗 \nM\nX\nM\n\n\n. \n. \n. \n. \ni1 \ni2 \nu1 \nu2 \n+ \n_ \n+ \n_ \nL1 \nL2 \n+ \n_ \n2\nd\nd\ni\nM\nt\n+ \n_ \n1\nd\nd\ni\nM\nt\n注：1. 受控源电压源电压和\n电流为关联参考方向。 \n        2. M为代数量。电流均\n从同名端流入时，M取正，\n否则取负。 \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数  \n    耦合系数为两耦合线圈的互感磁链和\n自感磁链之比的几何平均值，用k表示。 \n2\n1\n2\n2\n1\n1\n1\n2\n22\n21\n11\n12\nL\nL\nM\ni\nL\nMi\ni\nL\nMi\nk\n\n\n\n\n\n\n\n\n\n1\n0.05\n0.05\n1\nk\nk\nk\n\n\n\n\n全耦合\n松耦合\n越大耦合越紧\n 耦 合 系 数 \n电磁干扰 \n电力变压器 \n发出去的磁通，有多少真正穿过了对方。 \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数 \n 耦 合 系 数 \n    耦合系数为两耦合线圈的互感磁链和\n自感磁链之比的几何平均值，用k表示。 \n2\n1\n2\n2\n1\n1\n1\n2\n22\n21\n11\n12\nL\nL\nM\ni\nL\nMi\ni\nL\nMi\nk\n\n\n\n\n\n\n\n\n\n需耦合时 \n（1）两线圈紧密绕在一起或靠近。 \n（2）将绕组绕在用铁磁材料制成芯子上面。  \n不需耦合时两线圈 \n（1）互相垂直放置。（2）远离。（3）相互屏蔽。  \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数 \n 耦 合 系 数 \n上限 1 对应全耦合、无漏磁；下限 0 对应两线圈毫无交链。\n工程上的 k只落在这条线之间。 \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数 \nk ≈ 0.95 ~ 0.99 \n电力变压器 \n闭合铁芯把漏磁压到最小，几乎\n全部磁通都交链两个绕组，很小\n的励磁电流就能完成变压。 \n0 ───────── 1 \n设计目标：把 k 推到 1 \n0 ───────── 1 \n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数 \nk ≈ 0.10 ~ 0.30 \n无线充电 \n线圈相隔数厘米，松耦合不可\n避免。靠谐振补偿网络抵消漏\n感，把传输效率拉回来。 \n0 ───────── 1 \n设计目标：容忍低 k \n要能量效率就拉高k，要距离与自由度就接受低k。 \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n耦合系数 \n小 结 \n互感是磁场的\"隔空传递\"： \nM 由结构决定，k 由耦合程度决定， \n同名端决定极性的正负。 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联、并联与三端连接形去耦， \n把互感电路还原成普通电路。 \n  互感线圈的连接 \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n9.2 含耦合电感的电路计算 \n  一对耦合电感的串联 \n 顺串：如[图(a)]，i均从同名端流入，磁场方向相同相互增强。\n反串：如[图(b)]，磁场方向相反而相互削弱。 \ni \nL1 \nL2 \n* \n* \nM \n. \n. \n图(a) \ni \nL1 \nL2 \n* \n* \nM \n. \n. \n图(b) \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n顺串 \n  1. 顺串：电流从同名端流入. \nL’= L1+L2+2M \n* \n* \n+ \n_ \n. \n. \nU\nI\n1\nj L\n\n2\nj L\n\nj M\n\n* \n* \n+ \n_ \n. \n. \nU\nI\n1\nj L\n\n2\nj L\n\nj M\n\nL”= L1+L2-2M \n  2. 反串：电流从异名端流入.  \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联 \n       综上所述，耦合电感串联时的等效电感为  \n1\n2\n2\nL\nL\nL\nM\n\n\n\n     其中，M同样为代数量：   电流从同名端流入时，M>0 \n                                                    电流从异名端流入时，M<0  \n* \n* \n. \n. \n1\nj L\n\n2\nj L\n\nj M\n\n* \n* \n. \n. \nI\n1\nj L\n\n2\nj L\n\nj M\n\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n串联 \n'\n\"\n4\nL\nL\nM\n\n\n        如果能用仪器测量实际耦合线圈顺接串联和反接串联\n时的电感L’和L”，则可用上式算出其互感值，这是测量互\n感量值的一种方法。  \n'L\n\"L\n* \n* \n. \n. \n1\nj L\n\n2\nj L\n\nj M\n\n* \n* \n. \n. \nI\n1\nj L\n\n2\nj L\n\nj M\n\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同侧并联 \n  一对耦合电感的并联 \n  1. 同侧并联：同名端在同一侧的并联. \n2\nj L\n\n2I\n* \nj M\n\n* \n1\nj L\n\n1I\nI\nU\n. \n. \n+ \n_ \n2\n1\n2\n1\n2\nj\nj\n2\nL L\nM\nU\nI\nL I\nL\nL\nM\n\n\n\n\n\n\n\n同\n2\n1\n2\n1\n2\n2\nL L\nM\nL\nL\nL\nM\n\n\n\n\n同\nj L\n同\nI\nU\n. \n. \n+ \n_ \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n异侧并联 \n  一对耦合电感的并联 \n  2. 异侧并联：同名端不在同一侧的并联. \n2\nj L\n\n2I\n* \nj M\n\n* \n1\nj L\n\n1I\nI\nU\n. \n. \n+ \n_ \n2\n1\n2\n1\n2\n2\nL L\nM\nL\nL\nL\nM\n\n\n\n\n异\nj L\n异\nI\nU\n. \n. \n+ \n_ \n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n并联 \n  一对耦合电感的并联 \n2\n1\n2\n1\n2\n2\nL L\nM\nL\nL\nL\nM\n\n\n\n\n异\n2\n1\n2\n1\n2\n2\nL L\nM\nL\nL\nL\nM\n\n\n\n\n同\n        综上所述，耦合电感并联时的等效电感为：  \n2\n1\n2\n1\n2\n2\nL L\nM\nL\nL\nL\nM\n\n\n\n\n        同侧并联时，M>0，磁场增强，等效电感增大；异侧\n并联时，M<0，磁场削弱，等效电感减小。  \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n1\n1\n1\n2\n2\n2\nj (\n)\nj\nj (\n)\nj\nU\nL\nM I\nMI\nU\nL\nM I\nMI\n\n\n\n\n\n\n\n\n\n\n注：1.任意改变电压、电流参\n考方向，等效电路参数不变。 \n    2、等效电路比原电路多出\n一个节点4。 \n三端联接-同名端 \n3 \n. \n. \n1 \n2 \n. \n. \n2\nj (\n)\nL\nM\n\n\n4 \nj M\n\n1\nj (\n)\nL\nM\n\n\n3 \n* \n* \n. \n+ \n_ \nI1 \nU1 \n. \n+ \n_ \nU2 \n1 \n2 \n. \n. \n1\nj L\n\n2\nj L\n\n. \nI2 \n. \nI \n. \n. \n. \nj M\n\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  2. 异名端相接 \n三端联接-异名端 \n3 \n. \n. \n1 \n2 \n. \n. \n2\nj (\n)\nL\nM\n\n\n4 \nj M\n\n\n1\nj (\n)\nL\nM\n\n\n3 \n* \n* \n. \n+ \n_ \nI1 \nU1 \n. \n+ \n_ \nU2 \n1 \n2 \n. \n. \n1\nj L\n\n2\nj L\n\n. \nI2 \n. \nI \n. \n. \n. \nj M\n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三端联接 \n    事实上，含公共节点的耦合电路均可用上图等效。     \n其中：同名端相联时：M取正； \n      异名端相联时：M取负。 \n3 \n. \n. \n1 \n2 \n. \n. \n2\nj (\n)\nL\nM\n\n\n4 \nj M\n\n1\nj (\n)\nL\nM\n\n\n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同侧并联 \n  同侧并联可以当三端联接处理. \n2\nj L\n\n* \nj M\n\n* \n1\nj L\n\n. \n. \n2\nj L\n\n* \nj M\n\n* \n1\nj L\n\n. \n* \n* \n. \n. \n. \n1\nj L\n\n2\nj L\n\nj M\n\n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n同侧并联 \n  同侧并联可以当三端联接处理. \n2\nj L\n\n* \nj M\n\n* \n1\nj L\n\n. \n. \n2\n1\n2\n1\n2\n2\nL L\nM\nL\nL\nL\nM\n\n\n\n\n同\nj L\n同\n. \n. \n2\nj (\n)\nL\nM\n\n\n1\nj (\n)\nL\nM\n\n\n. \n. \nj M\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例1 \n 例：已知R1=3Ω，R2=5Ω，ωL1=7.5Ω，ωL2=12.5Ω， \n           ωM=6Ω，电压U=50V，求开关K打开和闭合时的电流I  \n 解：开关K打开，顺接串联  \n1\n2\n1\n2\n(\n2\n)\n1.5\n75.96 A\nU\nI\nR\nR\nj\nL\nL\nM\n\n\n\n\n\n\n\n\nR1 \nR2 \njωL1 \njωL2 \njωM \n• \n• \n+ \n_ \nU\nI\nK \n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例1 \nK闭合时：用等效去耦法：  \no\n50\n7.80\n51.52 A\n(5\n18.5)(\n6)\n3\n13.5\n5\n18.5\n6\nI\nj\nj\nj\nj\nj\n\n\n\n\n\n\n\n\n\nR1 \nR2 \njω(L1+M) \njω(L2+M) \n+ \n_ \nU\nI\n1I\n2I\n-jωM \n3Ω \n5Ω \nj13.5 Ω \nj18.5Ω \n+ \n_ \nU\nI\n1I\n2I\n-j6Ω \n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例2 \n  例  试求图(a)所示单口网络的等效电路  \n  解：先将耦合电感去耦，得到图(b)所示等效电路。 \n            电感串并联求得总电感为:  \n6(5\n2)\n8\n8\n2\n10H\n6\n5\n2\nL\n\n\n\n\n\n图(a)单口网络的等效电路为5电阻与10H电感的串联.  \n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例4 \n 例：电路如图所示，求           及支路1和支路2的平均功率 \n1\n2\n,\n,\nI I I\n120 0 V\n\n8Ω \n1I\n+ \n_ \n-j10Ω \nj10Ω \n* \nj8Ω \nI\nj8Ω \n* \n2I\n15 2\n45 A\nI \n\n1\n15 0 A\nI \n\n2\n15\n90 A\nI \n\n1\n1800 W\nP \n2\n0 W\nP \n 互感之间有能量传递、支路2上传递能量与电阻耗能相等 \n  故:有互感电路的支路平均功率用定义求!  \n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例3 \n 例：电路如图所示，求k=0.5和k=1时的输入阻抗Zab和 \n2\nU\n100 0 V\n\n1Ω \n2\nU\n+ \n_ \n+ \n_ \na \nb \nj16Ω \nj4Ω \n-j8Ω \nj7Ω \nj5Ω \n* \n* \nj M\n\n* \n* \nj4Ω \n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例3 \n2\nj12 ,\n0\nab\nZ\nU\n\n\n\n100 0 V\n\n1Ω \n2\nU\n+ \n_ \n+ \n_ \na \nb \nj12Ω \n 解: (1) 当k=0.5时， \n0.5 16 4\n4\nM\n\n\n\n\n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n例3 \n(1\nj4)j4\nj8\n16\nj12\n1\nj4\nj4\nab\nZ\n\n\n\n\n\n\n\n\n100 0 V\n\n1Ω \n2\nU\n+ \n_ \n+ \n_ \na \nb \nj8Ω \n-j4Ω \nj4Ω \n2\n100\nj4\n400 90\n1\n20 53.1 V\n16\nj12\n1\nj4\nj4\n20 36.9\nU\n\n\n\n\n\n\n\n\n\n\n (2) 当k=1时， \n8\nM\n\n\n"
+    },
+    {
+      "page": 49,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n \n•   串联谐振、并联谐振的对外等效. \n•   耦合线圈的去耦等效. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

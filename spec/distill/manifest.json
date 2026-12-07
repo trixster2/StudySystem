@@ -1,0 +1,158 @@
+[
+  {
+    "id": "doc_2ab1609ee55892b1",
+    "title": "01 基本概念",
+    "filename": "01 基本概念.pdf",
+    "page_count": 59
+  },
+  {
+    "id": "doc_d4a65f48cadd0136",
+    "title": "02 受控源与基尔霍夫定律",
+    "filename": "02 受控源与基尔霍夫定律.pdf",
+    "page_count": 74
+  },
+  {
+    "id": "doc_155231a4d4e7426c",
+    "title": "03 电阻的等效变换",
+    "filename": "03 电阻的等效变换.pdf",
+    "page_count": 50
+  },
+  {
+    "id": "doc_2476819cb7aeb99b",
+    "title": "04 电源的等效变换",
+    "filename": "04 电源的等效变换.pdf",
+    "page_count": 44
+  },
+  {
+    "id": "doc_f82fcc1660d9fc58",
+    "title": "05 支路电流、网孔和回路电流法",
+    "filename": "05 支路电流、网孔和回路电流法.pptx",
+    "page_count": 39
+  },
+  {
+    "id": "doc_009323481f766c9b",
+    "title": "06 节点电压法、叠加和替代定理",
+    "filename": "06 节点电压法、叠加和替代定理.pdf",
+    "page_count": 61
+  },
+  {
+    "id": "doc_3c8b973da17e1430",
+    "title": "07 戴维南",
+    "filename": "07 戴维南.pdf",
+    "page_count": 73
+  },
+  {
+    "id": "doc_661576a0965091e6",
+    "title": "08 诺顿定理和初始值",
+    "filename": "08 诺顿定理和初始值.pdf",
+    "page_count": 39
+  },
+  {
+    "id": "doc_cf8fbeba3fb5d475",
+    "title": "09 三要素法分析一阶电路",
+    "filename": "09 三要素法分析一阶电路.pdf",
+    "page_count": 30
+  },
+  {
+    "id": "doc_37bb58de2aa1fd07",
+    "title": "10 一阶电路分析2",
+    "filename": "10 一阶电路分析2.pdf",
+    "page_count": 33
+  },
+  {
+    "id": "doc_ca55baf08f6706bc",
+    "title": "11 一阶电路的阶跃响应",
+    "filename": "11 一阶电路的阶跃响应.pdf",
+    "page_count": 27
+  },
+  {
+    "id": "doc_b074c261f8cb81dd",
+    "title": "12 二阶电路的零输入响应",
+    "filename": "12 二阶电路的零输入响应.pdf",
+    "page_count": 28
+  },
+  {
+    "id": "doc_e7c2031546936c8e",
+    "title": "13 正弦量相量法基本概念",
+    "filename": "13 正弦量相量法基本概念.pdf",
+    "page_count": 43
+  },
+  {
+    "id": "doc_65441b9c66cc09b9",
+    "title": "14 RLC伏安关系",
+    "filename": "14 RLC伏安关系.pdf",
+    "page_count": 48
+  },
+  {
+    "id": "doc_61fb74e1b11cd15b",
+    "title": "15 正弦稳态电路的功率",
+    "filename": "15 正弦稳态电路的功率.pdf",
+    "page_count": 38
+  },
+  {
+    "id": "doc_5cbed91354c41b9e",
+    "title": "16 正弦稳态电路的一般分析",
+    "filename": "16 正弦稳态电路的一般分析.pdf",
+    "page_count": 29
+  },
+  {
+    "id": "doc_11df59723efe0de0",
+    "title": "17 正弦稳态电路综合分析",
+    "filename": "17 正弦稳态电路综合分析.pdf",
+    "page_count": 26
+  },
+  {
+    "id": "doc_fc456c8ae40f6a1e",
+    "title": "18 谐振",
+    "filename": "18 谐振.pdf",
+    "page_count": 35
+  },
+  {
+    "id": "doc_399f3165779e3722",
+    "title": "19 互感",
+    "filename": "19 互感.pdf",
+    "page_count": 49
+  },
+  {
+    "id": "doc_f43703d4c90ccf3f",
+    "title": "20 变压器",
+    "filename": "20 变压器.pdf",
+    "page_count": 55
+  },
+  {
+    "id": "doc_d0883cf50b584e9b",
+    "title": "21 三相电路",
+    "filename": "21 三相电路.pdf",
+    "page_count": 45
+  },
+  {
+    "id": "doc_809e1aa23624a6a0",
+    "title": "22 三相电路分析",
+    "filename": "22 三相电路分析.pdf",
+    "page_count": 44
+  },
+  {
+    "id": "doc_7dc4e0f49771ac16",
+    "title": "23 非正弦周期电流电路",
+    "filename": "23 非正弦周期电流电路.pdf",
+    "page_count": 48
+  },
+  {
+    "id": "doc_e775d44a0ebc9ae9",
+    "title": "24 运算放大器",
+    "filename": "24 运算放大器.pdf",
+    "page_count": 47
+  },
+  {
+    "id": "doc_5620b29168666a02",
+    "title": "25 二端口网络参数",
+    "filename": "25 二端口网络参数.pdf",
+    "page_count": 43
+  },
+  {
+    "id": "doc_4f26058e4327d761",
+    "title": "26 二端口网络函数及等效电路",
+    "filename": "26 二端口网络函数及等效电路.pdf",
+    "page_count": 52
+  }
+]

@@ -1,0 +1,310 @@
+{
+  "document_id": "doc_009323481f766c9b",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n    作 业 \n  3-16(a) \n 4-1(b) \n 4-33 (叠加，将电路看作含两个独立源的\n线性电路) \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \nIm1 \nIm2 \nIm3 \nR1 \nR2 \nR4 \nR6 \nR3 \nUs2 \nUs4 \nUs1 \nUs3 \nR5 \n+ \n_ \n+ \n_ \n+ \n_ \n+ \n_ \n. \n3.2 网孔电流法和回路电流法 \n1\n4\n5\n5\n4\nm1\ns1\ns4\n5\n2\n5\n6\n6\nm2\ns2\n4\n6\n3\n4\n6\nm3\ns3\ns4\nR\nR\nR\nR\nR\nI\nU\nU\nR\nR\nR\nR\nR\nI\nU\nR\nR\nR\nR\nR\nI\nU\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n网孔电阻矩阵 \nRkk——第k个网孔的自电阻，值恒正. \nRkj——k网孔和j网孔公共支路上的互电阻（可正可负）. \nUSkk——k网孔内所有电压源的代数和. \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.2 网孔电流法和回路电流法 \n 电路中含电流源的网孔法 \n 第1类情况：含实际电流源：作一次等效变换. \nR1 \nR2 \nR3 \nIs \nUs \n+ \n_ \nIs \nR1 \nR2 \nR3 \nIs \nUs \n+ \n_ \nR3Is \n+ \n_ \n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.2 网孔电流法和回路电流法 \n  a: 选取网孔电流绕行方向，其中含理想电流源支路的 \n         网孔电流为已知量: Im2＝－Is   \n 理想电流源位于边沿支路  \n  b: 对不含有电流源支路的网孔根据直接观察法列方程 :  \n          (R1＋R3)Im1－R3Im2＝Us  \n  c: 求解. \nIm1 \nIm2 \nR1 \nR2 \nR3 \nIs \nUs \n+ \n_ \n 第2类情况：含理想电流源支路  \n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.2 网孔电流法和回路电流法 \n 电路中含受控源的网孔法 \nR1 \nR3 \nR2 \nrI \nUs \n+ \n_ \n+ \n_ \nI . \n. \n  a: 选取网孔电流绕行方向. \n  b: 先将受控源作独立电源处理，利用直接观察法列方程：  \nIm1 \nIm2 \n1\n2\nm1\n2\nm2\ns\n2\nm1\n2\n3\nm2\n(\n)\n(\n)\nR\nR I\nR I\nU\nR I\nR\nR I\nrI\n\n\n\n\n\n\n\n  c: 再将控制量用未知量表示：  \nm1\nm2\nI\nI\nI\n\n\n  d: 整理求解：  1\n2\nm1\n2\nm2\ns\n2\nm1\n2\n3\nm2\n(\n)\n(\n)\n(\n)\n0\nR\nR I\nR I\nU\nr\nR I\nR\nR\nr I\n\n\n\n\n\n\n\n\n（注意：R12≠R21）  \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 任意选择电路中某一节点作为参考节点，其余节点与 \n  此参考节点间的电压分别称为对应的节点电压，节点 \n  电压的参考极性均以参考节点为负极性端，以所对应 \n  节点为正极性端. \n 节 点 电 压 \nG1 \nG2 \nG3 \nG4 \nG5 \nIs \n. \n. \n. \n. \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \nI1 \nI2 \nI3 \nI4 \nI5 \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n  基 本 步 骤 \n 第1步：适当选取参考点(选择联接支路数最多的节点)  \nG1 \nG2 \nG3 \nG4 \nG5 \nIs \n. \n. \n. \n. \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \n 第2步：根据KCL列出关于节点电压的电路方程:  \n1\nn1\nn2\n5\nn1\nn3\ns\n(\n)\n(\n)\n0\nG U\nU\nG U\nU\nI\n\n\n\n\n\n节点1： \n1\nn2\nn1\n2\nn2\n3\nn2\nn3\n(\n)\n(\n)\n0\nG U\nU\nG U\nG U\nU\n\n\n\n\n\n节点2： \n3\nn3\nn2\n4\nn3\n5\nn3\nn1\n(\n)\n(\n)\n0\nG U\nU\nG U\nG U\nU\n\n\n\n\n\n节点3： \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n1\nn1\nn2\n5\nn1\nn3\ns\n(\n)\n(\n)\n0\nG U\nU\nG U\nU\nI\n\n\n\n\n\n1\nn2\nn1\n2\nn2\n3\nn2\nn3\n(\n)\n(\n)\n0\nG U\nU\nG U\nG U\nU\n\n\n\n\n\n3\nn3\nn2\n4\nn3\n5\nn3\nn1\n(\n)\n(\n)\n0\nG U\nU\nG U\nG U\nU\n\n\n\n\n\n1\n5\nn1\n1\nn2\n5\nn3\ns\n1\nn1\n1\n2\n3\nn2\n3\nn3\n5\nn1\n3\nn2\n3\n4\n5\nn3\n(\n)\n(\n)\n0\n(\n)\n0\nG\nG U\nGU\nG U\nI\nGU\nG\nG\nG U\nG U\nG U\nG U\nG\nG\nG U\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n5\n1\n5\nn1\ns\n1\n1\n2\n3\n3\nn2\n5\n3\n3\n4\n5\nn3\n0\n0\nG\nG\nG\nG\nU\nI\nG\nG\nG\nG\nG\nU\nG\nG\nG\nG\nG\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \nG1 \nG2 \nG3 \nG4 \nG5 \nIs \n. \n. \n. \n. \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \n1\n5\n1\n5\nn1\ns\n1\n1\n2\n3\n3\nn2\n5\n3\n3\n4\n5\nn3\n0\n0\nG\nG\nG\nG\nU\nI\nG\nG\nG\nG\nG\nU\nG\nG\nG\nG\nG\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGkk——第k个节点的自电导 \nGkj——k节点和j节点公共支路上的互电导（一律为负） \nISkk——流入节点k的所有电流源电流的代数和（流入取正） \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 电路中仅含电流源的节点法 \n 第1步：适当选取参考点.  \n 第2步：利用直接观察法形成方程.  \n 第3步：联立求解.  \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 电路中含电压源的节点法 \n 第1类情况：含实际电压源：作一次等效变换. \nG3 \nG5 \nG2 \nIS2 \nIS1 \nUn1 \nUn2 \nUn3 \nG4 \n_ \n+ \nUS \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \nG3 \nG5 \nG2 \nIS2 \nIS1 \nUn1 \nUn2 \nUn3 \nG4 \nUSG3 \n原电路等效为： \n2\n5\n2\n5\nn1\n1\n2\n2\n3\n4\n4\nn2\n3\n5\n4\n4\n5\nn3\n2\ns\ns\ns\nG\nG\nG\nG\nU\nI\nG\nG\nG\nG\nG\nU\nU G\nG\nG\nG\nG\nU\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n＋\n－\n－\n－\n＋\n＋\n－\n－\n－\n＋\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \nG1 \nG2 \nG3 \nG4 \nG5 \nUs \n. \n. \n. \n. \n+ \n_ \n  a: 选取电压源的一端作参考点: Un1＝Us   \n  b: 对不含有电压源支路的节点利用直接观察法列方程  \n 第2类情况：含理想电压源支路  \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \nG1 \nG2 \nG3 \nG4 \nG5 \nUs \n. \n. \n. \n. \n+ \n_ \n  b: 对不含有电压源支路的节点利用直接观察法列方程  \n1\nn1\n1\n2\n3\nn2\n3\nn3\n5\nn1\n3\nn2\n3\n4\n5\nn3\n(\n)\n0\n(\n)\n0\nGU\nG\nG\nG U\nG U\nG U\nG U\nG\nG\nG U\n\n\n\n\n\n\n\n\n\n\n\n\n  c: 求解  \n 第2类情况：含理想电压源支路  \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含多条不具有公共端点的理想电压源支路  \n1 \n2 \n3 \n4 \nUn1 \nUn2 \nUn3 \nG1 \nG2 \nUs3 \nG4 \nG5 \nUs \n. \n. \n. \n. \n+ \n_ \n+ \n_ \nI \n  a: 适当选取其中一个电压源的端点作参考点:令 Un4＝0， \n  则Un1＝ Us \n  b: 虚设电压源电流为I，利用直接观察法形成方程:  \n  c: 添加约束方程 : Un2－ Un3＝ Us3 \n1\nn1\n1\n2\nn2\n5\nn1\n4\n5\nn3\n(\n)\n0\n(\n)\n0\nGU\nG\nG U\nI\nG U\nG\nG U\nI\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含受控源时的节点法 \n  b:先将受控源作独立电源处理，利用直接观察法列方程  \ns\nn1\nn2\n1\n2\n3\n3\n1\n4\n4\nn1\nn2\n3\n4\n3\n4\n5\n1\n1\n1\n1\n(\n)\n1\n1\n1\n(\n)\nU\nU\nU\nR\nR\nR\nR\nR\nR\nR\nU\nU\ngU\nR\nR\nR\nR\nR\n\n\n\n\n\n\n\n\n\n\n\n\n  a: 选取参考节点 \nUn1 \nUn2 \nR1 \nR2 \nR3 \nR4 \nR5 \ngU \nU \n+ \n_ \nUs \n+ \n_ \n. \n. \n. \n. \n. \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n  c: 再将控制量用未知量表示:  \nn1\nn2\n3\n3\n4\nU\nU\nU\nR\nR\nR\n\n\n\n  d: 整理：  \ns\nn1\nn2\n1\n2\n3\n3\n1\n4\n4\n3\n3\nn1\nn2\n3\n4\n3\n4\n5\n1\n1\n1\n1\n(\n)\n1\n1\n1\n(\n)\n(\n)\n0\nU\nU\nU\nR\nR\nR\nR\nR\nR\nR\ngR\ngR\nU\nU\nR\nR\nR\nR\nR\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n（注意：G12≠G21）  \nR1 \nR2 \nR3 \nR4 \nR5 \ngU \nU \n+ \n_ \nUs \n+ \n_ \n. \n. \n. \n. \n. \nUn1 \nUn2 \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含电流源串联电阻时的节点法  \nR1 \nR2 \nR3 \nIs \nUs \n+ \n_ \nUn . \n. \ns\nn\ns\n1\n2\n1\n1\n1\n(\n)\nU\nU\nI\nR\nR\nR\n\n\n\n  结论: 与电流源串联的电阻不出现在自导或互导中！ \n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 含两个节点的电路  \nS1\nS2\nS5\nn\n1\n2\n4\n5\n1\n2\n5\n1\n1\n1\n1 )\nU\nU\nU\nU\nR\nR\nR\nR\nR\nR\nR\n\n\n\n\n\n\n（\nR1 \nR2 \nR4 \nR5 \n+ \n_ \n_ \n+ \n+ \n_ \nUS1 \nUS2 \nUS5 \nUn \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \nS1\nS2\nS5\nn\n1\n2\n4\n5\n1\n2\n5\n1\n1\n1\n1 )\nU\nU\nU\nU\nR\nR\nR\nR\nR\nR\nR\n\n\n\n\n\n\n（\nR1 \nR2 \nR4 \nR5 \n+ \n_ \n_ \n+ \n+ \n_ \nUS1 \nUS2 \nUS5 \nUn \nS1\nS2\nS5\n1\n2\n5\nn\n1\n2\n4\n5\n1\n1\n1\n1 )\nU\nU\nU\nR\nR\nR\nU\nR\nR\nR\nR\n\n\n\n\n\n\n（\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \nR1 \nR2 \nR4 \nR5 \n+ \n_ \n_ \n+ \n+ \n_ \nUS1 \nUS2 \nUS5 \nUn \nS1\nS2\nS5\n1\n2\n5\nn\n1\n2\n4\n5\n1\n1\n1\n1 )\nU\nU\nU\nR\nR\nR\nU\nR\nR\nR\nR\n\n\n\n\n\n\n（\nS\nn\nI\nU\nG\n\n\n一般形式 \n弥 \n尔 \n曼 \n定 \n理 \n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n  例: 用节点电压法 \n    列各节点电压方程。 \n解 \nn1\nn3\nn2\nn3\nn3\n1\n1\n1\n1 (\n)\n2\n1\n2\n6\n6\n1\n1\n1\n2 (\n)\n1\n3\n4\n4\n3\n10\nU\nU\nU\nU\nU\n\n\n\n\n\n\n\n：\n：\n：\nUn1 \nUn2 \nUn3 \n_ \n+ \n4V \n2Ω \n_ \n+ \n10V \n6Ω \n2Ω \n1A \n3Ω \n4Ω \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n  例: 用节点电压法 \n    求电流I和电压U。 \n1、设定参考点及   \n其节点电压 \n解 \n2、列写方程 \nn1\nn2\nn3\nn1\nn2\nn1\nn3\n1\n1\n(\n1)\n10\n20\n2\n2\n1\n1\n1\n40\n(\n)\n5\n2\n2\n2\n2\n1\n10\n(\n1)\n20\n5\n10\n10\nU\nU\nU\nU\nU\nU\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUn1 \nUn2 \nUn3 \n10Ω \n_ \n+ \n40V \n2Ω \n_ \n+ \n20V \n_ \n+ \n10V \n1Ω \n2Ω \n5A \n10A \nI \n+ \n_ \nU \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n10Ω \n_ \n+ \n40V \n2Ω \n_ \n+ \n20V \n_ \n+ \n10V \n1Ω \n2Ω \n5A \n10A \nI \n+ \n_ \nU \nUn1 \nUn2 \nUn3 \n解得： \nn1\nn2\nn3\nn1\nn2\n14V\n22V\n0\n(\n)/ 2\n4A\nU\nU\nU\nU\nI\nU\nU\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n_ \n+ \n12V \n6Ω \n1Ω \n2A \nUn1 \nUn2 \nUn3 \n_ \n+ \n3Ω \n6V \n4Ω \n1Ω \n3.3 节点电压法 \n例2:用节点电压法\n求各节点电压。 \n解 \n与电流源串联的电阻应短路处理。 \n2Ω \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n_ \n+ \n12V \n6Ω \n1Ω \n2A \nUn1 \nUn2 \nUn3 \n_ \n+ \n3Ω \n6V \n4Ω \n1Ω \n3.3 节点电压法 \n2Ω \n列写方程： \nn1\nn2\nn1\nn2\nn3\nn2\nn3\n1\n1\n6\n12\n(\n1)\n3\n6\n3\n6\n(1 1)\n2\n1\n(\n1)\n2\n2\nU\nU\nU\nU\nU\nU\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nn1\nn2\nn3\n6V\n5V\n2V\nU\nU\nU\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n3.3 节点电压法 \n 节点电压法 \n 1. 仅含电阻、电流源：直接观察法；  \n 2. 仅含一个理想电压源： \n     设该电压源低电位端为参考点，得到电压源高电位\n端的节点电压；  \n 4：含受控源：增加控制量的方程。  \n 3. 含一个以上理想电压源： \n     需设另外的电压源电流，考虑其他解法； \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  总结 \n  简单电路                   等效变换; \n回路电流法（*）; \n  理想电流源在公共支路 \n  节点较少 \n节点电压法。 \n 原则：未知量尽量少。 \nKCL、KVL（回路尽量避开电流源）; \n电流源分裂法（*）; \n  含理想电流源              网孔电流法（网孔较少）; \n 理想电流源在边沿支路 \n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第4章 电路定理 \n4.1 叠加定理 \n4.2 替代定理 \n4.3  戴维南定理和诺顿定理 \n4.4  特勒根定理 \n4.5  互易定理 \n4.6  对偶定理 \n目   录 \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n 线 性 函 数  f (x) \n 可加性： \n1\n2\n1\n2\n(\n)\n( )\n(\n)\nf x\nx\nf x\nf x\n\n\n\n 齐次性： (\n)\n( )\nf ax\naf x\n\n 叠加性： \n1\n2\n1\n2\n(\n)\n( )\n(\n)\nf ax\nbx\naf x\nbf x\n\n\n\n（a, b为任意常数） \n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n例：利用齐次定理电流I的值。 \nI1\n1.5A\n\n_ \n+ \n51V \n1Ω \n1Ω \nI \n1Ω \n1Ω \n1Ω \n1Ω \n2Ω \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n 叠 加 定 理 \n   对于任一线性网络，若同时受到多个独立电源的作用，\n     则这些共同作用的电源在某条支路上所产生的电压或 \n     电流, 等于每个独立电源各自单独作用时，在该支 \n     路上所产生的电压或电流分量的代数和. \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理计算电流I  \n3Ω \nI \n6Ω \n4Ω \n8Ω \n+ \n_ 9V \n5A \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理计算电流I  \n解 \n1、电流源单独作用时 ，\n电压源短路处理。 \n此时，电流为I 。 \n' \n显然：I =0 \n' \n3Ω \nI \n6Ω \n4Ω \n8Ω \n+ \n_ 9V \n5A \n' \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理计算电流I  \n3Ω \nI \n6Ω \n4Ω \n8Ω \n+ \n_ 9V \n5A \n2、电压源单独作用时 ，\n电流源开路处理。 \n此时，电流为I 。 \n\" \nA\n75\n.\n1\n8\n4\n9\n6\n3\n9\n\n\n\n\n\n\nI\nA\n75\n.\n1\n\n\n\n\n\nI\nI\nI\n所以： \n\" \n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n 注 意！ \n 只适用于线性电路中求电压、电流，不适用于求功率；\n  也不适用非线性电路.  \n 某个独立电源单独作用时，其余独立电源全为零值， \n  电压源用“短路”替代，电流源用“断路”替代.  \n 受控源一般不单独作用，当每个独立源作用时均予以 \n  保留.  \n “代数和”指分量参考方向与原方向一致取正，不一致 \n  取负.  \n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理求U和Ix  \n2Ω \n1Ω \n10V \n+ \n_ \n+ \n_ \n2Ix \n3A \nU \n+ \n_ \nIx \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理求U和Ix  \n2Ω \n1Ω \n10V \n+ \n_ \n+ \n_ \n. \n. \n2Ix \n3A \nU \n+ \n_ \nIx \nIx’ \n+ \nU’ \n_ \n2Ix’ \n  第1步：10V电压源单独作用  \n （受控源须跟控制量作相应改变） \n'\n'\n'\n'\n3\n2\n10\n2A\n'\n3\n6V\nx\nx\nx\nx\nI\nI\nI\nU\nI\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理求U和Ix  \n2Ω \n1Ω \n10V \n+ \n_ \n+ \n_ \n2Ix \n3A \nU \n+ \n_ \nIx \nIx” \n+ \nU” \n_ \n2Ix” \n  第2步： 3A电流源单独作用  \n （受控源须跟控制量作相应改变） \n''\n''\n''\n''\n\"\n''\n1.2V\n(3\n) 1 2\n2\n0\n0.6A\n2\n''\n0\nx\nx\nx\nx\nx\nU\nI\nI\nI\nI\nI\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n  第3步：10V电压源和3A电流源共同作用  \n'\n\"\n'\n\"\n7.2V\n1.4A\nx\nx\nx\nU\nU\nU\nI\nI\nI\n\n\n\n\n\n\n2Ω \n1Ω \n10V \n+ \n_ \n+ \n_ \n2Ix \n3A \nU \n+ \n_ \nIx \n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理求电阻4Ω上的电流。   \n5A\n9\n4\n5\n5\n\n\n\n\n\nI\n1、电流源单独作用时 ，\n电压源短路处理。 \n此时，电流为I 。 \n' \n+ \n_ 9V \n5Ω \n4Ω \n9A \nI ' \n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理求电阻4Ω上的电流。   \n2、电压源单独作用时 ，\n电流源开路处理。 \n此时，电流为I 。 \n\" \nA\n1\n5\n4\n9\n\n\n\n\nI\nW\n144\nA\n6\n1\n5\n2\n\n\n\n\n\n\n\n\n\nR\nI\nP\nI\nI\nI\n所以： \n显然： \n104W\n4\n1\n4\n5\n2\n2\n2\n2\n\n\n\n\n\n\n\n\n\nR\nI\nR\nI\nP\n+ \n_ 9V \n5Ω \n4Ω \n9A \nI \" \n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.4 叠加定理 \n   例：已知N0为线性电阻无源网络：当3A电流源移去时，\n      2A电流源产生功率28W, U3＝8V; 当2A电流源移去时， \n      3A电流源产生功率54W，U2 ＝12V。 \n     求当两个电流源共同作用时各自产生的功率。  \n3A \nU3 \n+ \n_ \nN0 \n2A \nU2 \n+ \n_ \n2\n3\n26V,\n26V\nU\nU\n\n\n2A电流源产生功率52W; 3A电流源产生功率78W. \n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.4 叠加定理 \n 解：利用叠加定理和所提供的已知条件可以得知： \n  第1步：2A电流源单独作用  \nN0 \n2A \nU2’ \n+ \n_ \nU3’ \n+ \n_ \n. \n. \n'\n'\n2\n3\n28\n14V,\n8V\n2\nU\nU\n\n\n\n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.4 叠加定理 \n  第2步：3A电流源单独作用  \nN0 \n3A \nU3” \n+ \n_ \nU2” \n+ \n_ \n. \n. \n\"\n\"\n2\n3\n54\n12V,\n18V\n3\nU\nU\n\n\n\n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.4 叠加定理 \n  第3步：两个电流源共同作用  \n2\n3\n26V,\n26V\nU\nU\n\n\n则： 2A\n3A\n52W,\n78W\nP\nP\n\n\n3A \nU3 \n+ \n_ \nN0 \n2A \nU2 \n+ \n_ \n发出功率分别为52W和78W. \n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n2.5 叠加定理 \ns\ns\n5\n5\n5\n4\n9\nI\nI\nI\n\n\n\n\n+ \n_ Us \n5Ω \n4Ω \nIs \nI \n5Ω \n4Ω \nIs \nI ' \n+ \n_ Us \n5Ω \n4Ω \n9A \nI \" \ns\ns\n1\n4\n5\n9\nU\nI\nU\n\n\n\ns\ns\n5\n1\n9\n9\nI\nI\nU\n\n\n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n在线性电路中，有： \n即：线性电路中的响应实质上是各个独\n立电源的线性组合。 \n\n\n\n\n\n\nm\ni\nn\nj\nSj\nj\nSi\ni\ni\nu\ny\n1\n1\n\n\ny——响应（u、i） \nm——独立电压源的个数 \nn——独立电流源的个数 \n"
+    },
+    {
+      "page": 49,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：电路如图所示，若Is1=8A, Is2=12A时，Ux=80V ； \n     若Is1= -8A，Is2=4A时，Ux=0V;  Is1= Is1=0A时， \n     Ux= -40V ；求当Is1= Is2=20A时，Ux= ?  \nIs1 \nN \nIs2 \n. \n. \n. \n. \nUx \n+ \n_ \n"
+    },
+    {
+      "page": 50,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：电路如图所示，若Is1=8A, Is2=12A时，Ux=80V ； \n     若Is1= -8A，Is2=4A时，Ux=0V;  Is1= Is1=0A时， \n     Ux= -40V ；求当Is1= Is2=20A时，Ux= ?  \n解 \n1\n1\n2\n2\n3\nS\nx\nS\nS\nS\nx\nU\nk I\nk I\nk x\n\n\n\n设网络中的独立源为，得\n1\n2\n3\n1\n2\n3\n3\n80\n8\n12\n0\n8\n4\n40\nS\nS\nS\nk\nk\nk x\nk\nk\nk x\nk x\n\n\n\n\n\n\n\n\n\n\n\n代入已知数据得：\n1\n2\n1\n2\n0\n10\n20A\n0 20 10 20\n( 40)\n160V\nS\nS\nx\nk\nk\nI\nI\nU\n\n\n\n\n\n\n\n\n\n\n解得：\n，\n当\n时\nIs1 \nN \nIs2 \n. \n. \n. \n. \nUx \n+ \n_ \n"
+    },
+    {
+      "page": 51,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   例：试用叠加定理求U和I.  \n7.2Ω \n36V + \n_ \n3A \nU \n+ \n_ \nI \n3Ω \n12Ω \n6Ω \n24Ω \n10Ω \n"
+    },
+    {
+      "page": 52,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   1：3A电流源单独作用时：  \n7.2Ω \n3A \nU1 \n+ \n_ \nI1 \n3Ω \n12Ω \n6Ω \n24Ω \n10Ω \n1\n1\n1A,\n15V\nI\nU\n\n\n"
+    },
+    {
+      "page": 53,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.1 叠加定理 \n   2：36V电压源单独作用时：  \n2\n2\n2A,\n0V\nI\nU\n\n\n7.2Ω \n36V + \n_ \nU2 \n+ \n_ \nI2 \n3Ω \n12Ω \n6Ω \n24Ω \n10Ω \n1A,\n15V\nI\nU\n\n\n"
+    },
+    {
+      "page": 54,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \n 替 代 定 理 \n  在任意的线性或非线性网络中，若已知第k条支路的 \n   电压和电流为Uk和Ik，则不论该支路是何元件组成的， \n   总可以用下列的任何一个元件去替代：  \n即 ：  电压值为Uk的理想电压源  \n 电流值为Ik的理想电流源  \n 电阻值为      的理想电阻元件Rk  \nk\nk\nU\nI\n替代后电路中全部电压和电流都将保持原值不变  \n所代支路不应为受控源或控制量所在的支路. \n"
+    },
+    {
+      "page": 55,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \nN \nIk \nUk \n+ \n_ \n可替代为 \nN \nIk \nUk \n+ \n_ \nN \nIk \nUk \n+ \n_ \nN \nIk \nUk \n+ \n_ \nRk \nk\nk\nk\nU\nR\nI\n\n"
+    },
+    {
+      "page": 56,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \n例 \n（1）试求各支路电流和U4。 \n（2）用计算所得的U4作为电压源电压\n替代3Ω支路，再求各支路电流。 \n5Ω \n6Ω \n1Ω \n24V \n+ \n_ \n3Ω \n4Ω \n+ \n_ \nU4 \n5A \n1 \n2 \nI1 \nI2 \nI3 \nI4 \nI5 \n"
+    },
+    {
+      "page": 57,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \nn1\nn2\n4V\n6V\nU\nU\n\n\nA\n2\nA\n1\nA\n1\nA\n2\nA\n4\n5\n4\n3\n2\n1\n\n\n\n\n\n\nI\nI\nI\nI\nI\n5Ω \n6Ω \n1Ω \n24V \n+ \n_ \n3Ω \n4Ω \n+ \n_ \nU4 \n5A \n1 \n2 \nI1 \nI2 \nI3 \nI4 \nI5 \n"
+    },
+    {
+      "page": 58,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \nn1\nn2\n4V\n6V\nU\nU\n\n\nA\n2\nA\n1\nA\n1\nA\n2\nA\n4\n5\n4\n3\n2\n1\n\n\n\n\n\n\nI\nI\nI\nI\nI\n5Ω \n6Ω \n1Ω \n24V \n+ \n_ \n3Ω \n4Ω \n+ \n_ \nU4 \n5A \n1 \n2 \nI1 \nI2 \nI3 \nI4 \nI5 \n+ \n_ \nU4 \n+ \n_ \n6V \n"
+    },
+    {
+      "page": 59,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \n例 习题4-8：i = 0.5A，用替代定理求电阻R。 \nR \n+ \n_ \ni \n5V \n2Ω \n3Ω \n6Ω \n5Ω \n2Ω \n"
+    },
+    {
+      "page": 60,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n4.2 替代定理 \n+ \n_ \ni \n5V \n2Ω \n3Ω \n6Ω \n5Ω \n2Ω \nu \n+ \n_ \ni = 0.5A \n2.3V\nu \n4.6\nR \n\n"
+    },
+    {
+      "page": 61,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  节点电压法. \n  叠加定理. \n 本 次 课 重 点 \n"
+    }
+  ]
+}

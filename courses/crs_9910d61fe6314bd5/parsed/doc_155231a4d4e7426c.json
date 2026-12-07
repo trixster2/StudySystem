@@ -1,0 +1,255 @@
+{
+  "document_id": "doc_155231a4d4e7426c",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n作业\n书上：2-12\n附加：试求开关S 断开和闭合时的支路电流I 。\n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 电压源和电流源\n实际电压源\nUs\n+\n_\nRs\nI\n.\n.\nU\n+\n_\ns\ns\nU\nU\nR I\n\n\ns\ns\nI\nI\nGU\n\n\nIs\nGs\nI .\n.\nU\n+\n_\ns\nGU\n实际电流源\n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 基尔霍夫定律\nKCL\n约定：流入取负，流出取正. \n1\n2\n3\n4\n5\n0\ni\ni\ni\ni\ni\n\n\n\n\n\n0\nki \n\n2\n3\n5\n1\n4\ni\ni\ni\ni\ni\n\n\n\n\n\n.\ni1\ni2\ni3\ni4\ni5\n重点\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 基尔霍夫定律\n推广：节点→封闭面（广义节点）\n.\n.\ni1\ni2\ni3\ni5\ni6\ni8\ni4\ni7\n1\n2\n3\n0\ni\ni\ni\n\n\n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 基尔霍夫定律\n基尔霍夫电压定律：KVL\n约定：电压降与回路绕行方向一致取正，\n反之取负\nu1\n+\n_\nu3\n+\n_\nu2\n+\n_\nu4\n+\n_\n1\n2\n3\n4\n0\nu\nu\nu\nu\n\n\n\n\n0\nku \n\n重点\n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.5 基尔霍夫定律\n含电流源的电路\n1、在电流源两端任\n意假设一个电压.\n2、暂时把它当作电\n压源处理，列写方程\n2 2\n2\n3 3\n1\n1 1\n0\nS\nS\nR I\nU\nR I\nU\nU\nR I\n\n\n\n\n\n\n_\n+\nU\n_\n+\nR1\nR2\nR3\nUS2\nUS1\nIS\n+\n+\n_\n_\nI1\nI2\nI3\n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n在一定的条件下，受控源可等效成一个电阻.\n例题\n2\ngu\nR1\nR2\nu2\n+\n_\nu1\n+\n_\n.\n.\n2\n1\n2\n1\n2\n1\n2\n2\n2\n2\n(\n)\nu\nR\nR\nu\nR\nR\nR\nR\ngu\ngu\ngR\n\n\n\n\n\n\n2\n1\n1\n2\n2\n(\n)\nu\nu\nR\nR\nR\n\n\n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\nu\nRi\nu\nRi\nR\ni\ni\n\n\n\n\n\n\n\n\n例题\nβi\ni\nu\n+\n_\nR\n.\n.\n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1 1\n1\n2\n1\n1\n1 1\n1\n2\n1\n2\n1\nR i\ni\ni\nR\nri\nri\nR i\ni\ni\nR\nr\nR\nR\n\n\n\n\n\n\n\n\n\n例题\ni\nri1\ni1\nR1\nR2\n+\n_\n.\n.\n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 电位的计算\n4A\n_\n140V\n+\n20Ω\n90V\n+\n_\n6Ω\n6A\nc\n10A\n5Ω\na\nd\nb\n离开参考点讨论电位没有意义.\n电位\n60V\na\nU \n140V\nc\nU \n80V\nca\nU\n\n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.6 电位的计算\n4A\n_\n140V\n+\n20Ω\n90V\n+\n_\n6Ω\n6A\nc\n10A\n5Ω\na\nd\nb\n电位：参考点选取的不同，各点的电位值也不同，\n但是任意两点之间的电压值是不变的。\n0V\na\nU \n80V\nc\nU \n80V\nca\nU\n\n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n1.7 基尔霍夫定律\n例：已知u=4.9V，求us＝？\ns\ns\n6\n0.1 0.02\n4.9\n0.98\n1A\n5\n6.002V\nu\ni\ni\ni\ni\nu\n\n\n\n\n\n\n\n解：\nu\n6Ω\n0.1Ω\n5Ω\n0.98i\nus\n+\n_\n+\n_\n.\n.\ni\n求us：一般避开电流源。\n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例:   电路如图所示, 求：电流I和各电压源吸收的功率.\n+\n_\n+\n_\nN\n.a\n.\nb\n4V\nI\n10V\n2\n8\n+\n_\n6V\n6\n4 10\n1.2A\n2\n8\nI\n\n\n\n\n\nS1\nS2\n4.8W\n12W\nP\nP\n\n\n两个电压源的吸收功率分别为：\n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n第2章简单电阻电路分析\n2.1 等效变换的概念\n2.2 电阻的串联、并联和混联\n2.3  电阻的Y－△等效变换\n2.4  电压源、电流源的串联和并联\n2.5  实际电源的等效变换\n2.6  运用等效变换分析含受控源的电阻电路\n目录\n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n第2章简单电阻电路分析\n1、线性元件：\n端口伏安关系为线性函数的元件。\n2、线性电路：\n由线性无源元件、线性受控源和独立源组成的\n电路。\n3、线性电阻电路：\n如果构成线性电路的无源元件都是线性电阻。\n分析线性电阻电路的三个途径\n1、运用等效变换法。\n2、系统分析法。\n3、运用电路定理分析。\n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.1 等效变换的概念\n若两个二端网络N1和N2，当它们与同一个外部电路\n相接，在相接端点处的电压、电流关系完全相同时，\n则称N1和N2为相互等效的二端网络.\nN1\n.\n.\ni\ni’\nu\n+\n_\ni = i’\n(二端网络)\nu\nN2\n.\n.\ni\ni’\n+\n_\n(二端网络)\n等效的两个二端网络相互替代，这种替代称为等效变换.\n目的：简化电路.\n相互等效\n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n电阻的串联(Series connection of resistors)\n_\n_\nu3\n.\n.\nu1\n+\nu2\n+\n+\n_\nu\n+\n_\ni\nR1\nR2\nR3\ni\n.\n.\nu\n+\n_\nReq\n特征：流过同一电流\nKVL：\n1\n2\n3\n1\n2\n3\neq\nu\nu\nu\nu\nRi\nR i\nR i\nR i\n\n\n\n\n\n\n\n分压公式：\neq\nk\nk\nR\nu\nu\nR\n\n等效电阻：\neq\nk\nR\nR\n\n功率：\n2;\nk\nk\nk\nP\nR i\nP\nP\n\n\n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n电阻的并联(Parallel connection of resistors)\n.\ni\n.\nu\n+\n_\nGeq\n特征：承受同一个电压\nKCL：\n1\n2\n3\n1\n2\n3\neq\ni\ni\ni\ni\nG u\nG u\nG u\nG u\n\n\n\n\n\n\n\n.\n.\nu\n+\n_\ni\nG1\nG2\nG3\ni3\ni2\ni1\n分流公式：\neq\nk\nk\nk\nG\ni\nG u\ni\nG\n\n\n等效电导：\neq\nk\nG\nG\n\n功率：\n2;\nk\nk\nk\nP\nG u\nP\nP\n\n\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n1\n2\n1\n1\n2\n1\n2\nG\nR\ni\ni\ni\nG\nG\nR\nR\n\n\n\n\n.\n.\nu\n+\n_\ni\nG1\nG2\ni2\ni1\n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n.\n.\nu\n+\n_\ni\nG1\nG2\nG3\ni3\ni2\ni1\n1\n1\n1\n2\n3\nG\ni\ni\nG\nG\nG\n\n\n\n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n如何判断串并联关系？\n节点的移动、元件的拉伸\n.\n.\n.\n2Ω\n6Ω\n3Ω\n4Ω\na\nb\nR\n.\n.\n.\n2Ω\n6Ω\n3Ω\n4Ω\na\nb\nR\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n电阻的混联(Series and parallel connection of resistors)\n2\n3\neq\n1\n2\n3\nR R\nR\nR\nR\nR\n\n\n\n.\n.\nR3\nR2\nR1\n.\n.\nReq\n串并联\n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n电阻的混联\n1\n2\n3\neq\n1\n2\n3\n(\n)\nR\nR\nR\nR\nR\nR\nR\n\n\n\n\n\n.\n.\nR1\nR3\nR2\n.\n.\nReq\n串并联\n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\na\nb\nc\nd\n50Ω\n30Ω\n50Ω\n60Ω\n30Ω\n例：求等效电阻Rab和Rcd。\n75 ,\n21\nab\ncd\nR\nR\n\n\n\n\n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n例：习题2-4\n1A\nI \n6A\n720W \n720W\nP\n\n提供\n功率\n重点：分清楚串并联关系。\n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电桥平衡\n5\n4\nC\nS\nD\nS\n1\n4\n2\n5\n,\nR\nR\nU\nU\nU\nU\nR\nR\nR\nR\n\n\n\n\n+\n_\nR2\nR5\nR1\nR4\nC\nD\nUs\n当\n1\n5\n2\n4\nR R\nR R\n\nC\nD\nU\nU\n\n在等电位点之间接入任何电阻都不会对其他支路\n产生影响.\n等电位点\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n臂支路：R1、R2、R4、R5\n桥支路：R3\n平衡条件：\n1\n2\n4\n5\n5\n2\n4\nR\nR\nR\nR\nR R\nR R\n\n\n1\n或\n平衡时，R3所在的支路\n既可开路又可短路。\n每个节点联接3条支路\n重点\nR2\nR5\nR1\nR4\nR3\nA\nB\nC\nD\n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电桥平衡\n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电桥平衡\n电桥电路\nR1\nR4\nR2\nR5\nR3\nA\nB\nC\nD\nR2\nR5\nR1\nR4\nR3\nA\nB\nC\nD\nR3\nA\nB\nC\nD\nR1\nR5\nR2\nR4\nR1\nR2\nR3\nR4\nR5\nB\nA\nC\nD\nC、D点，\n每个点连接三个电阻\n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n电桥平衡\n举例\n+\n_\nA\nB\nC\nD\n18V\n3Ω\n3Ω\n2Ω\n12Ω\n8Ω\n7Ω\nI\n2 12\n8 3\n\n\n电桥平衡\n18\n2A\n3\n6\nI \n\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n4\n6\n10\nab\nR\n\n\n\n\n例: 求Rab\n.\n.\n.\n.\n. .\n.\na\nb\nc\nd\n.\n6Ω\n12Ω\n6Ω\n6Ω\n15Ω\n7Ω\n解: \n字母标注法\n1、在各节点处标上节点字母，短路线联\n接的点或等位点用同一字母标注；\n2、整理并简化电路，求出总的等效电阻。\n重点\n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n例: 求Rab\n解: \n字母标注法\na\nb\nR\nR\nR\nR\nR\nR\n0.5R\n0.5R\na\nb\nR\nR\n0.5R\n0.5R\nc\nd\n0.5R\na\nb\nc\nc\nc\nd\n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n例: 求Rab\n1\n2.8\n1\n1\n1\n7\n14\n7\nab\nR\n\n\n\n\n\n.\n.\n.\n.\n.\n.\n.\n.\n7Ω\n8Ω\n6Ω\n4Ω\n4Ω\n3Ω\na\nb\n解:\n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.1.2 电阻的串联、并联和混联\n28V\n10A\n电桥平衡\n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.1.2 电阻的串联、并联和混联\n28V\n8.266A\n电桥不平衡？\n3.4\nin\nR \n\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例: 求K1、K2同时断开或同时闭合时的RAB。\n20Ω\n20Ω\n10Ω\n18Ω\n12Ω\n6Ω\n4Ω\n6Ω\nA\nB\nK1\nK2\n答案：\nK1K2闭合——12.15 Ω\nK1K2断开——32 Ω\n2.2 电阻的串联、并联和混联\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\nK1、K2同时断开:\n20Ω\n20Ω\n10Ω\n18Ω\n12Ω\n6Ω\n4Ω\n6Ω\nA\nB\n答案：\nK1、K2断开——32 Ω\n2.2 电阻的串联、并联和混联\n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\nK1、K2同时闭合：\n答案：\nK1K2闭合——12.15 Ω\n20Ω\n20Ω\n10Ω\n18Ω\n12Ω\n6Ω\n4Ω\n6Ω\nA\nB\nK1\nK2\nA\nC\nD\nD\nE\nB\nB\n2.2 电阻的串联、并联和混联\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n例: 习题2-5：UAB=72.9V，求I1、I2。\n20Ω\n20Ω\n10Ω\n18Ω\n12Ω\n6Ω\n4Ω\n6Ω\nA\nB\n2.2 电阻的串联、并联和混联\nA\nC\nD\nD\nE\nB\nB\nI1\nI2\n1\n4.85A\nI \n2\n0.69A\nI \n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n例: 求Rab\n60Ω\n30Ω\n80Ω\n40Ω\n80Ω\n40Ω\n40Ω\n10Ω\n10Ω\n80Ω\n60Ω\n30Ω\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\na\nb\n对称面\n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.2 电阻的串联、并联和混联\n60Ω\n30Ω\n80Ω\n40Ω\n80Ω\n40Ω\n80Ω\n10Ω\n10Ω\n80Ω\n60Ω\n30Ω\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\na\nb\n.\n.\n80Ω\no\n等电位法得：\n2\nab\nao\nR\nR\n\n60Ω\n20Ω\n30Ω\n10Ω\n80Ω\na\no\n.\n.\n.\n.\n.\n.\n80 40\n80\n80\n40\n3\n160\n3\nao\nab\nR\nR\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n第2章简单电阻电路分析\n2.1 等效变换的概念\n2.2 电阻的串联、并联和混联\n2.3  电阻的Y－△等效变换\n2.4  电压源、电流源的串联和并联\n2.5  实际电源的等效变换\n2.6  运用等效变换分析含受控源的电阻电路\n目录\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n1\nR1\nR2\nR3\n2\n3\n.\nY联接\n1\n3\n2 .\n.\n.\nR12\nR31\nR23\n△联接\n"
+    },
+    {
+      "page": 44,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n若两个三端网络的电压u13、u23与电流i1、i2之间的\n关系完全相同时，则称这两个三端网络对外互为等效。\n三端网络的等效概念\n1\nR1\nR2\nR3\n2\n.\ni1\ni2\nu13\n3\nu23\n+\n_\n+\n_\n1\n3\n2 .\n.\n.\nR12\nR31\nR23\ni2\nu13\nu23\ni1\ni2\n+\n+\n_\n_\n"
+    },
+    {
+      "page": 45,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n13\n1 1\n3\n1\n2\n1\n3\n1\n3 2\n23\n2 2\n3\n1\n2\n3 1\n2\n3\n2\n(\n)\n(\n)\n(\n)\n(\n)\nu\nR i\nR i\ni\nR\nR i\nR i\nu\nR i\nR i\ni\nR i\nR\nR i\n\n\n\n\n\n\n\n\n\n\n\n\n1\nR1\nR2\nR3\n2\n.\ni1\ni2\nu13\n3\nu23\n+\n_\n+\n_\n"
+    },
+    {
+      "page": 46,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n13\n13\n23\n1\n31\n12\n23\n23\n13\n2\n23\n12\nu\nu\nu\ni\nR\nR\nu\nu\nu\ni\nR\nR\n\n\n\n\n\n\n\n\n\n12\n31\n23\n31\n23\n31\n13\n1\n2\n12\n23\n31\n12\n23\n31\n23\n31\n12\n31\n23\n31\n23\n1\n2\n12\n23\n31\n12\n23\n31\nR R\nR R\nR R\nu\ni\ni\nR\nR\nR\nR\nR\nR\nR R\nR R\nR R\nu\ni\ni\nR\nR\nR\nR\nR\nR\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n3\n2 .\n.\n.\nR12\nR31\nR23\ni2\nu13\nu23\ni1\ni2\n+\n+\n_\n_\n13\n1 1\n3\n1\n2\n1\n3\n1\n3 2\n23\n2 2\n3\n1\n2\n3 1\n2\n3\n2\n(\n)\n(\n)\n(\n)\n(\n)\nu\nR i\nR i\ni\nR\nR i\nR i\nu\nR i\nR i\ni\nR i\nR\nR i\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 47,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n等效互换的公式\n1\n3\n2 .\n.\n.\nR12\nR31\nR23\n1\nR1\nR2\nR3\n2\n3\n.\n12\n31\n1\n12\n23\n31\nR R\nR\nR\nR\nR\n\n\n\n1\n2\n12\n1\n2\n3\n;\nR R\nR\nR\nR\nR\n\n\n\n当三个电阻相等时，RΔ=3RY。\n"
+    },
+    {
+      "page": 48,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n例：求I。\n12\n31\n1\n2\n12\n1\n2\n1\n3\n12\n23\n31\n,\nR R\nR R\nR\nR\nR\nR\nR\nR\nR\nR\n\n\n\n\n\n\n答案\n注：\n1、尽量减少Y-Δ变换的次数；\n2、有可能，则尽量找三个相等的电阻进行变换。\n6 \n12V_\n+\n2 \n6\n2 \n3\n2 \na\nb\nc\nd\nI\n=0.5A\nI\n"
+    },
+    {
+      "page": 49,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n2.3 电阻的Y-△等效变换\n6Ω\n1Ω\n6Ω\n1Ω\n1Ω\n9Ω\na\nb\n例: 求Rab\n1\n36\n1\n1\n1\n25\n9\n3\n4\nab\nR\n\n\n\n\n\n"
+    },
+    {
+      "page": 50,
+      "heading": "",
+      "text": "南京理工大学电光学院\n电路\n平衡电桥.\n字母标注法.\n电阻的Y－△等效变换.\n本次课重点\n"
+    }
+  ]
+}

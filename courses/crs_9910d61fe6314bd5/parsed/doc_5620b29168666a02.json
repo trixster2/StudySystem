@@ -1,0 +1,220 @@
+{
+  "document_id": "doc_5620b29168666a02",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n附加题 \n 附加题：已知                                                                      ， \n              R=600Ω，L1= L2=4H, M=1H,                  ,   \n            求电压有效值UR、UC \ns( )\n(6 10 2 cos100\n6 2 sin 200 ) V\nu t\nt\nt\n\n\n\n25μF\nC \nL1 \nL2 \nM \n* \n* \nuR(t) \n+ \n_ \n. \n. \nus(t) \n+ \n_ \nR \n+ \n_ \nC \nuC(t) \n    作 业       13-4 \n"
+    },
+    {
+      "page": 2,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n5.3 运算放大器典型电路分析 \n 含理想运放的电路分析 \n 分析方法：节点电压法. \n 采用概念：“虚断”，“虚短”，“虚地”. \n 避免问题：对含有运放输出端的节点不予列方程. \n 求解次序：由最末一级的运放输入端开始，逐渐前移. \n"
+    },
+    {
+      "page": 3,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 例：已知G=1S, C=1F，试求输入阻抗Zin。 \n0\na\nU \n由“虚短”： \n由“虚断”： \n节点b： \n2\nj\n0\nb\nU\nU\n\n\n\n\n节点a： \n2\n1\n(2\nj2 )\nj\n0\nb\nU\nU\nU\n\n\n\n\n\n\n2\n1\n1\n1\n2\n(j )\nj2\n1\n1 (\n)\n(j )\nj2\n2\nb\nI\nU\nU\nU\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n1\n1\n1\n(j )\nj2\n1\nin\nU\nZ\nI\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 4,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：对称感性负载联成下图电路，已知电源线电压为\n220V，线电流为17.3A，三相总平均功率3.96kW，求： \n1）Z；2）若端线A断开，求负载的总平均功率。 \n13.2\nj17.6\nZ \n\n\n1980W\nP \nA \nB \nC \nZ \n. \n. \n. \nZ \nZ \n13.2\nR \n\n17.6\nX \n\n"
+    },
+    {
+      "page": 5,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \ncos11.95\n0.98\n\n设电动机为三角形连接： \n1.86A\nMAB\nI\n\n1.86\n36.9 A\nMAB\nI\n\n\n3.8 0 A\nRAB\nI\n\n\n5.4\n11.95 A\nAB\nI\n\n\n9.35\n41.95 A\nA\nI\n\n\n亦可设电动机为星形连接，R也化为星形连接 \n"
+    },
+    {
+      "page": 6,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n对称 \n三相电路 \n. \n. \n. \n* \n* \nW \n. \n. \nA \nC \nB \nC\nI\nC\n20 60 A\nI\n\n\n  例：已知对称三相电源电压（顺序）                           ， \n     电流                           ，求电路中瓦特表的读数。 \nAB\n380 30 V\nU\n\n\n0W\nP \n"
+    },
+    {
+      "page": 7,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第13章 二端口网络 \n13.1 二端口网络概述 \n13.2 二端口网络的方程和参数 \n13.3  二端口网络的等效电路 \n13.4  二端口网络的网络函数 \n13.5  二端口网络的特性阻抗与实验参数 \n13.6  二端口网络的连接 \n13.7  回转器 \n目   录 \n"
+    },
+    {
+      "page": 8,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n第13章 二端口网络 \n  一个电路（或电子器件）常有数个端子与外部电路相连， \n    称其为多端网络或多端元件。 \n  对于多端网络，我们主要分析端口处的电压和电流，并通 \n    过端口电压电流的关系来表征网络的特性，而不涉及网络 \n    内部电路的工作状况。这种分析思想和方法对于分析和测 \n    试如集成电路之类的电路问题有着重要的实际意义。 \n    众所周知，集成电路一旦制成即被封装起来，其性能可以 \n    通过引出端钮的电压、电流来分析和测试。 \n"
+    },
+    {
+      "page": 9,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.1 二端口网络概述 \n 通过引出一对端钮与外电路连接的网络常称为二端网络, \n  通常分为两类即无源二端网络和有源二端网络.   \n 二端网络中电流从一个端钮流入，从另一个端钮流出， \n  这样一对端钮形成了网络的一个端口，故二端网络也称 \n  为一端口网络.  \n 一端口网络 \nN \n. \n. \n+ \n_ \nU\nI\n'I\n'\nI\nI\n\n 在正弦稳态电路中: \n,\nU\nZ I\nI\nY U\n\n\n 可见端口的两个物理量仅需一个参数去联系.  \n"
+    },
+    {
+      "page": 10,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.1 二端口网络概述 \n  其中11’ 端口称为输入端口，22’ 端口称为输出端口。 \n     在输入端口处加上激励，在输出端口处产生响应.  \n 如图所示的四端网络，如果满足             ， \n  则称该网络为二端口网络.  \n1\n1\n2\n2\n'\n,\n'\nI\nI\nI\nI\n\n\n 二端口网络 \nN \n. \n. \n+ \n_ \n2\nU\n2I\n2'\nI\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1'\nI\n1 \n1’ \n  二端口是四端网络，但四端网络不一定是二端口网络.     \n"
+    },
+    {
+      "page": 11,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.1 二端口网络概述 \n. \n. \n+ \n_ \n2\nU\n2I\n2'\nI\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1'\nI\n1 \n1’ \nR \n0I\nN \n1-1’  2-2’   双端口网络 \n3-3’  4-4’   四端网络 \n1\n0\nI\nI\n\n2\n0\nI\nI\n\n3 \n3’ \n4 \n4’ \n"
+    },
+    {
+      "page": 12,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.1 二端口网络概述 \n  可见两个端口上的四个物理量需四个参数去联系。根据 \n    不同的组合方式，就有六种不同的二端口参数方程，这里 \n    只介绍常用的四种参数.  \n 对于线性无源的二端口网络，端口共有四个物理量, 要 \n  研究端口的电压和电流之间的关系，任选其中两个为自\n变 \n  量，则另外两个就为因变量  \n1\n11 1\n12\n2\n2\n21 1\n22\n2\n( )\n( )\n( )\n( )\n( )\n( )\nf t\nW x t\nW x t\nf t\nW x t\nW x t\n\n\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2'\nI\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1'\nI\n1 \n1’ \n"
+    },
+    {
+      "page": 13,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n13.2 二端口网络方程和参数 \n一、阻抗方程和Z参数 \n二、导纳方程和Y参数 \n三、混合方程和H参数 \n四、传输方程和T参数 \n"
+    },
+    {
+      "page": 14,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n一、阻抗方程和Z参数 \n 注意：讨论二端网络的网络方程式，其端口上电压、电流 \n  的参考方向必须向内关联!  \nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 15,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 阻抗方程和Z参数 \n  取         作自变量，取           为因变量 \n1\n2\n,\nU\nU\n1\n2\n,\nI\nI\n1\n2\n1\n11\n12\n1\n2\n2\n21\n22\nU\nZ I\nZ\nI\nU\nZ\nI\nZ\nI\n\n\n\n\n\n\n\n\n1\n1\n11\n12\n21\n22\n2\n2\nZ\nZ\nU\nI\nZ\nZ\nU\nI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n记为： \nU\nZ I\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n11\n12\n21\n22\nZ\nZ\nZ\nZ\nZ\n\n\n\n\n\n\n\n\nZ参数： \n一、阻抗方程和Z参数 \n"
+    },
+    {
+      "page": 16,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n1\n2\n1\n11\n12\n1\n2\n2\n21\n22\nU\nZ I\nZ\nI\nU\nZ\nI\nZ\nI\n\n\n\n\n\n\n\n\n Z参数可用实验法测试得到：  \n1\n11\n2\n1\n0\n|\nI\nU\nZ\nI\n\n\n 令22’开路得： \n—— 11’端输入阻抗 \n2\n21\n2\n1\n0\n|\nI\nU\nZ\nI\n\n\n—— 11’端转移到22’端的转移阻抗 \n—— 22’端输入阻抗 \n2\n22\n1\n2\n0\n|\nI\nU\nZ\nI\n\n\n 令11’开路得： \n——22’端转移到11’端的转移阻抗 \n1\n12\n1\n2\n0\n|\nI\nU\nZ\nI\n\n\n一、阻抗方程和Z参数 \nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 17,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  可见：Z参数又称为开路阻抗参数.  \n 互易二端口满足：Z12 = Z21 \n一、阻抗方程和Z参数 \n 互易二端口网络：满足互易定理的二端口网络  \nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 18,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 互易二端口满足：Z12 = Z21 \n一、阻抗方程和Z参数 \n 互易二端口网络：满足互易定理的二端口网络  \n2\n21\n2\n1\n0\n|\nI\nU\nZ\nI\n\n\n1\n12\n1\n2\n0\n|\nI\nU\nZ\nI\n\n\nu2 \nN0 \nis1 \n图a \n1 \n1’ \n2 \n2’ \n. \n. \n+ . \n. \n_ \nis2 \n图b \nu1 \n1 \n1’ \n2 \n2’ \nN0 \n. \n. \n+ \n_ \n. \n. \n2\n1\n1\n2\nS\nS\nu\nu\ni\ni\n\n"
+    },
+    {
+      "page": 19,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  对称二端口网络：如果将二端口网络的输入端口(端口11’) \n    与输出端口(端口22’)对调后，其各端口电流、电压关系均 \n    不改变，这种二端口网络称为对称二端口网络，这种网络 \n    从联接结构看也是对称的  \nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n一、阻抗方程和Z参数 \n 对称二端口满足：Z12 = Z21, Z11 = Z22 \n"
+    },
+    {
+      "page": 20,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求如图所示二端口的Z参数  \n2\nj\n2+j\nj\n4+j\nZ\n\n\n\n\n\n\n\n\n\n1I -j2Ω \nj1Ω \n2I\n. \n. \n. \n. \n1\nU\n+ \n_ \n2\nU\n+ \n_ \n+ \n_ \n2 I\n4Ω \nI\n一、阻抗方程和Z参数 \n"
+    },
+    {
+      "page": 21,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求如图所示二端口的Z参数  \n一、阻抗方程和Z参数 \n1 \n1' \n2 \n2' \n2\nI\n+ \n_ \n+ \n_ \n1\nU\n2\nU\n1Ω \n+ \n_ \n1\n4 I\n2Ω \n3Ω \n1I\n8\n3\n7\n5\nZ\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 22,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 导纳方程和Y参数 \n  取           作自变量，取         为因变量 \n1\n2\n,\nU\nU\n1\n2\n,\nI\nI\n1\n1\n2\n11\n12\n2\n1\n2\n21\n22\nI\nY U\nY U\nI\nY U\nY U\n\n\n\n\n\n\n\n\n1\n1\n11\n12\n21\n22\n2\n2\nY\nY\nI\nU\nY\nY\nI\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n记为： I\nY U\n\n二、导纳方程和Y参数 \n11\n12\n21\n22\nS\nY\nY\nY\nY\nY\n\n\n\n\n\n\nY参数： \nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 23,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n Y参数可用实验法测试得到：  \n1\n11\n2\n1\n0\n|\nU\nI\nY\nU\n\n\n 令22’短路得： \n—— 11’端输入导纳 \n2\n21\n2\n1\n0\n|\nU\nI\nY\nU\n\n\n—— 11’端转移到22’端的转移导纳 \n二、导纳方程和Y参数 \n1\n1\n2\n11\n12\n2\n1\n2\n21\n22\nI\nY U\nY U\nI\nY U\nY U\n\n\n\n\n\n\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 24,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n Z参数可用实验法测试得到：  \n1\n11\n2\n1\n0\n|\nU\nI\nY\nU\n\n\n 令22’短路得： \n—— 11’端输入导纳 \n2\n21\n2\n1\n0\n|\nU\nI\nY\nU\n\n\n—— 11’端转移到22’端的转移导纳 \n—— 22’端输入导纳 \n2\n22\n1\n2\n0\n|\nU\nI\nY\nU\n\n\n 令11’短路得： \n——22’端转移到11’端的转移导纳 \n1\n12\n1\n2\n0\n|\nU\nI\nY\nU\n\n\n二、导纳方程和Y参数 \n1\n1\n2\n11\n12\n2\n1\n2\n21\n22\nI\nY U\nY U\nI\nY U\nY U\n\n\n\n\n\n\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 25,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  可见：Y参数又称为短路导纳参数  \n 互易二端口满足：Y12 = Y21 \n 对称二端口满足：Y12 = Y21, Y11 = Y22 \n二、导纳方程和Y参数 \n"
+    },
+    {
+      "page": 26,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求如图所示二端口的Y参数  \n1I\n2S \nj4S \n-j1S \n2I\n. \n. \n. \n. \n1\nU\n+ \n_ \n2\nU\n+ \n_ \n二、导纳方程和Y参数 \n2\nj4\nj4 S\nj4\nj3\nY\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 27,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  对于给定的二端口网络，有的只有Z参数，没有Y参数。 \n   也有的二端口网络却相反，没有Z参数，只有Y参数。 \n   还有的二端口网络既没有Z参数，也没有Y参数，如理想 \n   变压器： \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n,\nU\nZ I I\nY U\n\n\n  对大多数二端口网络：既可用Z参数表示，也可用Y参数 \n    表示：  \n1\n1\n,\nY\nZ\nZ\nY\n\n\n\n\n，则 \n二、导纳方程和Y参数 \n"
+    },
+    {
+      "page": 28,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n二、导纳方程和Y参数 \n  例：求如图所示二端口的Y参数  \n1 \n1' \n2 \n2' \n2\nI\n+ \n_ \n+ \n_ \n1\nU\n2\nU\n1Ω \n+ \n_ \n1\n4 I\n2Ω \n3Ω \n1I\n8\n3\n7\n5\nZ\n\n\n\n\n\n\n\n\n1\n1\n8\n3\n5\n3\n0.26\n0.16\n1\nS\n7\n5\n7\n8\n0.37\n0.42\n19\nY\nZ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 29,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n二、导纳方程和Y参数 \n  例：求如图所示二端口的Y参数  \n1\nj0.5\n2\nj0.5\nS\n1\nj0.5\nj6\nY\n\n\n\n\n\n\n\n\n\n\n\n\n\n1 \n1' \n2 \n2' \n2\nI\n+ \n_ \n+ \n_ \n1\nU\n2\nU\n+ \n_ \n2\n2U\n1Ω \n1I\n-j2Ω \nj3Ω \nKCL或节点法 \n"
+    },
+    {
+      "page": 30,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n二、导纳方程和Y参数 \n  例：求如图所示二端口的Y参数  \n1 \n1' \n2 \n2' \n2\nI\n+ \n_ \n+ \n_ \n1\nU\n2\nU\nYa \nYb \nYc \ngm \n1\nU\n1I\nm\nS\na\nb\nb\nb\nb\nc\nY\nY\nY\nY\ng\nY\nY\nY\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 31,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三、混合方程和H参数 \n 混合方程和H参数 \n1\n2\n,\nI U\n  取          作自变量，取         为因变量 \n2\n1,\nU\nI\n1\n1\n2\n11\n12\n2\n1\n2\n21\n22\nU\nH\nI\nH U\nI\nH\nI\nH U\n\n\n\n\n\n\n\n\n1\n1\n11\n12\n21\n22\n2\n2\nH\nH\nU\nI\nH\nH\nI\nU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n记                           为混合参数矩阵 \n11\n12\n21\n22\nH\nH\nH\nH\nH\n\n\n\n\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 32,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三、混合方程和H参数 \n H参数也可用实验法测试得到：  \n1\n11\n2\n1\n0\n|\nU\nU\nH\nI\n\n\n 令22’短路得： \n—— 具有电阻的量纲 \n2\n21\n2\n1\n0\n|\nU\nI\nH\nI\n\n\n—— 电流比 \n1\n1\n2\n11\n12\n2\n1\n2\n21\n22\nU\nH\nI\nH U\nI\nH\nI\nH U\n\n\n\n\n\n\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 33,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三、混合方程和H参数 \n H参数也可用实验法测试得到：  \n1\n11\n2\n1\n0\n|\nU\nU\nH\nI\n\n\n 令22’短路得： \n—— 具有电阻的量纲 \n2\n21\n2\n1\n0\n|\nU\nI\nH\nI\n\n\n—— 电流比 \n1\n1\n2\n11\n12\n2\n1\n2\n21\n22\nU\nH\nI\nH U\nI\nH\nI\nH U\n\n\n\n\n\n\n\n\n 令11’开路得： \n—— 电压比 \n1\n12\n1\n2\n0\n|\nI\nU\nH\nU\n\n\n——具有导纳的量纲 \n2\n22\n1\n2\n0\n|\nI\nI\nH\nU\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 34,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三、混合方程和H参数 \n 互易二端口满足：H12 = -H21 \n 对称二端口满足：H12 = -H21, H11H22 - H12H21=1 \n"
+    },
+    {
+      "page": 35,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三、混合方程和H参数 \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \nn : 1 \n1\nU\n2\nU\n1I\n2I\n  例：求如图所示二端口的H参数  \n0\n0\nn\nH\nn\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 36,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n三、混合方程和H参数 \n  例：图示为晶体管在小信号条件下的简化等效电路， \n            求H参数  \n1 \n1' \n2 \n2' \n1I\n2\nI\n+ \n_ \n+ \n_ \n1\nU\nR1 \nYb \nR2 \nβ \n1I\n2\nU\n1\n2\n0\n1\nR\nH\nR\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 37,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n四、传输方程和T参数 \n 传输方程和T参数 \n2\n2, (\n)\nU\nI\n\n  取                作自变量，取         为因变量 \n1\n1,\nU\nI\n2\n1\n2\n1\n2\n2\n(\n)\n(\n)\nU\nAU\nB\nI\nI\nCU\nD\nI\n\n\n\n\n\n\n\n\n\n\n记                     为传输参数矩阵 \nA\nB\nT\nC\nD\n\n\n\n\n\n\nN \n. \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n. \n. \n+ \n_ \n1\nU\n1I\n1 \n1’ \n"
+    },
+    {
+      "page": 38,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n四、传输方程和T参数 \nN1 \n. \n. \n+ \n_ \n2\nU\n2I\n. \n. \n+ \n_ \n1\nU\n1I\nN2 \n. \n. \n+ \n_ \n*\n2\nU\n*\n2I\n. \n. \n+ \n_ \n*\n1\nU\n*\n1I\n 网络的级连 \n1\n2\nT\nT\nT\n\n\n"
+    },
+    {
+      "page": 39,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 互易二端口满足：AD - BC = 1 \n 对称二端口满足：AD – BC = 1, A=D \n  T参数也可利用实验法测试得到（略） \n四、传输方程和T参数 \n  选用二端口网络何种参数要看实际需要。 \n     如分析晶体管等效电路常用H参数和Y参数； \n     分析电力系统级联网络则常用T参数。 \n    选择的原则在于：便于分析和易于实际测量  \n"
+    },
+    {
+      "page": 40,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n 例：已知                          ，求T参数 \n1\n2\n1\n11\n12\n1\n2\n2\n21\n22\n(1)\n(2)\nU\nZ I\nZ\nI\nU\nZ\nI\nZ\nI\n\n\n\n\n\n\n\n\n11\n11\n22\n12\n21\n21\n21\n22\n21\n21\n1\nZ\nZ Z\nZ Z\nZ\nZ\nT\nZ\nZ\nZ\n\n\n\n\n\n\n\n\n\n\n\n\n\n四、传输方程和T参数 \n 解：由(2)式： \n22\n1\n2\n2\n21\n21\n1\n(\n)\n(3)\nZ\nI\nU\nI\nZ\nZ\n\n\n\n将(3)式代入(1)式得： \n11\n22\n11\n11\n22\n11\n12\n21\n2\n2\n2\n1\n2\n2\n12\n21\n21\n21\n21\n(\n)\n(\n)\n(\n)\nZ\nZ Z\nZ\nZ Z\nZ Z\nU\nU\nI\nZ\nI\nU\nI\nZ\nZ\nZ\nZ\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 41,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：求如图所示二端口的H和T参数  \n. \n. \n. \n. \n+ \n_ \n+ \n_ \n* * \n2 : 1 \n1\nU\n2\nU\n1I\n2I\n10Ω \n四、传输方程和T参数 \n2\n0\n1\n1\nS\n5\n2\nT\n\n\n\n\n\n\n\n\n0\n2\n2\n2\nS\n5\nH\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "page": 42,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n  例：已知N为不含独立源的对称二端口网络，当             时，\n                               。求: (1)二端口网络N的T参数； \n    (2) 当               时，二端口网络N吸收的功率。 \n四、传输方程和T参数 \nL\nR \n2\n1\n6V, \n2A\nu\ni\n\n\nL\n2\nR \n. \n+ \n_ \n2\nU\n2I\n2 \n2’ \n+ \n_ \n N \n \n \n+ \n_ \n1\nU\n1I\n1 \n1’ \n8V\nRL \n. \n. \n. \n对称二端口满足： \nAD – BC = 1, A=D \n4\n7\n1\n1S\n4\n3\nT\n\n\n\n\n\n\n\n\n1\n2\n1\n2\n16\n16\n8\n8V,\nV,\nA,\nA\n5\n5\n5\nU\nU\nI\nI\n\n\n\n\n1 1\n2\n2\n20.48W\nP\nU I\nU I\n\n\n\n"
+    },
+    {
+      "page": 43,
+      "heading": "",
+      "text": "南京理工大学 \n电 路  \n   二端口网络参数. \n 本 次 课 重 点 \n"
+    }
+  ]
+}
