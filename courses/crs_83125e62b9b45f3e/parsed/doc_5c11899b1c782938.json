@@ -1,0 +1,165 @@
+{
+  "document_id": "doc_5c11899b1c782938",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c12\u001b\nó§êÆµÈ©C†\nEngineering Mathematics: Integral Transforms\n1ÔÙ\n.Ê.dC†"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1ÔÙ\nLaplace C†\n\n1˜! Laplace C†\u001bÚ\\\n\n1\u0013! Laplace C†\u001b5Ÿ\n\n1n! Laplace C†\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nLaplaceC†\u001bA^\nLaplaceC†3Nõó§Eâ+•Ñk2•\u001bA^. éõ¢S¯K~~Œ±\n=z•‚5‡©•§\u001c.§ù\u0018·‚ÒUæ^LaplaceC†\u001b){?1}\nÁ¦).\n‚5‡©•§(½•§|)\u001bLaplaceC†){XÓFourierC†¦)Ú½.\nÏ~|^LaplaceC†\u001b‚55Ÿ!‡©5Ÿ!È©5Ÿ\u001f§Œ±ò‡©\n•§(•)~Xê‚5‡©•§!È©•§!\u000b©•§!‡È©•§§\n$– ‡©•§) =z•“ê•§(½~‡©•§)§ÏL¦)“ê•§\n†Laplace_C†§Ò\u001a\u0014\u0006•§\u001b)."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd\t§^LaplaceC†¦‚5‡©•§!È©•§9•§|\u001b)ž§k±\ne`:µ\n• ^LaplaceC†{¦)\u001bÚ½²(!5‰§Buó§Eâ¥\u001bA^§\r\n…ky¤\u001bLaplaceC†L§Œ±†\u001a¼\u001a”\u0006¼ê(=•§\u001b)).\n• é˜‡šàg‚5‡©•§5`§\bšàg‘ØëY§\r´¹δ¼ê\n½k1˜amä:\u001b¼êž§^LaplaceC†{¦)vk?Û(J§\r\n^‡©•§\u001b˜„){Ò¬(J\u001bõ§AO´ïÄ²;)\u001bœ/.\n• 3¦)L§¥§Ð©^‡Óž^þ\n§¦Ñ\u001b(JÒ´Ž‡\u001bA).\nÏd§;•\n‡©•§˜„){¥§k¦Ï)2ŠâÐ©^‡(½?\n¿~ê¦ÑA)\u001bE,$Ž§$–kžÏ)ÑJ±¦Ñ.\n• \"Ð©^‡3ó§Eâ¥›©~„§^LaplaceC†¦)•\\{ü. \u0002\n´3‡©•§\u001b˜„){¥Ø¬Ïd\rk?Û{z.\n• ^LaplaceC†{Œ±üÕ¦Ñ,˜‡™•¼ê§\rØI‡•\u0017Ù{\u001b\n™•¼ê§ù3‡©•§|\u001b˜„){¥Ï~´ØŒU\u001b."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.25 |^LaplaceC†¦)~Xê~‡©•§\u001bÐŠ¯K\n(\nf ′′(t) + 2f ′(t) + f(t) = e−t,\nt > 0,\nf(0) = 1,\nf ′(0) = 0.\n)µ Ï•™•¼êf(t)¥\u001bgCþt\u001bCz‰Œ´[0, +∞)§Ïdé•§'\nut \u0012LaplaceC†§¿PF(s) = L[f(t)]. 5¿\u0014ÐŠ^‡\nL[f ′(t)] = sL[f(t)] −f(0) = sF(s) −1,\nL[f ′′(t)] = s2L[f(t)] −sf(0) −f ′(0) = s2F(s) −s,\nKd\u0006•§Œ\u001a\nh\ns2F(s) −s\ni\n+ 2\nh\nsF(s) −1\ni\n+ F(s) = L[e−t] =\n1\ns + 1,\n=\nh\ns2 + 2s + 1\ni\nF(s) −s −2 =\n1\ns + 1."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu´§\nF(s) =\ns + 2\n(s + 1)2 +\n1\n(s + 1)3 =\n1\ns + 1 +\n1\n(s + 1)2 +\n1\n(s + 1)3.\n2\u0012Laplace_C†Œ\u001a\nf(t) = L−1[F(s)]\n= L−1[\n1\ns + 1] + L−1[\n1\n(s + 1)2] + L−1[\n1\n(s + 1)3]\n= e−tH(t) + te−tH(t) + t2\n2 e−tH(t)\n= (1 + t + t2\n2 )e−tH(t)\n=•¤¦ÐŠ¯K\u001b).\n□"
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.26 |^LaplaceC†¦)~Xê~‡©•§|\u001bÐŠ¯K\n(\ny′(t) −2z′(t) = f(t),\ny(0) = y′(0) = 0,\ny′′(t) −z′′(t) + z(t) = 0,\nz(0) = z′(0) = 0,\nÙ ¥f(t)´ ‰ ½ \u001b v \n 1 w \u001b / Ð 0 ¼ ê § ~ X 1 w ¼ êf÷\nv lim\nt→+∞f(t) = 0§½öf ∈C∞\n0 [0, +∞).\n)µ -L[y(t)] = Y (s)§L[z(t)] = Z(s)§L[f(t)] = F(s). éü‡•§\u001bü\n>\u0012LaplaceC†§|^LaplaceC†\u001b5Ÿ§K\u001a\n\n\n\n\u0010\nsY (s) −y(0)\n\u0011\n−2\n\u0010\nsZ(s) −z(0)\n\u0011\n= F(s),\n\u0010\ns2Y (s) −sy(0) −y′(0)\n\u0011\n−\n\u0010\ns2Z(s) −sz(0) −z′(0)\n\u0011\n+ Z(s) = 0.\n|^ÐŠ^‡§z{\u001a\n(\nsY (s) −2sZ(s) = F(s),\ns2Y (s) −s2Z(s) + Z(s) = 0."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n)ù‡\u0013\u0003˜g“ê•§|§\u001a\n\n\n\n\n\nY (s) =\n1 −s2\ns(1 + s2)F(s) =\nh1\ns −\n2s\n1 + s2\ni\nF(s),\nZ(s) = −\ns\n1 + s2F(s).\nÏ•L[cos t] =\ns\n1 + s2§L[1] = 1\nsÚL[(f1 ∗f2)(t)] = L[f1(t)] · L[f2(t)]§\u00192\n\u0012Laplace_C†\u001a\n(\ny(t) = (1 −2 cos t) ∗f(t),\nz(t) = −cos t ∗f(t),\n=•¤¦ÐŠ¯K\u001b).\n□"
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.27 |^LaplaceC†¦)\"\u001eBessel•§\nt2y′′(t) + ty′(t) + (t2 −ν2)y(t) = 0,\nν = 0\n\u001bÐŠ¯K(CXê~‡©•§)\nty′′(t) + y′(t) + ty(t) = 0,\ny(0) = 1.\n)µPY (s) = L[y(t)]§é•§'ut \u0012LaplaceC†§\n−d\nds\nh\ns2Y (s) −sy(0) −y′(0)\ni\n+ [sY (s) −y(0)] −d\ndsY (s) = 0.\nKŒ\u001a\n(s2 + 1)Y ′(s) + sY (s) = 0.\n)\u001a\nY (s) =\nC\n√\ns2 + 1\n,\nÙ¥C•–½~ê."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2|^ÐŠ^‡ÚÐŠ½n•\n1 = y(0) = lim\ns→∞sY (s) = lim\ns→∞\nCs\n√\ns2 + 1\n= lim\ns→+∞\nCs\n√\ns2 + 1\n= C,\n=C = 1. 2\u0012Laplace_C†Œ\u001a\ny(t) = L−1[Y (s)]\n= L−1[\n1\n√\ns2 + 1\n]\n= J0(t) =\n∞\nX\nk=0\n(−1)k\n(k!)2 (t\n2)2k\n=•¤¦ÐŠ¯K\u001b).\n□"
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.28 |^LaplaceC†¦)Volterra.È©•§\ny(t) = f(t) + λ\nZ t\n0\nk(t −τ)y(τ)dτ,\nÙ¥f(t), k(t)´‰½\u001bv\n1w\u001b/Ð0¼êÚ~êλ > 0.\n)µ-Y (s) = L[y(t)]§F(s) = L[f(t)]ÚK(s) = L[k(t)]. é•§üà'\nut\u0012LaplaceC†§¿|^‚55ŸÚòÈ5ŸŒ\u001a\nY (s) = F(s) + λK(s)Y (s).\nl\r§\nY (s) =\nF(s)\n1 −λK(s).\n2\u0012Laplace_C†Œ\u001a\ny(t) = L−1[Y (s)] = L−1h\nF(s)\n1 −λK(s)\ni\n= f(t) ∗L−1h\n1\n1 −λK(s)\ni\n=•¤¦È©•§\u001b).\n□"
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.29 |^LaplaceC†¦)‡©È©•§\u001bÐŠ¯K\nZ t\n0\ny(τ)dτ −y′(t) = 1,\ny(0) = 1.\n)µ -Y (s) = L[y(t)]§é•§üà'ut\u0012LaplaceC†§¿|^‚55\nŸ!È©5ŸÚ‡©5ŸŒ\u001a\nY (s)\ns\n−[sY (s) −y(0)] = L[1] = 1\ns.\nu´§2dÐŠ^‡y(0) = 1\u001a\nY (s) =\n1\n1 + s.\n2\u0012Laplace_C†Œ\u001a\ny(t) = L−1[Y (s)] = L−1h\n1\n1 + s\ni\n= e−tH(t)\n=•¤¦‡©È©•§ÐŠ¯K\u001b).\n□"
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.30 |^LaplaceC†¦)Œk.\\9D\u0013•§\u001b·Ü¯K\n\n\n\n\n\nvt(x, t) −a2vxx(x, t) = 0,\nx > 0, t > 0,\nv(x, 0) = 0,\nx ≥0,\nv(0, t) = f(t),\nt ≥0,\nÙ¥f(t)´‰½\u001bv\n1w\u001b/Ð0¼ê§…f(0) = 0Ú~êa > 0.\n)µ Ï•™•¼êv(x, t)¥\u001bgCþt\u001bCz‰Œ´[0, +∞)§é·Ü¯K\n'ut \u0012LaplaceC†§¿PV (x, s) = L[v(x, t)]ÚF(s) = L[f(t)]. 5¿\u0014\nL[vt(x, t)] = sL[v(x, t)] −v(x, 0) = sV (x, s),\nL[vxx(x, t)] = d2\ndx2V (x, s),\nL[v(0, t)] = V (0, s) = F(s)\nÚŒk.\\9D\u0013•§\u001bÔn¿Â lim\nx→+∞v(x, t) = 0%¹ lim\nx→+∞V (x, s) = 0.\nÏd§\u0006½)¯K=z•¦)¹ëês(> 0)\u001b~‡©•§\u001b>Š¯K\n\n\n\n\n\n\n\n\n\nd2\ndx2V (x, s) −s\na2V (x, s) = 0,\nx > 0,\nV (0, s) = F(s),\ns > 0,\nlim\nx→+∞V (x, s) = 0."
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n´\u001a~‡©•§\u001b>Š¯K\u001b)•\nV (x, s) = F(s)e−\n√s\na x.\n2\u0012Laplace_C†Œ\u001a\nv(x, t) = L−1[V (x, s)] = L−1[F(s)e−x\na\n√s]\n= L−1[F(s)] ∗L−1[e−\n√s\na x].\nPΦ(s) = 1\nse−x\na\n√sÚϕ(t) = L−1[Φ(s)]. Ï•\nϕ(t) = L−1[1\nse−x\na\n√s] =\n2\n√π\nZ +∞\nx\n2a\n√\nt\ne−τ 2dτ,\nϕ(0) = lim\ns→∞sΦ(s) = lim\ns→+∞e−x\na\n√s = 0,\nϕ′(t) =\nx\n2at\n√\nπte−x2\n4a2t,\n¤±§d‡©5Ÿ•\nL[ϕ′(t)] = sΦ(s) −ϕ(0) = e−x\na\n√s,\n=L−1[e−\n√s\na x] = ϕ′(t) =\nx\n2at\n√\nπte−x2\n4a2t."
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nl\r§¤¦9D\u0013•§·Ü¯K\u001b)•\nv(x, t) = f(t) ∗\nx\n2at\n√\nπte−x2\n4a2t =\nx\n2a√π\nZ t\n0\nf(τ)\n(t −τ)3/2e\n−\nx2\n4a2(t−τ) dτ.\n□\n†~6.24ƒ'§¦+¤^\u001bC†ØÓ§\u0002´~7.30†~6.24\u001b(J´ƒÓ\n\u001b.\n57.8 ~7.30¥gCþx\u001bCz‰Œ•´[0, +∞)§e'ux \u0012LaplaceC\n†§P˜V (s, t) = L[v(x, t)]§K\nL[vxx(x, t)] = s2 ˜V (s, t) −sv(0, t) −vx(0, t).\nÙ¥vx(0, t)´™•\u001b§ØU(½.\nl\r§½)¯K²Laplace C†\u0000\u001a\u0014\u001b'u”¼ê˜V (s, t)\u001b•§•´Ø(½\u001b.\nÏd§·‚ØU'\nux\u0012LaplaceC†."
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.31 |^LaplaceC†¦)Œk.u\bÄ•§\u001b·Ü¯K\n\n\n\n\n\n\n\n\n\n\n\nvtt(x, t) −a2vxx(x, t) = 0,\nx > 0, t > 0,\nv(x, 0) = 0,\nvt(x, 0) = 0,\nx ≥0,\nv(0, t) = f(t),\nt ≥0,\n\f\f\f lim\nx→+∞v(x, t)\n\f\f\f < +∞\nÙ¥f(t)´‰½\u001bv\n1w\u001b/Ð0¼ê§…f(0) = 0Ú~êa > 0.\n)µ Ï•™•¼êv(x, t)¥\u001bgCþt\u001bCz‰Œ´[0, +∞)§é·Ü¯K\n'ut \u0012LaplaceC†§¿PV (x, s) = L[v(x, t)]ÚF(s) = L[f(t)]. 5¿\u0014\nL[vtt(x, t)] = s2L[v(x, t)] −sv(x, 0) −vt(x, 0) = s2V (x, s),\nL[vxx(x, t)] = d2\ndx2V (x, s),\nL[v(0, t)] = V (0, s) = F(s)\nÚ\n\f\f\f lim\nx→+∞V (x, s)\n\f\f\f < +∞. Ïd§\u0006½)¯K=z•¦)¹ëês(> 0)\u001b~\n‡©•§\u001b>Š¯K"
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\n\n\n\n\n\n\n\n\nd2\ndx2V (x, s) −s2\na2V (x, s) = 0,\nx > 0,\nV (0, s) = F(s),\ns > 0,\n\f\f\f lim\nx→+∞V (x, s)\n\f\f\f < +∞.\n´\u001a~‡©•§\u001b>Š¯K\u001b)•\nV (x, s) = F(s)e−s\nax.\n2\u0012Laplace_C†§¿|^ò´5ŸŒ\u001a\nv(x, t) = L−1[V (x, s)] = L−1[F(s)e−x\nas]\n=\n\n\n\n0,\nt < x\na,\nf(t −x\na),\nt > x\na,\n=•¤¦u\bÄ•§·Ü¯K\u001b).\n□"
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.32 |^LaplaceC†¦)k.u\bÄ•§\u001b·Ü¯K\n\n\n\n\n\nvtt(x, t) −a2vxx(x, t) = 0,\n0 < x < l, t > 0,\nv(x, 0) = 0,\nvt(x, 0) = 0,\nx ≥0,\nv(0, t) = f(t),\nv(l, t) = 0,\nt ≥0,\nÙ¥f(t)´‰½\u001bv\n1w\u001b/Ð0¼ê§…f(0) = 0Ú~êa, l > 0.\n)µ Ï•™•¼êv(x, t)¥\u001bgCþt\u001bCz‰Œ´[0, +∞)§é·Ü¯K\n'ut \u0012LaplaceC†§¿PV (x, s) = L[v(x, t)]ÚF(s) = L[f(t)]. 5¿\u0014\nL[vtt(x, t)] = s2L[v(x, t)] −sv(x, 0) −vt(x, 0) = s2V (x, s),\nL[vxx(x, t)] = d2\ndx2V (x, s),\nL[v(0, t)] = V (0, s) = F(s),\nL[v(l, t)] = V (l, s) = 0,\n\u0006½)¯K=z•¦)¹ëês(> 0)\u001b~‡©•§\u001b>Š¯K\n\n\n\nd2\ndx2V (x, s) −s2\na2V (x, s) = 0,\nx > 0,\nV (0, s) = F(s),\nV (l, s) = 0,\ns > 0."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n´\u001a~‡©•§\u001b>Š¯K\u001b)•\nV (x, s) = F(s)e−x\nas −e−2l\na se\nx\nas\n1 −e−2l\na s\n= F(s)e\nl−x\na s −e−l−x\na s\ne\nl\nas −e−l\nas\n= F(s)sinh(l−x\na s)\nsinh( l\nas)\n= F(s)\nn\ne−x\nas −e\nx−2l\na s + e−x+2l\na s −e\nx−4l\na s + · · ·\no\n2\u0012Laplace_C†Œ\u001a\nv(x, t) = L−1[V (x, s)]\n= L−1h\nF(s)\nn\ne−x\nas −e\nx−2l\na s + e−x+2l\na s −e\nx−4l\na s + · · ·\noi\n= f(t −x\na) −f(t + x\na −2l\na ) + f(t −x\na −2l\na ) −f(t + x\na −4l\na ) + · · ·\n=•¤¦u\bÄ•§·Ü¯K\u001b).\n□"
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~7.33 |^LaplaceC†¦)9D\u0013•§\u001bÐŠ¯K\n(\nvt(x, t) −a2△v(x, t) = 0,\nx ∈Rn, t > 0,\nv(x, 0) = f(x),\nx ∈Rn,\nÙ¥\u0014\u0012ên ∈N+§f(x)´‰½\u001bv\n1w\u001b/Ð0¼êÚ~êa > 0.\n)µ Ï•™•¼êv(x, t)¥\u001bgCþt\u001bCz‰Œ´[0, +∞)§Ïdé\u0006•\n§üà'ut \u0012LaplaceC†§¿PV (x, s) = L[v(x, t)]. 5¿\u0014\na2△xV (x, s) = a2\nZ ∞\n0\ne−st△xv(x, t)dt =\nZ ∞\n0\ne−stvt(x, t)dt\n= [e−stv(x, t)]\n\f\f\f\n∞\nt=0 + s\nZ ∞\n0\ne−stv(x, t)dt\n(s > 0)\n= sV (x, s) −f(x).\n\u0006½)¯K=z•¦)¹ëês(> 0)\u001b‡©•§\na2△xV (x, s) = sV (x, s) −f(x)."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2 é þ ¡ • § ü à ' ux\u0012FourierC † § ¿ Pu(λ, s)\n=\nF[V (x, s)]\nÚF(λ) = F[f(x)]. Œ\u001a\na2 · (−|λ|2)u(λ, s) = s u(λ, s) −F(λ),\nλ ∈Rn.\nu´§\nu(λ, s) =\nF(λ)\ns + |aλ|2.\n2\u0012u(λ, s)\u001bFourier_C†§¿|^FourierC†\u001bòÈ5ŸŒ\u001a\nV (x, s) = F−1[u(λ, s)] = F−1h\nF(λ)\ns + |aλ|2\ni\n= F−1[F(λ)] ∗F−1h\n1\ns + |aλ|2\ni\n."
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nqÏ•\nF−1h\n1\ns + |aλ|2\ni\n=\n1\n(2π)n\nZ\nRn\n1\ns + |aλ|2eiλ·xdλ\n=\n1\n(2π)n\nZ\nRn\nh Z +∞\n0\ne−τ(s+|aλ|2)dτ\ni\neiλ·xdλ\n=\n1\n(2π)n\nZ +∞\n0\ne−sτh Z\nRn eiλ·x−a2τ|λ|2dλ\ni\ndτ\n=\n1\n(2π)n\nZ +∞\n0\ne−sτh\nn\nY\nj=1\nZ +∞\n−∞\neiλj·xj−a2τλ2\njdλj\ni\ndτ\n=\nZ +∞\n0\ne−sτ\n1\n\u00004πa2τ\n\u0001n/2e−|x|2\n4a2τ dτ,\n¤±\nV (x, s) = f(x) ∗\n1\n\u00004πa2\u0001n/2\nZ +∞\n0\ne−sτ−|x|2\n4a2τ\nτ n/2\ndτ\n=\n1\n(4πa2)n/2\nZ +∞\n0\nZ\nRn\ne−sτ−|x−ξ|2\n4a2τ\nτ n/2\nf(ξ)dξdτ."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nqÏ•\nL[δ(t −τ)] = e−sτ,\nτ > 0\n¤±§2\u0012Laplace_C†Œ\u001a\nv(x, t) = L−1[V (x, s)]\n=\n1\n(4πa2)n/2\nZ +∞\n0\nZ\nRn L−1[e−sτ]e−|x−ξ|2\n4a2τ\nτ n/2 f(ξ)dξdτ\n=\n1\n(4πa2)n/2\nZ +∞\n0\nZ\nRn δ(t −τ)e−|x−ξ|2\n4a2τ\nτ n/2 f(ξ)dξdτ\n=\n1\n(4πa2t)n/2\nZ\nRn e−|x−ξ|2\n4a2t f(ξ)dξ,\n=•¤¦9D\u0013•§ÐŠ¯K\u001b).\n□"
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.1.\nMathematica^‡35È©C†6¥\u001bA^*\n~XI.25 |^.Ê.dC†¦)~‡©•§\u001bÐŠ¯K\n(\ny′′(t) + 6y′(t) + 8y(t) = e−4t cos t,\ny(0) = 1,\ny′(0) = 0.\n): | ^Mathematica^ ‡ ¥ \u001bLaplaceTransformŠ é §1)é • § ü >\nŠLaplaceC†§Ñ\\/LaplaceTransform[y′′[t] + 6 ∗y′[t] + 8 ∗y[t] ==\nExp[−4 ∗t] ∗Cos[t], t, s]0Œ\u001aÑÑ(J/8LaplaceTransform[y[t], t, s] +\ns2LaplaceTransform[y[t], t, s] + 6(sLaplaceTransform[y[t], t, s] −y[0]) −\nsy[0] −y′[0] == (4 + s)/(1 + (4 + s)2)0.\n2)\nÑ \\ /Y [s]\n=\nSolve[%, LaplaceTransform[y[t], t, s]]0 § Œ\n\u001a ” ¼ êY (s)\u001b Ñ Ñ ( J /{{LaplaceTransform[y[t], t, s]−\n>\n4+s\n1+(4+s)2 + 6y[0] + sy[0] + y′[0]\n8 + 6s + s2\n}}0.\n3) “\\Ð©^‡§Ñ\\/Y [s]/.{y[0]−> 1, y′[0]−> 0}0§Œ\u001aÑÑ(J\n/{{LaplaceTransform[y[t], t, s]−>\n6 + s +\n4+s\n1+(4+s)2\n8 + 6s + s2\n}}0."
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4) Ñ\\/InverseLaplaceTransform[%, s, t]0§¦\u001a)y(t)\u001bÑÑ(J\n/{{y[t]−> 1\n10e(−4−i)t((−1 −2i) −10eit −(1 −2i)e2it + 22e(2+i)t)}}0§\n=•¤¦ÐŠ¯K\u001b).\n½ö§33)kÑ\\/y[t] = InverseLaplaceTransform[Y [s], s, t]0§¦\u001a\n)y(t)\u001bÑÑ(J\n/{{y[t]−> 1\n10ie(−4−i)t((−2 + i) + (2 + i)e2it) + 1\n2e−4t(−2y[0] −y′[0])\n+ 1\n10e−2t(2 + 20y[0] + 5y′[0])}}0.\n2“\\Ð©^‡§Ñ\\/sol = y[t]/.%[[1]]/.{y[0]−> 1, y′[0]−> 0}0§\nK\u001a\u0014ÑÑ\u001b(J/−e−4t + 11\n5 e−2t + 1\n10ie(−4−i)t((−2 + i) + (2 + i)e2it)0§\nz{=\u001a/1\n5e−4t(−5 + 11e2t −cos t −2 sin t)0§=•¤¦ÐŠ¯K\u001b).\n□\nd\t§•Œ|^Mathematica^‡¥\u001bDsolveŠé\by~XI.25ÐŠ¯K\n)\u001b\u0014(5. Ñ\\/DSolve[{y′′[t] + 6 ∗y′[t] + 8 ∗y[t] == Exp[−4 ∗t] ∗\nCos[t], y[0] == 1, y′[0] == 0}, y[t], t]0§K\u001a)\u001bÑÑ(J/{{y[t]−>\n1\n5e−4t(−5 + 11e2t −cos t −2 sin t)}}0."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.26 |^.Ê.dC†¦)~‡©•§\u001bÐŠ¯K\n(\n3y′′(t) −y′(t) −24y(t) = e−3t(4t2 + t −3),\ny(0) = 0,\ny′(0) = 1.\n): 1)é•§ü>ŠLaplaceC†§Ñ\\/LaplaceTransform[3 ∗y′′[t] −\ny′[t] −24 ∗y[t] == Exp[−3 ∗t] ∗(4 ∗t∧2 + t −3), t, s]0Œ\u001aÑÑ(\nJ/−24LaplaceTransform[y[t], t, s] −sLaplaceTransform[y[t], t, s] + y[0] +\n3(s2LaplaceTransform[y[t], t, s] −sy[0] −y′[0]) ==\n8\n(3 + s)3 +\n1\n(3 + s)2 −\n3\n3 + s0.\n2) Ñ \\ /Y [s]\n=\nSolve[%, LaplaceTransform[y[t], t, s]]0 § Œ \u001a ” ¼\nêY (s)\u001bÑÑ(J\n/{{LaplaceTransform[y[t], t, s]−>\n8\n(3+s)3 +\n1\n(3+s)2 −\n3\n3+s −y[0] + 3sy[0] + 3y′[0]\n−24 −s + 3s2\n}}0."
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3)Ñ\\/y[t] = InverseLaplaceTransform[Y [s], s, t]0§¦\u001a)y(t)\u001bÑÑ\n(J\n/{{y[t]−> 1375e−3t\n108\n+ 79\n18e−3tt + 2\n3e−3tt2 + 3\n17e−8t\n3 (−72 + 3y[0] −y′[0])\n+e3t(−47 + 864y[0] + 324y′[0])\n1836\n}}0.\n4)“\\Ð©^‡§Ñ\\/sol = y[t]/.%[[1]]/.{y[0]−> 0, y′[0]−> 1}0§K\n\u001a\u0014ÑÑ\u001b(J/1375e−3t\n108\n−219\n17 e−8t\n3 + 277e3t\n1836 + 79\n18e−3tt + 2\n3e−3tt20§=\n•¤¦ÐŠ¯K\u001b).\n□\nd\t§•Œ|^Mathematica^‡¥\u001bDsolveŠé\by~XI.26ÐŠ¯K)\n\u001b\u0014(5. Ñ\\/DSolve[{3 ∗y′′[t] −y′[t] −24 ∗y[t] == Exp[−3 ∗t] ∗(4 ∗\nt∧2 + t −3), y[0] == 0, y′[0] == 1}, y[t], t]0§K\u001a)\u001bÑÑ(J\n/{{y[t]−> e−3t(23375 −23652e\nt\n3 + 277e6t + 8058t + 1224t2)\n1836\n}}0."
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.27 |^.Ê.dC†¦)~‡©•§|\u001bÐŠ¯K\n\n\n\n\n\ny′′(t) −y′(t) + 2z′(t) = e−2tH(t),\nz′′(t) + y′(t) + 2z′(t) = tH(t),\ny(0) = y′(0) = 0,\nz(0) = z′(0) = 0.\n): 1)é • § ü > ŠLaplaceC † § Ñ \\ /LaplaceTransform[{y′′[t] −\ny′[t]\n+\n2\n∗\nz′[t]\n==\nExp[−2\n∗\nt]\n∗\nUnitStep[t], z′′[t]\n+\ny′[t] + 2 ∗z′[t]\n==\nt ∗UnitStep[t]}, t, s]0 Œ \u001a Ñ Ñ ( J\n/{−sLaplaceTransform[y[t], t, s]\n+\ns2LaplaceTransform[y[t], t, s]\n+\ny[0] −sy[0] + 2(sLaplaceTransform[z[t], t, s] −z[0]) −y′[0]\n==\n1\n2+s, sLaplaceTransform[y[t], t, s] + s2LaplaceTransform[z[t], t, s] −y[0] +\n2(sLaplaceTransform[z[t], t, s] −z[0]) −sz[0] −z′[0] == 1\ns2}0.\n2) Ñ\\/Solve[%, {LaplaceTransform[y[t], t, s], LaplaceTransform[z[t], t, s]}]0§\nŒ\u001a”¼êY (s)!Z(s)\u001bÑÑ(J/{{LaplaceTransform[y[t], t, s]−>\n−2−s2+4s2y[0]−s3y[0]−s4y[0]−2s2y′[0]−s3y′[0]+2s2z′[0]\ns3(−4+s+s2)\n, LaplaceTransform[z[t], t, s]−>\n−2−s+8s2z[0]+2s3z[0]−3s4z[0]−s5z[0]+2s2y′[0]+s3y′[0]+2s2z′[0]−s3z′[0]−s4z′[0]\ns3(2+s)(−4+s+s2)\n}}0."
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3)“\\Ð©^‡§Ñ\\/%/.{y[0]−> 0, y′[0]−> 0, z[0]−> 0, z′[0]−>\n0}0§K\u001a\u0014ÑÑ\u001b(J\n/{{LaplaceTransform[y[t], t, s]−> −\n2 −s2\ns3(−4 + s + s2),\nLaplaceTransform[z[t], t, s]−> −\n2 −s\ns3(2 + s)(−4 + s + s2)}}0.\n4)Ñ\\/InverseLaplaceTransform[%, s, t]0§¦\u001a)y(t), z(t)\u001bÑÑ(J\n/{{y[t]−>\n1\n1088\n\u0010\n−102+(51+5\n√\n17)e(−1\n2−\n√\n17\n2 )t +(51−5\n√\n17)e(−1\n2+\n√\n17\n2 )t +\n136t + 272t2\u0011\n,\nz[t]−> 9\n64 −e−2t\n4\n+ (33 + 7\n√\n17)e(−1\n2−\n√\n17\n2 )t −(33 −7\n√\n17)e(−1\n2+\n√\n17\n2 )t\n128\n√\n17\n−3t\n16 +\nt2\n8 }}0§\n=•¤¦ÐŠ¯K\u001b).\n□"
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.28 |^.Ê.dC†¦)Volterra.È©•§\ny(t) = sin(3t) + 4\nZ t\n0\ncos(t −x)y(x)dx.\n): 1)é•§ü>ŠLaplaceC†§Ñ\\/LaplaceTransform[y[t] −Sin[3 ∗\nt] −4 ∗Integrate[Cos[t −x] ∗y[x], {x, 0, t}] == 0, t, s]0§Œ\u001aÑÑ(J\n/−\n3\n9 + s2+LaplaceTransform[y[t], t, s]−4sLaplaceTransform[y[t], t, s]\n1 + s2\n== 00.\n2) Ñ\\/Solve[%, LaplaceTransform[y[t], t, s]]0§Œ\u001a”¼êY (s)\u001bÑÑ\n(J\n/{{LaplaceTransform[y[t], t, s]−>\n3(1 + s2)\n(9 + s2)(1 −4s + s2)}}0.\n3) Ñ\\/InverseLaplaceTransform[%, s, t]0§¦\u001a)y(t)\u001bÑÑ(J\n/{{y[t]−> 1\n26\n\u0010\n(6−5\n√\n3)e(2−\n√\n3)t+(6+5\n√\n3)e(2+\n√\n3)t−12 cos(3t)+8 sin(3t)\n\u0011\n}}0§\n=•¤¦È©•§\u001b).\n□"
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.29 |^.Ê.dC†¦)‡È©•§\u001bÐŠ¯K\n\n\n\nZ t\n0\ny(τ)dτ + 2y′(t) = et cos(2t),\ny(0) = 1.\n): 1)é•§ü>ŠLaplaceC†§Ñ\\\n/LaplaceTransform[Integrate[y[x], {x, 0, t}]+2∗y′[t]−Exp[t]∗Cos[2∗t] ==\n0, t, s]0§Œ\u001aÑÑ(J\n−\n−1 + s\n4 + (−1 + s)2+LaplaceTransform[y[t], t, s]\ns\n+2(sLaplaceTransform[y[t], t, s]−\ny[0]) == 0.\n2) Ñ\\/Solve[%, LaplaceTransform[y[t], t, s]]0§Œ\u001a”¼êY (s)\u001bÑÑ\n(J\n{{LaplaceTransform[y[t], t, s]−> s\n\u0000−1 + s + 10y[0] −4sy[0] + 2s2y[0]\n\u0001\n(5 −2s + s2)(1 + 2s2)\n}}."
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 7c 第七章 Laplace变换的应用",
+      "text": "LaplaceC†\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 32 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) “\\Ð©^‡y(0) = 1§Ñ\\/%/.y[0]−> 10§Œ\u001aÑÑ\u001b(J\n/{{LaplaceTransform[y[t], t, s]−>\ns(9 −3s + 2s2)\n(5 −2s + s2)(1 + 2s2)}}0.\n4) Ñ\\/InverseLaplaceTransform[%, s, t]0§¦\u001a)y(t)\u001bÑÑ(J\n/{{y[t]−>\n1\n178e(1−2i)t(11+18i+(11−18i)e4it)+\n78\n√\n2 cos\nt\n√\n2 −5 sin\nt\n√\n2\n89\n√\n2\n}}0.\nz{\u001a\n{{y[t]−> et(11 cos 2t + 18 sin 2t)\n89\n+\n78\n√\n2 cos\nt\n√\n2 −5 sin\nt\n√\n2\n89\n√\n2\n}},\n=•¤¦ÐŠ¯K\u001b).\n□"
+    }
+  ]
+}

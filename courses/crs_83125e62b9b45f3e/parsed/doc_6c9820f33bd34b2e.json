@@ -1,0 +1,235 @@
+{
+  "document_id": "doc_6c9820f33bd34b2e",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c10\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1\u0013Ù"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\u0013Ù\n)Û¼ê\n\n1˜! Eê\u000f\n\n1\u0013! EC¼ê\u001b4•ÚëY5\n\n1n! EC¼ê\u001bŒ\u00135Ú)Û5\n\n1o! \u0001/N\u0013"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nEC¼ê\u001bŒ\u00135Ú)Û5\n½Â2.5 \u0017w = f(z)½Â3«•Dþ§:z0, z0 + △z ∈D.e\nlim\n△z→0\nf(z0 + △z) −f(z0)\n△z\n•3§K¡f(z)3z0?Œ\u0013\u001b(derivable)§T4•Š¡•f(z)3z0?\u001b\u0013\nê(derivative)§Pf ′(z0)½dw\ndz\n\f\f\f\nz=z0.\nef(z)3«•DS??Œ\u0013§K¡f(z)3DSŒ\u0013."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.4\n¦˜¼êw = zn3z0 ∈C?\u001b\u0013ê§Ù¥n•\u0014\u0012êº\n)µd½Â•\ndw\ndz\n\f\f\f\nz=z0\n= lim\n△z→0\n(z0 + △z)n −zn\n0\n△z\n= lim\n△z→0[nzn−1\n0\n+ n(n −1)\n2\nzn−2\n0\n△z + · · · + nz0(△z)n−2 + (△z)n−1]\n= nzn−1\n0\n.\n□"
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n52.3 1) ½Â2.5¥z0 + △zª•uz0 ( =△z →0)\u001b•ª´?¿\u001b§4•Š\n•3†△z →0\u001b•ªÃ'.\n2) Œ\u0013˜½ëY§‡ƒØý. ~X§f(z) = ¯z3\u0012‡E²¡þ??ëY§\n\u0002??ØŒ\u0013.\n¯¢þ§\u0017f3z0?Œ\u0013§¤±é?¿\u001bε > 0§•3δ > 0§¦\u001a\b0 <\n|△z| < δž§k\n\f\f\ff(z0 + △z) −f(z0)\n△z\n−f ′(z0)\n\f\f\f < ε\n¤á.Pρ(△z) = f(z0 + △z) −f(z0)\n△z\n−f ′(z0)§K lim\n△z→0 ρ(△z) = 0Ú\nf(z0 + △z) −f(z0) = f ′(z0)△z + ρ(△z)△z.\n(1)\nÏd§ lim\n△z→0 f(z0 + △z) = f(z0)§=f3z0?ëY.\n□"
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) ?¿˜‡EC¢Š¼ê½ök\u0013ê•\"§½ö\u0013êØ•3.\n¯¢þ§é?˜EC¢Š¼ê\u001b\u0013ê§•‡U½Â•Ä²1‹I¶••\n\u001b4•=Œ\u001a\u0014.\n□\n4) ?¿˜‡¢CEŠ¼ê\u001b\u0013êŒ±8•ü‡¢C¢Š¼ê\u001bœ/?1\nïÄ.\n¯¢þ§é?˜¢CEŠ¼êw(t) = u(t) + iv(t) (t ∈R)\u001b\u0013ê§•‡½\nÂ\nw′(t) ≜u′(t) + iv′(t).\n□"
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n2.7 (¦\u0013{K) \u0017f, g, ψÑ´Œ\u0013¼ê§K\ni) (C)′ = 0§Ù¥C•E~ê.\nii) [f(z) ± g(z)]′ = f ′(z) ± g′(z).\niii) [f(z)g(z)]′ = f ′(z)g(z) + f(z)g′(z).\niv)\nhf(z)\ng(z)\ni′\n= f ′(z)g(z) −f(z)g′(z)\ng2(z)\n§Ù¥g(z)̸ = 0.\nv) [f(g(z))]′ = f ′(g(z))g′(z).\nvi) f ′(z) =\n1\nψ′(w)§Ù¥w = f(z)Úz = ψ(w)´ü‡p•‡¼ê\u001büŠ¼\nê§…ψ′(w)̸ = 0.\ny²3‰Öö."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚5wEC¼ê‡©\u001bVg.\n½Â2.6\n\u0017¼êw = f(z)3z0?Œ\u0013§Kd(1)•\n△w = f(z0 + △z) −f(z0) = f ′(z0)△z + o(△z),\nÙ¥o(△z) = ρ(△z)△z´|△z| \u001bp\u001eÃ¡\u0002þ§= lim\n△z→0 ρ(△z) = 0§\n\rf ′(z0)△z´¼êw = f(z)\u001bUCþ△w\u001b‚5Ü©§¡f ′(z0)△z•w =\nf(z)3z0?\u001b‡©(differential)§P•\ndw = f ′(z0)△z.\n(2)\ne¼êw = f(z)3z0?\u001b‡©•3§K¡¼êw = f(z)3z0?´Œ‡\n\u001b(differentiable).\ne¼êw = f(z)3«•DS??Œ‡§K¡¼êw = f(z)3DSŒ‡."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nAO/§\bf(z) = zž§d(2)•µdz = △z. ?˜ÚS.þP\ndw = f ′(z0)dz.\n½\nf ′(z0) = dw\ndz\n\f\f\f\nz=z0.\nÏd§/¼êw = f(z)3z0?Œ\u00130†/¼êw = f(z)3z0?Œ‡0´\u001f\nd\u001b."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.5\neλ̸ = 1§y²µ¼êw = λx + iy3\u0012‡E²¡þz˜:ÑØŒ\n‡.\ny²µé?¿:z ∈C§k\n△w\n△z = λ(x + △x) + i(y + △y) −λx −iy\n△x + i△y\n= λ△x + i△y\n△x + i△y .\n\b△z÷¢¶••£=△y = 0Ú△z = △x¤ªu\"ž§§ªuλ̸ = 1¶\n\b△z÷J¶••£=△x = 0Ú△z = △y¤ªu\"ž§§ªu1.\n¤±§ lim\n△z→0\n△w\n△z Ø•3.\n□"
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚5w˜‡EC¼êf(z) = u(x, y) + iv(x, y)XJ3:(x, y)Œ\u0013§\n@o¬kŸo(ØQº\n|^\u0013ê½Â§·‚©O\u0012÷¢¶xÚJ¶y••\u001b4•§Kk\nf ′(z) = lim\n△z→0\nf(z + △z) −f(z)\n△z\n=\nlim\nh→0,h∈R\nf(z + h) −f(z)\nh\n= ∂f\n∂x = ∂u\n∂x + i∂v\n∂x\n=\nlim\nk→0,k∈R\nf(z + ik) −f(z)\nik\n= −i∂f\n∂y = −i∂u\n∂y + ∂v\n∂y\nu´§'\u0016þª\u001a\n∂u\n∂x = ∂v\n∂y,\n∂u\n∂y = −∂v\n∂x.\n(Cauchy −Riemann•§)"
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÚ\nf ′(z) = ∂u\n∂x + i∂v\n∂x = ∂u\n∂x −i∂u\n∂y = ∂v\n∂y −i∂u\n∂y = ∂v\n∂y + i∂v\n∂x.\n?˜Ú§k\n|f ′(z)|2 = (∂u\n∂x)2 + (∂u\n∂y)2 = (∂v\n∂x)2 + (∂v\n∂y)2\n= ∂u\n∂x\n∂v\n∂y −∂u\n∂y\n∂v\n∂x =\n\f\f\f\f\f\f\f\n∂u\n∂x\n∂u\n∂y\n∂v\n∂x\n∂v\n∂y\n\f\f\f\f\f\f\f\n.\n=|f ′(z)|2´u, v'ux, y\u001bJacobiÝ\n\u001b1\u000fª."
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nXÛ\u0007ä˜‡EC¼ê´Ø´Œ\u0013¼êQºkvkŸo{B•{º\n½n2.8 \u0017¼êf(z) = u(x, y) + iv(x, y)3«•DSëY§Kf(z)3DS˜\n:z = x + iyŒ\u0013\u001b¿‡^‡´u(x, y)†v(x, y)3:(x, y)Œ‡§…3T:\n÷vCauchy-Riemann•§\n∂u\n∂x = ∂v\n∂y,\n∂u\n∂y = −∂v\n∂x.\n(3)"
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ(7‡5)\u0017f(z)3z = x + iy ∈DŒ\u0013§Ké¿©\u0002\u001b|△z| =\n|△x + i△y| > 0§k\nf(z + △z) −f(z) = f ′(z)△z + ρ(△z)△z,\nÙ¥ lim\n△z→0 ρ(△z) = 0. -f(z + △z) −f(z) = △u + i△v, f ′(z) = a + ib,\nρ(△z) = ρ1(△x, △y) + iρ2(△x, △y). u´\n△u + i△v = (a + ib)(△x + i△y) + (ρ1 + iρ2)(△x + i△y)\n= (a△x −b△y + ρ1△x −ρ2△y) + i(b△x + a△y + ρ2△x + ρ1△y),\n¤±\n△u = a△x −b△y + ρ1△x −ρ2△y,\n△v = b△x + a△y + ρ2△x + ρ1△y.\nqÏ•\nlim\n(△x,△y)→(0,0) ρj(△x, △y) = 0§Ù¥j = 1, 2§¤±u(x, y) †v(x, y)\n3(x, y)Œ‡§…3T:(x, y) ÷vCauchy-Riemann•§µ\na = ∂u\n∂x = ∂v\n∂y,\n−b = ∂u\n∂y = −∂v\n∂x."
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n(¿©5)\u0017u(x, y)†v(x, y)3(x, y)Œ‡§K\n△u = ∂u\n∂x△x + ∂u\n∂y△y + ε1△x + ε2△y,\n△v = ∂v\n∂x△x + ∂v\n∂y△y + ε3△x + ε4△y,\nÙ¥\nlim\n(△x,△y)→(0,0) εj = 0 (j = 1, 2, 3, 4). 2dCauchy-Riemann•§\u001a\nf(z + △z) −f(z) = △u + i△v\n= (∂u\n∂x + i∂v\n∂x)△x + (∂u\n∂y + i∂v\n∂y)△y + (ε1 + iε3)△x + (ε2 + iε4)△y\n= (∂u\n∂x + i∂v\n∂x)(△x + i△y) + (ε1 + iε3)△x + (ε2 + iε4)△y.\nqÏ•\n\f\f\f△x\n△z\n\f\f\f ≤1Ú\n\f\f\f△y\n△z\n\f\f\f ≤1§¤±\b△z →0ž§(ε1+iε3)△x\n△z →0Ú(ε2+\niε4)△y\n△z →0. ?˜Ú§k\nf(z + △z) −f(z)\n△z\n= ∂u\n∂x + i∂v\n∂x + (ε1 + iε3)△x\n△z + (ε2 + iε4)△y\n△z\n→∂u\n∂x + i∂v\n∂x\n(\b △z →0ž).\n\u0019f(z)3z = x + iy ∈D?Œ\u0013.\n□"
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n52.4\nCauchy-Riemann•§\u001b4‹I/ª•\n∂u\n∂r = 1\nr\n∂v\n∂θ,\n1\nr\n∂u\n∂θ = −∂v\n∂r\n(4)\nÚ\u0013¼ê\nf ′(z) = e−iθ\u0010∂u\n∂r + i∂v\n∂r).\n(5)"
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ Ï•Cauchy-Riemann•§•∂u\n∂x = ∂v\n∂y Ú∂u\n∂y = −∂v\n∂x§¤±\n∂u\n∂r = ∂u\n∂x\n∂x\n∂r + ∂u\n∂y\n∂y\n∂r = ∂v\n∂y cos θ −∂v\n∂x sin θ,\n∂u\n∂θ = ∂u\n∂x\n∂x\n∂θ + ∂u\n∂y\n∂y\n∂θ = ∂v\n∂y · (−r sin θ) −∂v\n∂x · (r cos θ),\n∂v\n∂r = ∂v\n∂x\n∂x\n∂r + ∂v\n∂y\n∂y\n∂r = ∂v\n∂x cos θ + ∂v\n∂y sin θ,\n∂v\n∂θ = ∂v\n∂x\n∂x\n∂θ + ∂v\n∂y\n∂y\n∂θ = ∂v\n∂x · (−r sin θ) + ∂v\n∂y · (r cos θ),\nÏd§(4)¤á. l\r§\u0013¼ê\nf ′(z) = ∂u\n∂x + i∂v\n∂x = ∂u\n∂r\n∂r\n∂x + ∂u\n∂θ\n∂θ\n∂x + i\n\u0000∂v\n∂r\n∂r\n∂x + ∂v\n∂θ\n∂θ\n∂x\n\u0001\n= ∂u\n∂r\nx\nr + ∂u\n∂θ\n−y\nx2 + y2 + i\n\u0000∂v\n∂r\nx\nr + ∂v\n∂θ\n−y\nx2 + y2\n\u0001\n= ∂u\n∂r cos θ −r∂v\n∂r · −r sin θ\nr2\n+ i\n\u0000∂v\n∂r cos θ + r∂u\n∂r · −r sin θ\nr2\n\u0001\n= (cos θ −i sin θ)\n\u0010∂u\n∂r + i∂v\n∂r) = e−iθ\u0010∂u\n∂r + i∂v\n∂r).\n□"
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.6 ?Ø¼êf(z) = x3 + y3 + x2y2i\u001bŒ\u00135§¿¦ÑŒ\u0013:?\u001b\u0013êº\n)µÏ•\u0013\u0003Ð\u001f¼êu(x, y) = x3 + y3Úv(x, y) = x2y2Ñ3\u0012‡E²¡\nþ??Œ‡§…ÙCauchy-Riemann•§•\n∂u\n∂x = 3x2 = ∂v\n∂y = 2x2y,\n∂u\n∂y = 3y2 = −∂v\n∂x = −2xy2.\n¤±§)\u001a(x, y) = (0, 0)½(−3\n2, 3\n2). l\r§d½n2.8Œ•µ¼êf(z)=\n3z1 = 0Úz2 = −3\n2 + 3\n2i Œ\u0013§…\u0013ê©O•\nf ′(0) =\n\u0010∂u\n∂x + i∂v\n∂x\n\u0011\f\f\f\nz=z1 = 0,\nf ′(−3\n2 + 3\n2i) =\n\u0010∂u\n∂x + i∂v\n∂x\n\u0011\f\f\f\nz=z2\n=\n\u0010\n3x2 + 2xy2i\n\u0011\f\f\f\n(x,y)=(−3\n2,3\n2) = 27\n4 −27\n4 i. □"
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.7 \u0017\u0014\u0012ên ≥1§|^4‹I?Ø˜¼êf(z) = zn\u001bŒ\u00135§¿¦\nÑŒ\u0013:?\u001b\u0013êº\n)µÏ•f(z) = zn = rn(cos nθ + i sin nθ)§¤±\u0013\u0003Ð\u001f¼êu(r, θ) =\nrn cos nθÚv(r, θ) = rn sin nθÑ3\u0012‡E²¡þ??Œ‡§…Ù4‹I/\nª\u001bCauchy-Riemann•§•\n∂u\n∂r = nrn−1 cos nθ = 1\nr\n∂v\n∂θ,\n1\nr\n∂u\n∂θ = −nrn−1 sin nθ = −∂v\n∂r.\n¤á. l\r§d½n2.8Œ•µ˜¼êf(z) = zn3\u0012‡E²¡þ??Œ\n\u0013§…\u0013ê©O•\n(zn)′ = e−iθ\u0010∂u\n∂r + i∂v\n∂r\n\u0011\n= e−iθ · nrn−1einθ = nrn−1ei(n−1)θ = nzn−1. □"
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚5w˜‡EC¼ê)Û\u001bVg.\n½Â2.7 e¼êf(z)3z09z0\u001b,‡\u0019•S??Œ\u0013§K¡f(z)3z0?´)\nÛ\u001b(analytic).\nef(z)3«•DSz˜:)Û§K¡f(z)3DS)Û§½¡f(z)´DS\u001b\n˜‡)Û¼ê(analytic function)½\u001cX¼ê(holomorphic function).\nef(z)3z0Ø)Û§K¡z0´f(z)\u001bÛ:(singular point).\nd½Âw,Œ•µ\n52.6 1) ¼ê3«•S)Û†3«•SŒ\u0013´\u001fd\u001b§\u0002¼ê3˜:?\n)Û'3˜:?Œ\u0013‡¦r\u001bõ.\n2) )Û¼ê\u001boK$ŽÚEÜ$Ž•¤á."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.8 ?Ø©ª‚5¼êw = az + b\ncz + d\u001b)Û5§Ù¥a, b, c, d•E~ê\n…ad −bc̸ = 0.\n)µØ\n¦\u001a©1\u001fu\"\u001b:z = −d\nc\t§d\u0013ê\u001b$Ž{K•µ¼\nêw = az + b\ncz + d3E²¡S??Œ\u0013§…\nw′ = dw\ndz = a(cz + d) −c(az + b)\n(cz + d)2\n= ad −bc\n(cz + d)2.\n¤±§¼êw = az + b\ncz + dØÛ:z = −d\nc\t3E²¡S??)Û.\n□"
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n@oXÛ\u0007ä˜‡EC¼ê3,‡«•S´Ø´)Û\u001bQº\n½n2.9 ¼êf(z) = u(x, y) + iv(x, y)3Ù½Â•DS)Û\u001b¿‡^‡\n´u(x, y)†v(x, y)3DSŒ‡§…÷vCauchy-Riemann•§\n∂u\n∂x = ∂v\n∂y,\n∂u\n∂y = −∂v\n∂x.\n½n2.9\u001b(Øw,Œd½n2.8Ú½Â2.7\u001a\u0014.\n52.7 ½n2.8Ú½n2.9Jø\n\u0007O¼êf(z)3,:´ÄŒ\u0013§3,«•\nS´Ä)Û\u001b~^•{.\nef(z) = u(x, y) + iv(x, y)3 « •DS Ø ÷ vCauchy-Riemann• § §\nKf(z)3DSØ)Û. ef(z) = u(x, y) + iv(x, y)3«•DS÷vCauchy-\nRiemann•§§…u, väk˜\u001eëY \u0013ê§Kf(z)3DS)Û."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.9 y²µ•ê¼êf(z) = ez = ex(cos y + i sin y)3E²¡CS??)\nÛ§…f ′(z) = f(z).\ny²µ Ï•\u0013\u0003Ð\u001f¼êu(x, y) = ex cos yÚv(x, y) = ex sin yÑ3\u0012‡E\n²¡þ??Œ‡§…ÙCauchy-Riemann•§\n∂u\n∂x = ex cos y = ∂v\n∂y,\n∂u\n∂y = −ex sin y = −∂v\n∂x\n¤á. ¤±d½n2.9Œ•µ¼êf(z)3\u0012‡E²¡S??)Û§…\u0013ê•\nf ′(z) = ∂u\n∂x + i∂v\n∂x = ex cos y + iex sin y = f(z).\n□"
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.10 y²µ1) õ‘ª¼êPn(z) = a0zn + a1zn−1 + · · · + an−1z + an ´E\n²¡CS\u001b)Û¼ê.\n2) éêÌŠ¼êln z3Ø\u0016\u0006:ÚK¢¶\u001b²¡S)Û§…éê¼\nêLnz\u001bˆ‡©|3Ø\u0016\u0006:ÚK¢¶\u001b²¡S)Û§…äkƒÓ\u001b\n\u0013êŠ1\nz.\n3) ˜¼êω = zb(b ∈C)\u001bˆ‡©|3Ø\u0016\u0006:ÚK¢¶\u001b²¡S•´)\nÛ\u001b§…(zb)′ = bzb−1.\ny²'\u0016{ü§3‰ÖögC."
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.11 ?Ø¼êw = √z.\n): \u0017z = reiθ§K\n√z = √re\nθ+2kπ\n2\ni,\nk = 0, 1.\nu´§\bk = 0ž§√z = √re\nθ\n2i. \bk = 1ž§√z = −√re\nθ\n2i.\neΩ´d²¡Ø\u0016\u0014¢¶¤•\u001b«•§K3ΩSŒ½Â¼êw = √z\u001bü\n‡)Û©|\nw1(z) = √re\nθ\n2i,\n−π < θ < π,\nw2(z) = √re\nθ+2π\n2\ni = −√re\nθ\n2i,\n−π < θ < π\n\bz3Oxþ•ž§=0 < θ < πž§Karg(w1) = θ\n2 ∈(0, π\n2)§arg(w2) =\nθ\n2 −π ∈(−π, −π\n2)§džw131˜–•§w231n–•§…w1Úw2'\nu\u0006:é¡. \bz3Oxe•ž§=−π < θ < 0ž§Karg(w1) = θ\n2 ∈\n(−π\n2, 0)§arg(w2) = θ\n2 + π ∈(π\n2, π)§džw131o–•§w231\u0013–\n•§…w1Úw2•'u\u0006:é¡."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu´§éw = √z\u001bü‡©|w1(z)Úw2(z)§•Äü‡²¡P1ÚP2§\nrw1(z)Úw2(z)©OwŠ´½Â3²¡P1ÚP2þ\u0016K\u0014¢¶\u0000¤•\u001b«\n•. kr²¡P2˜3²¡P1\u001be¡§,\u0000òü²¡þ÷\u0014¢¶3m§ˆk\nþ÷Úe÷§•\u0000rP1\u001be÷†P2\u001bþ÷ƒ\u001a§rP2\u001be÷†P1\u001bþ÷\nƒ\u001a(•,rP2\u001be÷†P1\u001bþ÷ë\u001až‡BL¥m\u001b²¡§édØ\\•\nÄ)§ù\u0018Ò\b¤\n˜‡-¡§¡•¼êw = √z\u001biù-¡ (Riemann\nsurface)§…3ù‡-¡þw = √z ´üŠ\u001b.\n□"
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nïÄ«•þ\u001b)Û¼ê§•Œ±l,\t˜‡\u000eÝ5•Äe¡\u001b7‡^‡.\n½n2.10 ¼êw = f(x, y) = u(x, y) + iv(x, y)´«•Dþ\u001b˜‡)Û¼\nê\u001b7‡^‡´£w¤zÚ¯z\u001b¤¼êw = ef(z, ¯z) = u(z + ¯z\n2\n, z −¯z\n2i ) +\niv(z + ¯z\n2\n, z −¯z\n2i )¥Ø¹¯z§=\n∂ef\n∂¯z = 0.\ny²µ |^x = z + ¯z\n2\nÚy = z −¯z\n2i\n§\u001aw = ef(z, ¯z) = u(z + ¯z\n2\n, z −¯z\n2i ) +\niv(z + ¯z\n2\n, z −¯z\n2i ). u´\n∂ef\n∂¯z = ∂u\n∂x\n∂x\n∂¯z + ∂u\n∂y\n∂y\n∂¯z + i\n\u0010∂v\n∂x\n∂x\n∂¯z + ∂v\n∂y\n∂y\n∂¯z\n\u0011\n= 1\n2(∂u\n∂x −∂v\n∂y) + i\n2(∂u\n∂y + ∂v\n∂x).\nÏ•¼êw = f(x, y)´«•Dþ\u001b˜‡)Û¼ê§¤±§7÷vCauchy-\nRiemann•§. l\r\n∂ef\n∂¯z = 0.\n□"
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~X§¼êf(z, ¯z) = ¯z3\u0012‡E²¡þ??÷v∂f\n∂¯z = 1§¤±d½\nn2.10•µf(z, ¯z) = ¯z3\u0012‡E²¡þ??Ø)Û.\n~2.12 ?Ø¼êf(z) = x2 −y2 −2xyi\u001b)Û5.\n): |^x = z + ¯z\n2\nÚy = z −¯z\n2i\n§Kk\nef(z, ¯z) = (z + ¯z\n2\n)2 −(z −¯z\n2i\n)2 −2z + ¯z\n2\n· z −¯z\n2i\ni = ¯z2.\nu´§∂ef(z, ¯z)\n∂¯z\n= 2¯z.\nÏd§•k\bz = 0ž§∂ef(z, ¯z)\n∂¯z\n\f\f\f\nz=0 = 0. \bz̸ = 0ž§∂ef(z, ¯z)\n∂¯z̸\n= 0.\n¤±§¼êf(z) = x2 −y2 −2xyi\u0012‡E²¡þ??Ø)Û.\n□"
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.13 ?Ø¼êf(z, ¯z) = z¯z = |z|2\u001b)Û5.\n)µw,§\n∂f\n∂¯z = z.\n•k\bz = 0ž§∂f\n∂¯z\n\f\f\f\nz=0 = 0. \bz̸ = 0ž§∂f\n∂¯z̸ = 0.\n¤±§¼êf(z, ¯z) = |z|2\u0012‡E²¡þ??Ø)Û.\n□"
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n'u¼êw = f(z)3*¿E²¡þÃ¡\u000f:∞\u001b5ŸQº\nŠC†ξ = 1\nz§§rz²¡þ\u001bÃ¡\u000f:z = ∞C¤\nξ²¡þ\u001b\u0006:ξ =\n0§r3\u0016%\u0019•R < |z| < +∞S¼êf(z)\u001b5ŸïÄ=z•3\u0016%\u0019\n•0 < |ξ| < 1\nRSé¼ê\nϕ(ξ) = f(1\nξ) = f(z)\n\u001b5Ÿ?1ïÄ.\n½Â2.8 e¼êϕ(ξ)3ξ = 0?´)Û\u001b(½\u0011áÛÉ\u001b§½æX\u001b)§\nK¡¼êf(z)3z = ∞?´)Û\u001b(holomorphic) (½\u0011áÛÉ\u001b(isolated\nsingularity) §½æX\u001b(meromorphic)). ¼êϕ(ξ)30?\u001eê•\u001a¡•¼\nêf(z)3∞?\u001b\u001eê(order)."
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n)Û¼ê†Ù¢Ü!JÜƒm\u001b'X\n•\n²(/w˜)Û¼ê†NÚ¼ê\u001b'X§·‚Äk5wNÚ¼ê\u001b\n½Â.\n½Â2.9 en\u0003¢C¢Š¼êϕ(x1, x2, · · · , xn)3«•G ⊂Rn Säk\u0013\u001e\nëY\u001b \u0013ê§…÷vLaplace•§\n△ϕ ≜\nn\nX\nk=1\n∂2ϕ\n∂x2\nk\n= 0,\nK¡ϕ(x1, x2, · · · , xn) •«•GS\u001b˜‡NÚ¼ê(harmonic function).\n~X§6NåÆ¥Ñy\u001b6„|\u001b6¼êÚ³¼ê!·>|¥\u001bå¼ê\nÚ³¼ê!96|¥\u001b6¼êÚ§Ý©Ù¼ê\u001fÑ´NÚ¼ê.\nNÚ¼êk˜\n-‡\u001b5Ÿ§ùpØ\\y²§=‰ÑA‡~f. ~X§\n?¿˜‡NÚ¼ê3²£C†!\u001b C†Ú\u0014\u0002C†eE´˜‡NÚ¼\nê. ?¿˜‡NÚ¼ê3Ù½Â•SÑ´1w\u001bÚ)Û\u001b. ?¿˜‡NÚ\n¼êÑk²þŠúª§|^§Œ\u001a\u0014NÚ¼ê\u001br4Š\u0006n!HarnackØ\n\u001fª!Liouville½n\u001f\u001f. (k,\u0015\u001bÖöŒ±gCë•5êÆÔn•§6\n5 ‡©•§6\u001f\u0013á.)"
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\bn = 2ž§·‚kµ\n½n2.11 «•DS\u001b?Û˜‡)Û¼êf(z) = u(x, y) + iv(x, y)\u001b¢\nÜu(x, y)ÚJÜv(x, y)Ñ´DS\u001bNÚ¼ê.\n•\n‰Ñ½n\u001by²§·‚I‡|^˜‡(Øµ«•DS\u001b)Û¼ê\u001b\n\u0013ê•´)Û¼ê§l\räk?¿\u001e\u0013ê(ë„½n3.10§\u001dÖpp78).\n½n2.11\u001by²µ Ï•w = f(z) = u(x, y) + iv(x, y)´)Û¼ê§¤\n±uÚv÷vCauchy-Riemann•§\n∂u\n∂x = ∂v\n∂y,\n∂u\n∂y = −∂v\n∂x.\nl\r§\n∂2u\n∂x2 = ∂2v\n∂y∂x,\n∂2u\n∂y2 = −∂2v\n∂x∂y.\nŠ â ) Û ¼ ê \u001b Œ \u0013 5 Ÿ • §u†vä k ? ¿ \u001e \u001b ë Y \u0013 ê.\n¤\n±§ ∂2v\n∂y∂x =\n∂2v\n∂x∂y. l\r§△u = 0. Ón§△v = 0. \u0019u†vÑ´NÚ\n¼ê.\n□"
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â2.10 ‰½«•DS\u001b˜‡NÚ¼êu(x, y)§¦\u001a\nf(z) = u(x, y) + iv(x, y)\n3D S ) Û § K ¡ N Ú ¼ êv(x, y)´u(x, y)\u001b ˜ ‡\u0001 Ý N Ú\n¼ê(harmonic conjugate).\n½ n2.11L ² µ « •DS \u001b ˜ ‡ ) Û ¼ êf(z)\n=\nu + iv\u001b J\nÜv(x, y)´¢Üu(x, y) \u001b\u0001ÝNÚ¼ê.\n‡ƒ§e®•˜‡NÚ¼\nêu(x, y)(½v(x, y))§KŒ|^Cauchy-Riemann•§¦\u001a,\t˜‡NÚ¼\nêv(x, y)(½u(x, y))§¦\u001a§‚\b¤˜‡)Û¼êf(z) = u + iv."
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.14 \u0017u = x3 −3xy2 + xy§y²µu´˜‡NÚ¼ê§¿¦§\u001b\u0001ÝN\nÚ¼êv¦\u001af(z) = u(x, y) + iv(x, y))Û§…f(0) = iº\ny²¿)µ(1) Ï•u = x3 −3xy2 + xy§¤±ux = 3x2 −3y2 + yÚuy =\n−6xy + x. ?˜Ú§kuxx = 6xÚuyy = −6x. l\r§△u = uxx + uyy =\n6x −6x = 0. Ïd§u´˜‡NÚ¼ê.\n(2)Ï•f(z) = u(x, y) + iv(x, y))Û§¤±Cauchy-Riemann•§\nvx = −uy = 6xy −x,\n(6)\nvy = ux = 3x2 −3y2 + y.\n(7)"
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n){˜µ(‚È©{) Ï•dv = vxdx + vydy = −uydx + uxdy§¤±d(6)\n(7)Œ\u001aµ\n(e¡Ø”\u0012(x0, y0) = (0, 0))\nv(x, y) =\nZ (x,y)\n(x0,y0)\n−uydx + uxdy + C\n(8)\n=\nZ (x,y)\n(0,0)\n(6xy −x)dx + (3x2 −3y2 + y)dy + C\n=\nZ x\n0\n(6x · 0 −x)dx +\nZ y\n0\n(3x2 −3y2 + y)dy + C\n= −x2\n2 + 3x2y −y3 + y2\n2 + C,\nÙ¥C•?¿~ê."
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n){\u0013µ( È©{) 3(6)ü>'uxÈ©§Œ\u001a\nv(x, y) = 3x2y −x2\n2 + ϕ(y),\n(9)\nÙ¥ϕ(y)•y\u001b–½¼ê. u´§\nvy(x, y) = 3x2 + ϕ′(y).\n(10)\n'\u0016(7)Ú(10)Œ\u001aµϕ′(y) = −3y2 + y. ¤±§ϕ(y) = −y3 + y2\n2 + C§Ù\n¥C•?¿~ê. “\\(9)=\u001av(x, y) = −x2\n2 + 3x2y −y3 + y2\n2 + C."
+    },
+    {
+      "page": 37,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 37 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n(3) u´§\nf(z) = u(x, y) + v(x, y)i\n= (x3 −3xy2 + xy) + (−x2\n2 + 3x2y −y3 + y2\n2 + C)i\n= z3 −i\n2z2 + Ci.\nqÏ•f(0) = i§¤±C = 1. Ïd§f(z) = z3 −i\n2z2 + i =•¤¦.\n□\n~~Œ±/Ï)Û¼ênØ5)ûNÚ¼ê\u001b˜\n¯K§'XLaplace•\n§\u001bDirichlet>Š¯K. AO/§NÚ¼ê36NåÆ!>^|nØ\u001f¥\nÑk-‡\u001bA^."
+    },
+    {
+      "page": 38,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 38 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\nMathematica^‡35EC¼ê6¥\u001bA\n^*\nŒ±¦^Mathematica^‡§ïÄõŠ¼ê\u001b©|ƒ•(branch cuts)¯K§\n(\u0002OŽ3A½©|þ\u001bêÆ˜—5.\n¯¢þ§©|ƒ•(branch cuts)´E²¡Cþ˜^-‚£à:ŒU•m!\n4½Œm¤§3T-‚üýõŠ¼êØëY. ••Bå„§©|ƒ•~\n\u0012•†‚½‚ã. ©|ƒ•£=¦d-‚\b¤¤½¡•‚(cut lines)!\u0010\n«(slit)½©|‚(branch lines). ,\n¼ê\u001b©|ƒ•(\bƒé{ü§\rÙ\n¦˜\n¼ê\u001b©|ƒ•K4•E,. L«õŠ¼ê\u001b,˜«•{´¦^i\nù-¡(Riemann surface)§\rš©|ƒ•.\n² • Š ¼ ê√z\u001b © | ƒ • ´(−∞, 0).\né ê ¼ êLn(z)\u001b © | ƒ •\n´(−∞, 0]."
+    },
+    {
+      "page": 39,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 39 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.2 1) ¦©|ƒ•:z = −3?\u001b4• lim\nt→0−Ln(−3+it)Ú lim\nt→0+ Ln(−3+it).\n2) xÑéê¼êLnz3z = 0NC\u001bã”.\n) 1) 3 © | ƒ • : ? ¦ 4 • § Ñ \\ /Limit[Log[−3 + I ∗t], t−>\n0, Direction−\n>\n10 § Œ \u001a Ñ Ñ ( J /−iπ + Log[3]0.\nÑ \\\n/Limit[Log[−3 + I ∗t], t−> 0, Direction−> −10§Œ\u001aÑÑ(J\n/iπ + Log[3]0. Ñ\\/Limit[Log[−3 + I ∗t], t−> 0, Direction−> 00§\nŒ\u001aÑÑ(J/iπ + Log[3]0.\n2) ©OÑ\\/Plot[Re[Log[z]], Im[Log[z]], {z, −3, 3}, PlotStyle−> Thick,\nPlotLegends−> Re[Log[z]], Im[Log[z]]]0 Ú Ñ \\ /Plot3D[Log[x + I ∗\ny], {x, −3, 3}, {y, −2, 2}]0§Œ\u001aeã."
+    },
+    {
+      "page": 40,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 40 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/{Plot3D[Re[Log[x + Iy]], {x, −3, 3}, {y, −2, 2}], Plot3D[Im[Log[x +\nIy]],\n{x, −3, 3}, {y, −2, 2}], Plot3D[Re[Log[x + Iy]] + I ∗Im[Log[x +\nIy]], {x, −3, 3}, {y, −3, 3}]}0§Œ\u001aeã.\nŒ±w\u0014y = 0, x ≤0?\u001b©|ƒ•§3ƒ•:z = 0?Ñy\n1\u0013“."
+    },
+    {
+      "page": 41,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 41 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/data2 = Table[{Re[Log[x + Iy]], Im[Log[x + Iy]]},\n{x, −1, 1, 0.1}, {y, −1, 1, 0.1}]; ListPlot[data2]0§Œ\u001aeã.\n□"
+    },
+    {
+      "page": 42,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 42 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.14 ¦e\u000f¼ê\u001b\u0013¼ê½3‰½:z0?\u001b\u0013êŠ.\n1) e3z2+5z+6 cot(z). 2) (9z8 + 3z5 + 2z2 + 11) sin(7z). 3) 4z + 5i + 1\nz2 + 3\n.\n4) ln(1 + cos(3z))§z0 = i.\n5)\nsin(4z)\n(z + 2)2(z + i)§z0 = 1.\n6) cos 3\nz§z0 =\n1 + i.\n) 1) Ñ\\/D[Exp[3 ∗z∧2 + 5 ∗z + 6] ∗Cot[z], z]0§Œ\u001aÑÑ\u001b(J\n/e6+5z+3z2(5 + 6z) cot(z) −e6+5z+3z2 csc2(z)0.\n2) Ñ\\/D[(9 ∗z∧8 + 3 ∗z∧5 + 2 ∗z∧2 + 11) ∗Sin[7 ∗z], z]0§Œ\u001aÑÑ\u001b\n(J\n/7(11 + 2z2 + 3z5 + 9z8) cos(7z) + (4z + 15z4 + 72z7) sin(7z)0."
+    },
+    {
+      "page": 43,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 43 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) Ñ \\ /D[(4 ∗z + 5 ∗I + 1)/(z∧2 + 3), z]0 § Œ \u001a Ñ Ñ \u001b ( J\n/−2z(1 + 5i + 4z)\n(3 + z2)2\n+\n4\n3 + z20.\n4) Ñ \\ /D[Log[1 + Cos[3 ∗z]], z]/.{z−> I}0 § Œ \u001a Ñ Ñ \u001b ( J\n/−3i sinh(3)\n1 + cosh(3)0.\n5) Ñ\\/D[Sin[4 ∗z]/((z + 2)∧2 ∗(z + I)), z]/.{z−> 1}0§Œ\u001aÑÑ\u001b(\nJ\n/(2\n9 −2i\n9 ) cos 4 −( 1\n27 −5i\n54) sin 40.\n6) Ñ\\/D[Cos[3/z], z]/.{z−> 1 + I}0§Œ\u001aÑÑ\u001b(J/−3\n2 sinh(3\n2 +\n3i\n2 )0. 2Ñ\\/D[Cos[3/z], z]/.{z−> 1 + I}//N0§Œ\u001a/−0.225929 −\n3.51978i0.\n□"
+    },
+    {
+      "page": 44,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 44 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.15 ?Øe\u000f¼ê\u001bŒ\u00135Ú)Û5.\n1) xy2 + ix3y.\n2) 3x3 −9xy2 + 5 + (9x2y −3y3)i.\n) 1) dK¿Ø”\u0017f(z) = u(x, y) + iv(x, y) = xy2 + ix3y§=u(x, y) =\nxy2Úv(x, y) = x3y.\nÄk§Ñ\\/D[x ∗y∧2, {{x, y}}]0Ú/D[x∧3 ∗\ny, {{x, y}}]0§©OŒ\u001aÑÑ\u001b(J/{y2, 2xy}0Ú/{3x2y, x3}0§\n=ux = y2§uy = 2xy Úvx = 3x2y§vy = x3.\nÙg§|^Cauchy-\nRiemann•§^‡ux = vyÚuy = −vxŒ\u001a\ny2 = x3,\n2xy = −3x2y.\nÑ\\/Solve[y∧2 == x∧3 && 2 ∗x ∗y == −3 ∗x∧2 ∗y, {x, y}]0§Œ\u001a\nÑÑ/{{x−> −(2/3), y−> −(2/3)I ∗Sqrt[2/3]}, {x−> −(2/3), y−>\n2/3I ∗Sqrt[2/3]}, {x−> 0, y−> 0}}0. ¤±§¼êf(z)=3:z1 =\n−2\n3 −\nr\n8\n27i§z2 = −2\n3 +\nr\n8\n27i§z3 = 0Œ\u0013."
+    },
+    {
+      "page": 45,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 45 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n•\u0000§|^\u0013¼êf ′(z) = ux + ivx = y2 + 3x2yiLˆª§©OÑ\\/y∧2 +\n3∗x∧2∗y∗I/.{x−> 2/3, y−> −Sqrt[8/27]}0!/y∧2+3∗x∧2∗y∗I/.{x−>\n2/3, y−> Sqrt[8/27]}0!/y∧2 + 3 ∗x∧2 ∗y ∗I/.{x−> 0, y−> 0}0§\nŒ\u001a\nf ′(z1) = 8\n27 −8\n9\nr\n2\n3i,\nf ′(z2) = 8\n27 + 8\n9\nr\n2\n3i,\nf ′(z3) = 0.\n2) dK¿Ø”\u0017f(z) = u(x, y)+iv(x, y) = 3x3 −9xy2 +5+(9x2y −3y3)i§\n=u(x, y) = 3x3 −9xy2 + 5Úv(x, y) = 9x2y −3y3. Äk§Ñ\\/D[3 ∗\nx∧3 −9 ∗x ∗y∧2 + 5, {{x, y}}]0Ú/D[9 ∗x∧2 ∗y −3 ∗y∧3, {{x, y}}]0§\n©OŒ\u001aÑÑ\u001b(J/{9x2 −9y2, −18xy}0Ú/{18xy, 9x2 −9y2}0§\n=ux = 9x2 −9y2§uy = −18xy Úvx = 18xy§vy = 9x2 −9y2. Ùg§|\n^Cauchy-Riemann•§^‡ux = vyÚuy = −vxŒ\u001a\n9x2 −9y2 = 9x2 −9y2,\n−18xy = −(18xy).\n¤±§¼êf(z)3E²¡Cþ??Œ\u0013§•3E²¡Cþ??)Û§…\u0013\n¼êf ′(z) = ux + ivx = 9x2 −9y2 + 18xyi = 9(x + iy)2 = 9z2."
+    },
+    {
+      "page": 46,
+      "heading": "工程数学课件 2c 第二章 解析函数·复变函数的可导性和解析性",
+      "text": "EC¼ê\u001bŒ\u00135Ú) . . .\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 46 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd\t§Œ±?1\u0006¼ê\u001a\by. eÑ\\/Integrate[9 ∗z∧2, z]0Œ\u001aÑÑ(\nJ/3z20. ½öÑ\\/Derivative[−1][Function[z, 9 ∗z∧2]]0Œ\u001aÑÑ(J\n/Function[z, 3z3]0. ½öÑ\\/DSolve[f ′[z] == 9 ∗z∧2, f, z]0Œ\u001aÑÑ\n(J\n{{f−> Function[{z}, 3z3 + C[1]]}}.\ne2N\\Ð©^‡f(0) = 5§Ñ\\/DSolve[{f ′[z] == 9 ∗z∧2, f[0] ==\n5}, f, z]0Œ\u001aÑÑ(J/{{f−> Function[{z}, 5 + 3z3}}0§=\u0006¼\nêf(z) = 3z3 + 5.\n□"
+    }
+  ]
+}

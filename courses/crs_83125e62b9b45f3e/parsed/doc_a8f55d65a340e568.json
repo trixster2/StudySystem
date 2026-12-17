@@ -1,0 +1,385 @@
+{
+  "document_id": "doc_a8f55d65a340e568",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c10\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1\u0013Ù"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\u0013Ù\n)Û¼ê\n\n1˜! Eê\u000f\n\n1\u0013! EC¼ê\u001b4•ÚëY5\n\n1n! EC¼ê\u001bŒ\u00135Ú)Û5\n\n1o! \u0001/N\u0013"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\n\u0001/N\u0013\n1.1.\n\u0001/N\u0013\u001b½Â\n\u0017z²¡S˜^k•ëY-‚γ : z = z(t)(α ≤t ≤β)§Ù\u0014•\u0012tOŒ\nž:z£Ä••. ez′(t0)̸ = 0§t0 ∈(α, β)§K•þz′(t0)†γƒƒu:z0 =\nz(t0).\n•‚P0P\u001b\u0014•£éAutOŒž••¤†z(t0 + △t) −z(t0)\n△t\n\u001b••ƒ\nÓ§\b(÷γþ)P →P0ž§•‚P0P\u001b4• ˜Ò´γþP0?\u001bƒ‚. u\n´§z′(t0) = lim\n△t→0\nz(t0 + △t) −z(t0)\n△t\n†γƒƒuz0…••†γ\u001b\u0014•˜—."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5½: z′(t0)\u001bþã•••γþz0?ƒ‚\u001b••§Kk\n1) Arg z′(t0)Ò´γþ:z0?ƒ‚\u001b\u0014•†x¶\u0014•ƒm\u001bY\u000e§=\nArg z′(t0) = ∠(z′(t0), −→\nox).\n2) ƒ\u0002u˜:\u001bü^-‚γ1†γ2\u0014•ƒm\u001bY\u000eÒ´γ1†γ2 3\u0002:?\u001b\nü^ƒ‚\u0014•ƒm\u001bY\u000e.\n½n2.12 \u0017¼êw = f(z)3«•DS)Û§:z0 ∈D…f ′(z0)̸ = 0§KN\n\u0013w = f(z)3z0äk5Ÿµ\n1) \u0002\u000e5(perseveration of angles)µLz0\u001bü^-‚\u001bY\u000e‹N\u0013\u0000¤\u001a\nü-‚m\u001bY\u000e3Œ\u0002Ú••þ\u0002±ØC.\n2) \u001b Ç(scale factors)ØC5 µLz0\u001b?˜^-‚\u001b\u001b Çþ•|f ′(z0)|\n\r†Ù/GÚ••Ã'."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ 1) \u0017γ : z = z(t)•z²¡SLz0\u001b˜^k•1w-‚§Ù¥t ∈\n[α, β]§z0 = z(t0)§z′(t0)̸ = 0§t0 ∈(α, β)§Ù\u0014•éAutOŒ\u001b•\n•.KN\u0013w = f(z)r-‚γ N¤w²¡SLw0 = f(z0)\u001b˜^k•1\nw-‚Γ : w = f(z(t))§Ù¥t ∈[α, β]§Ù\u0014•éAutOŒ\u001b••\n…w′(t0) = f ′(z0)z′(t0)̸ = 0. u´§3Γþ:w0?kƒ‚•3…\nArg w′(t0) = Arg\n\u0010\nf ′(z0)z′(t0)\n\u0011\n= Arg f ′(z0) + Arg z′(t0)\n½Arg w′(t0) −Arg z′(t0) = Arg f ′(z0).\nÏd§i)Ø•\"\u001b\u0013êf ′(z0)\u001bË\u000eArg f ′(z0) ´-‚γ²Lw = f(z)N\u0013\n\u00003z0?\u001b=Ä\u000e(angle of rotation)(n)•µ\u00065ƒ‚\u001b\u0014•†N\u0013\u0000\u001b\nƒ‚\u001b\u0014•ƒm\u001bY\u000e). ii)=Ä\u000e\u001bŒ\u0002†••‹-‚γ\u001b/G†••Ã\n'."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u0017-‚γ1†γ2ƒ\u0002uz0§Ù¥\nγj : z = zj = zj(t),\nt ∈[α, β],\nj = 1, 2\n…z0 = z1(t0) = z2(t′\n0)§t0, t′\n0 ∈(α, β).\n¤ ± § N \u0013w = f(z)r -\n‚γ1Úγ2©ON¤w²¡Sƒ\u0002uw0 = f(z0)\u001bü^-‚\nΓj : w = wj = f(zj(t)),\nÙ¥t ∈[α, β]Új = 1, 2. u´§\nArg w′\n1(t0) −Arg z′\n1(t0) = Arg f ′(z0) = Arg w′\n2(t′\n0) −Arg z′\n2(t′\n0)\n½\nArg w′\n2(t′\n0) −Arg w′\n1(t0) = Arg z′\n2(t′\n0) −Arg z′\n1(t0).\nÏd§\u0002±ü-‚m\u001bY\u000e\u001bŒ\u0002†••ØC(=\u0002\u000e5)."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ 2) )º|f ′(z0)|\u001bAÛ¿Â\n\u0017z −z0 = reiθ§w −w0 = ρeiϕ§△s =\n⌢\nz0z§△σ =\n⌢\nw0w§\nw −w0\nz −z0\n= f(z) −f(z0)\nz −z0\n= ρeiϕ\nreiθ = △σ\n△s · ρ\n△σ · △s\nr ei(ϕ−θ),\nu´§d lim\nz→z0\nρ\n△σ = 1 = lim\nz→z0\n△s\nr •\n|f ′(z0)| = lim\nz→z0\n△σ\n△s.\n¡•-‚γ3z0\u001b\u001b Ç(scale factors)§†-‚γ\u001b/G§••Ã'(=\u001b\n ÇØC). □"
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â2.11 \u00173z0\u001b,\u0019•S¼êw = f(z)´˜˜\u001b§…3z0?äk\u0002\u000e5\nÚ\u001b Ç\u001bØC5§K¡N\u0013w = f(z)3z0´\u0001/\u001b(conformal).\neN\u0013w = f(z)3DS\u001bz˜:Ñ´\u0001/\u001b§K¡w = f(z)´«•DS\u001b\n˜‡\u0001/N\u0013(conformal mapping).\n½n2.13 e¼êw = f(z)3z0?)Û…f ′(z0)̸ = 0§KN\u0013w = f(z)3z0´\n\u0001/\u001b§…Arg f ′(z0) L«TN\u00133z0\u001b=Ä\u000e§|f ′(z0)|L«\u001b Ç.\ne)Û¼êw = f(z)3DS??kf ′(z)̸ = 0§KN\u0013w = f(z)´DS\u001b˜\n‡\u0001/N\u0013."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡‰Ñ˜‡(Øµ\n~2.15 ef(z) = u + iv´˜‡)Û¼ê§…f ′(z)̸ = 0§K\u001fŠ-‚\nxu(x, y) = C1Úv(x, y) = C27pƒ\u0014\u0002§Ù¥C1ÚC2•~ê.\ny²µ Ï•f(z) = u + iv)Û§¤±f ′(z) = vy −iuy̸ = 0. Ïd§uyÚvy7\nØ\u001c•\".\ne3-‚u(x, y) = C1Úv(x, y) = C2\u001b\u0002:(x, y)?uyÚvyÑØ•\"§K\ndÛ¼ê\u001b•3½n•µux + uy\ndy\ndx\n\f\f\f\nu(x,y)=C1 = 0Úvx + vy\ndy\ndx\n\f\f\f\nv(x,y)=C2 =\n0. u´§-‚u(x, y) = C1Úv(x, y) = C23\u0002:(x, y)?\u001bƒ‚\u0012Ç©\nO•dy\ndx\n\f\f\f\nu(x,y)=C1 = −ux\nuy\nÚdy\ndx\n\f\f\f\nv(x,y)=C2 = −vx\nvy\n. ¤±dCauchy-Riemann•\n§ux = vyÚuy = −vx•µdy\ndx\n\f\f\f\nu(x,y)=C1 · dy\ndx\n\f\f\f\nv(x,y)=C2 = (−ux\nuy\n) · (−vx\nvy\n) = −1.\nÏd§-‚u(x, y) = C1Úv(x, y) = C23\u0002:(x, y)?ƒp\u0014\u0002."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\neuy = 0§Kvy̸ = 0. u´-‚v(x, y) = C23\u0002:?\u001bƒ‚´Y²\u001b§\r\n-‚u(x, y) = C13\u0002:?\u001bƒ‚´R†\u001b§Ïd-‚xpƒ\u0014\u0002.\naq/§evy = 0§Kuy̸ = 0. u´-‚u(x, y) = C13\u0002:?\u001bƒ‚´Y\n²\u001b§\r-‚v(x, y) = C23\u0002:?\u001bƒ‚´R†\u001b§Ïd-‚xpƒ\u0014\n\u0002.\n□\nd~2.15•µ²¡6„|¥\u001b6‚Ú\u001f³‚!·>|¥\u001b>å‚Ú\u001f³\n‚Ñ´ƒp\u0014\u0002\u001b."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.2.\n©ª‚5N\u0013\n©ª‚5N\u0013´\u0001/N\u0013¥'\u0016{ü§\u0002é-‡\u001b˜aN\u0013§äkš~\n2•\u001bA^.\n½Â2.12 \u0017a, b, c, d ∈C…ad −bc̸ = 0§¡\nw = S(z) = az + b\ncz + d\n•©ª‚5N\u0013 (fractional linear mapping)§q¡V‚5N\u0013(bilinear map-\nping) ½ð'¿dN\u0013(M¨obius mapping).\n\bEêa, b, c, d ∈C÷vad −bc = 0ž§N\u0013w = S(z) = az + b\ncz + d÷vdw\ndz =\n0§džw ≡~ê§='Šaz + b\ncz + dð•~ê. dž§N\u0013w = S(z)rØ\n\u0016z̸ = −d\nc\u001bE²¡CN\u0013¤w²¡þ˜:.\n52.8 1) eλ ∈C…λ̸ = 0§Kdw ↔\n\u0010 a\nb\nc\nd\n\u0011\n•µw ↔λ\n\u0010 a\nb\nc\nd\n\u0011\n. ¯¢\nþ§¤k\u001b©ª‚5N\u0013\b¤\u001b8Üƒ'u˜„‚5+GL(2, C)."
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) d©ª‚5N\u0013w = S(z) = az + b\ncz + d•z =\ndw −b\n−cw + a§¤±©ª‚5\nN\u0013w = S(z) = az + b\ncz + d\u001b_N\u0013w = S−1(z)•´˜‡©ª‚5N\u0013§\n…S−1(z) ↔\n\u0010 d\n−b\n−c\na\n\u0011\n.\n3)ü‡©ª‚5N\u0013\u001bEÜ§•´˜‡©ª‚5N\u0013.\n¯¢þ§N\u0013w = αξ + β\nγξ + δ (αδ −βγ̸ = 0)†ξ = α′z + β′\nγ′z + δ′ (α′δ′ −β′γ′̸ = 0)E\nÜŒ\u001aw = az + b\ncz + d…ad −bc = (αδ −βγ)(α′δ′ −β′γ′)̸ = 0.\n4) \u0013êdw\ndz = S′(z) = ad −bc\n(cz + d)2 `²\n•›^‡/ad −bc̸ = 00\u0002y\nN\n\u0013\u001b\u0002\u000e5§…Ø\nz̸ = −d\nc \tS′(z)̸ = 0. (ÄK§dw\ndz = 0§Kkw ≡~ê.\nu´§N\u0013w = S(z)rC²¡N\u0013¤w²¡þ˜:.)"
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5) 5¿\u0014E¥¡S2 ∼= C ∪{∞}§Ö¿½ÂS(∞) = a\nc(c̸ = 0)½S(∞) =\n∞(c = 0)ÚS(−d\nc) = ∞. l\r§S : S2 →S2´˜‡V\u0013.\n6)Œr˜‡˜„/ª\u001b©ª‚5N\u0013©)¤˜\n{üN\u0013\u001bEÜ.\n¯¢þ§N\u0013w = αξ + β\nγξ + δ Œz•\nw = (β −αδ\nγ )\n1\nγξ + δ + α\nγ .\nu´§-ξ1 = γξ + δ§ξ2 = 1\nξ1\n§K\nw = (β −αδ\nγ )ξ2 + α\nγ ."
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚5ïÄn«AÏN\u0013µ\ni)²£(translation)\nw = z + b¶\nii)ê¦(multiplication by a)\nw = az¶\niii) ‡ü(reciprocal transformation or inversion by the unit circle)\nw = 1\nz.\ny3·‚©O5wµ\ni) w = z + b´²£N\u0013§3*¿E²¡þ˜˜éA§w′ = (z + b)′ = 1̸ = 0\n(z̸ = ∞)¶\bz = ∞ž§w = ∞. ©OŠ‡üC†ξ = 1\nzÚη = 1\nw§u´η =\n1\nw =\n1\nz + b =\n1\n1\nξ + b =\nξ\n1 + bξ 3ξ = 0?)Û…η′|ξ=0 =\n1\n(1 + bξ)2\n\f\f\f\nξ=0 =\n1̸ = 0. ¤±§η3ξ = 0?\u0001/§=w = z + b3z = ∞?\u0001/. l\r§w =\nz+b3C∪{∞}þ\u0001/§w,ò\u000b±|z−z0| = RN¤\u000b±|w−(z0+b)| = R."
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nii) w = az (a̸ = 0)´˜‡^=†\u001b N\u0013§-z = reiθ§a = λeiα§Kw =\nrλei(θ+α)´˜‡krz^=α\u000eÝ§2ò|z|\u001b•£½ á¤\u0014λ = |a|\u0015\u001b\nN\u0013. 3*¿E²¡þ˜˜éA§w′ = a̸ = 0 (z̸ = ∞)¶\bz = ∞ž§w =\n∞. ©OŠ‡üC†ξ = 1\nzÚη = 1\nw§u´η = 1\nw = 1\naz = 1\naξ3ξ = 0?\n)Û…η′|ξ=0 = 1\na̸ = 0. ¤±§η3ξ = 0?\u0001/§=w = az3z = ∞?\n\u0001/. l\r§w = az3C ∪{∞}þ\u0001/§w,ò\u000b±|z −z0| = RN¤\u000b\n±|w −az0| = R|a|.\niii) w = 1\nz´‡üC†§3*¿E²¡þ˜˜éA§-w1 = 1\n¯z§w = w1^\nAÛ•{lzŠÑw§='u˜®•\u000b±\u001b˜éé¡:."
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â2.13 \u0017γ´±:O(z = z0)•¥%§r•Œ»\u001b\u000b±|z −z0| = r.\nγ : |z −z0| = r\n3±:O•å:\u001b˜^Œ†‚þ§ekü:P, P ′÷v|OP| · |OP ′| = r2§\nK¡P, P ′'u\u000b±γ•é¡:(symmetric points). 5½: Ã¡\u000f:∞\u001bé¡\n:´\u000b%O.\n\u0017P3γ\t§lPŠ\u000b±γ\u001bƒ‚PT§T•ƒ:§dTŠŒ†‚OP\u001bR\n†‚TP ′\u0002OPuP ′§KP†P ′p•é¡:(Ï•△OP ′T ∽△OTP§¤\n±|OP| · |OP ′| = |OT|2 = r2)."
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u0017z = reiθ§XÛŠÑw = 1\nzQº\n¯¢þ§-w1 = 1\n¯z = 1\nreiθ§K|z| · |w1| = 1§=z†w1'u|z| = 1é¡.\nu´§w = w1 = 1\nre−iθ§=w1†w'u¢¶é¡. Ïd§|^é¡5lzŠ\nÑw1§2ŠÑw=Œ."
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5¿\u0014w′ = −1\nz2̸ = 0 (z̸ = 0, ∞). 3z = 0, ∞?´Ä\u0001/Qº\n5½: ü^\u001b•Ã¡\u000f\u001b-‚(½†‚) 3∞?\u001bY\u000e§\u001fu§‚3N\n\u0013ξ = 1\nze¤N¤\u001bL\u0006:ξ = 0\u001bü^–-‚\u001bY\u000e.\nÏ•w = 1\nz = ξ 3ξ = 0?)Û…w′|ξ=0 = 1̸ = 0§¤±§w = 1\nz3z = ∞?\n\u0001/. qÏ•_C†z = 1\nw 3w = ∞?\u0001/§¤±w = 1\nz3z = 0?\u0001/.\nl\r§w = 1\nz3C ∪{∞}þ\u0001/."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n·K z1, z2´˜é'u\u000b±γ : |z −z0| = R\u001bé¡:\u001b¿‡^‡´²\nLz1, z2\u001b?Û\u000b±Γ†γ\u0014\u0002.\ny²µ(7‡5) lz0ŠΓ\u001bƒ‚§ƒ:•z′. dƒ•‚½nÚé¡:½Â\n•µ\n|z′ −z0|2 = |z0 −z1| · |z0 −z2| = R2.\n\u0019§|z′−z0| = R =z′3γþ…Γ\u001bƒ‚z′−z0´γ\u001bŒ». ¤±§\u000b±Γ†γ\u0014\n\u0002.\nAÏ/§é²Lz1, z2\u001b†‚l(w¤*¿E²¡þŒ»•Ã¡Œ\u001b\u000b±)§\nØ”\u0017§†\u000b±γ\u001bü\u0002:©O•z3Úz4. Ï•z1, z2´˜é'u\u000b±γ \u001b\né¡:§¤±†‚l7²L\u000b%z0§=z3z4´\u000b±γ\u001b†». Ïd§AÏ\u000b\n±l†γ\u0014\u0002. e\u000b±γòz¤†‚§KdAÛÆ•§w,(Ø¤á."
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n(¿©5) \u0017Γ´²Lz1, z2…†γ\u0014\u0002\u001b?˜\u000b±§Kë\u001az1, z2\u001b†‚l(w\n¤*¿E²¡þŒ»•Ã¡Œ\u001b\u000b±)Š•AÏœ/7†γ\u0014\u0002§Ø”\u0017\n†‚l†\u000b±γ\u001bü\u0002:©O•z3Úz4§Kz3z4´\u000b±γ\u001b†»§=z03†\n‚lþ.\né˜„œ/§\u0017\u000b±Γ†γ\u001b\u0002:•z′Úz′′§¿ë\u001az0z′Úz0z′′§KΓ†γ3\n\u0002:z′Úz′′?\u0014\u0002§=\u000b±γ\u001bŒ»z0z′Úz0z′′Ò´\u000b±Γ\u001bƒ‚. 2é\u000b\n±Γ|^ƒ•‚½n§Œ\u001a|z1 −z0| · |z2 −z0| = R2. l\r§z1, z2´˜é'\nu\u000b±γ : |z −z0| = R\u001bé¡:.\ne\u000b±γòz¤†‚§KdAÛÆ•§(Ø•¤á.\n□"
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â2.14 \u0017z1, z2, z3, z4´*¿E²¡þØÓ\u001bo:§r'Š\nz1 −z3\nz2 −z3\n: z1 −z4\nz2 −z4\n= (z1 −z3)(z2 −z4)\n(z1 −z4)(z2 −z3)\n¡•z1, z2, z3, z4\u001b\u0002'(cross ratio)§P•(z1, z2, z3, z4).\nw,§\n(∞, z2, z3, z4) =\n1\nz2 −z3\n:\n1\nz2 −z4\n,\n· · ·\nN\u0013(z, z2, z3, z4) : z 7→\nz −z3\nz2 −z3\n:\nz −z4\nz2 −z4\n´©ª‚5N\u0013§òz2 7→\n1§z3 7→0§z4 7→∞."
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu´§·‚k˜„©ª‚5N\u0013\u001bXe5Ÿµ\n½n2.14 ©ª‚5N\u00133*¿E²¡þ´˜˜éA\u001b§…äk\n1) \u0002\u000e5¶\n2) \u0002\u000b5¶\n3) \u0002é¡5 (=z1, z2´'u\u000b±γ\u001b˜éé¡:§²©ª‚5N\u0013w =\nf(z)\u001b–:w1, w2•´'uγ\u001b–-‚γ′ \u001b˜éé¡:)¶\n4) \u0002\u0002'5.\ny²µ Šâ52.8¥\u001b5)Úþãé©ª‚5N\u0013©)•n«AÏN\u0013\u001b©\nÛ§K©ª‚5N\u00133*¿E²¡C ∪{∞}þ´˜˜éA\u001b.\n1) ®dc¡n«AÏN\u0013y²L§¤y."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) Äk§N\u0013w = az + b (Ù¥a̸ = 0)òz²¡S\u001b˜‡\u000b±|z −z0| = R\n( ½¯zz + ξ¯z + ¯ξz + q = 0§Ù¥~êξ ∈C§~êq ∈R)N\u0013¤w²¡S\n\u001b|w−(b+az0)| = |a|R ( ½ ¯ww+(ξa−b) ¯w+ξa −bw+|a|2q+|b|2−ξa¯b−ξab =\n0)§=”-‚E´˜‡\u000b±.\nÙg§·‚Œ±r†‚w¤*¿E²¡þŒ»•Ã¡Œ\u001b\u000b±. u´§N\n\u0013w = az+b(Ù¥a̸ = 0)òz²¡S\u001b˜^†‚¯ξz+ξ¯z+q = 0 (Ù¥ξ̸ = 0•\nE~ê§q•¢~ê) N\u0013¤aξw + aξ ¯w + |a|2q −aξ¯b −ξab = 0§=”-‚\nE´˜‡†‚.\n•\u0000§·‚5wN\u0013w = 1\nz\u001b\u0002\u000b5.\nN\u0013w = 1\nz òz²¡S\u001b˜‡\u000b±¯zz + ξ¯z + ¯ξz + q = 0 (Ù¥~êξ ∈C§\n~êq ∈R)N\u0013¤w²¡S\u001bq ¯ww + ξw + ¯ξ ¯w + 1 = 0. u´§\bq̸ = 0ž§\nN\u0013w = 1\nz ò\u000b±¯zz + ξ¯z + ¯ξz + q = 0 N\u0013¤\u000b± ¯ww + ξ\nqw +\n¯ξ\nq ¯w + 1\nq = 0.\n\bq = 0ž§N\u0013w = 1\nz ò\u000b±¯zz+ξ¯z+ ¯ξz = 0 N\u0013¤†‚ξw+ ¯ξ ¯w+1 = 0."
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nN\u0013w = 1\nz òz²¡S\u001b˜^†‚ξ¯z + ¯ξz + q = 0 (Ù¥š\"~êξ ∈C§\n~êq ∈R)N\u0013¤w²¡S\u001bq ¯ww + ξw + ¯ξ ¯w = 0. u´§\bq̸ = 0ž§N\n\u0013w = 1\nz ò†‚ξ¯z+ ¯ξz+q = 0 N\u0013¤\u000b± ¯ww+ξ\nqw+\n¯ξ\nq ¯w = 0. \bq = 0ž§\nN\u0013w = 1\nz ò†‚ξ¯z + ¯ξz = 0 N\u0013¤†‚ξw + ¯ξ ¯w = 0.\n¤±§N\u0013w = 1\nzòz²¡S\u001b˜‡\u000b±½˜^†‚N\u0013\u0000\u001b”-‚E´\n˜‡\u000b±½˜^†‚.\n3) \u0017L:w1, w2\u001b?˜\u000b±C′´²L:z1, z2 \u001b\u000b±Cd©ª‚5N\u0013w =\nf(z)N\u0013\u0000¤¤. Ï•z1, z2´'u\u000b±γ\u001b˜éé¡:§¤±§d·\nK•§C†γ\u0014\u0002. 2|^þ¡1)¤y©ª‚5N\u0013w = f(z)\u001b\u0002\u000e5\n•§C′†γ′•\u0014\u0002. Ïd§2d\u000b±C\u001b?¿5Ú·K•µw1, w2•´˜é\n'u\u000b±γ′\u001bé¡:."
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4) é ? ¿ \u001b © ª ‚ 5 N \u0013T\n=\ng(z)Ú ? ¿ \u001b o ‡ Ø Ó \u001b\n:z1, z2, z3, z4§ N \u0013(z, Tz2, Tz3, Tz4) rTz2, Tz3, Tz4C ¤1, 0, ∞.\nd\n\t § eSz\n=\n(z, z2, z3, z4)§ K N \u0013S rz2, z3, z4C ¤1, 0, ∞.\nl\n\r§ST −1rTz2, Tz3, Tz4C¤1, 0, ∞. Ïd§\n(Tz1, Tz2, Tz3, Tz4) = ST −1(Tz1) = Sz1 = (z1, z2, z3, z4).\n□\n52.9 1) d½n2.14y²2) \u001bL§•§3©ª‚5N\u0013e§e‰½\u001b\u000b±\n½†‚þvk:N\u0013¤∞§K§ÒN\u0013¤Œ»•k•\u001b\u000b±. ek˜‡:\nN\u0013¤∞§K§ÒN\u0013¤†‚.\n2) ½n2.14¥\u001by²2) •Œ±¢z•R2þ²¡†\u000e‹I(x, y)5?Ø."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\néN\u0013w = 1\nz.\n-z = x + iy§w = u + iv. u´§u =\nx\nx2 + y2§v =\n−y\nx2 + y2Úx =\nu\nu2 + v2§y =\n−v\nu2 + v2. Ïd§N\u0013w = 1\nzòR2þ\u000b•§a(x2 + y2) + bx +\ncy + d = 0 (Ù¥a, b, c, d ∈R) N\u0013¤•§d(u2 + v2) + bu −cv + a = 0.\nw,§\ba̸ = 0Úd̸ = 0ž§N\u0013w = 1\nzò\u000b±a(x2 +y2)+bx+cy +d = 0N\n¤\u000b±d(u2 + v2) + bu −cv + a = 0.\n\ba̸ = 0Úd = 0ž§N\u0013w = 1\nzò\u000b±a(x2 + y2) + bx + cy = 0N¤†\n‚bu −cv + a = 0.\n\ba = 0Úd̸ = 0ž§N\u0013w = 1\nzò\u000b±bx+cy +d = 0N¤\u000b±d(u2 +v2)+\nbu −cv = 0.\n\ba = 0Úd = 0ž§N\u0013w = 1\nzò\u000b±bx + cy = 0N¤\u000b±bu −cv = 0.\n□"
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n·‚•\u0017§©ª‚5N\u0013äk\u0002\u000b5§Uòz²¡þ\u001b˜‡\u000b±½˜^\n†‚N\u0013¤w²¡þþ\u001b˜‡\u000b±½˜^†‚. ‡ƒ§UØUé\u0014˜‡N\n\u0013w = f(z)§$–´©ª‚5N\u0013w = S(z)§òz²¡þ\u001b‰½\u000b±γN\n\u0013¤w²¡þ\u001b‰½\u000b±γ′Qº\nlAÛÆ¥·‚•\u0017§²¡þ?¿Ø\u0001‚\u001bn:Ž˜(½˜‡\u000b±. \b\n,§\u0001‚\u001bn:•Ž˜(½˜^†‚. \bÙ¥k˜:´Ã¡\u000f:∞\u001b\nAÏœ/e§•´ù\u0018. u´§·‚Œ±À\u0012z²¡‰½\u000b±γþ\u001bn\n:z1, z2, z3Úw²¡þ‰½\u000b±γ′þ\u001bn:w1, w2, w3§\bE˜‡N\u0013w =\nf(z)÷v\nf(z1) = w1,\nf(z2) = w2,\nf(z3) = w3,\n(1)\n,\u0000y²w = f(z)7òz²¡þ\u001b\u000b±γN\u0013¤w²¡þ\u001b\u000b±γ′.\n5¿\u0014©ª‚5N\u0013w = az + b\ncz + d¢Ÿþ•kn‡Õá\u001b~ê§•d§‡\n(½˜‡©ª‚5N\u0013•I‰½n‡^‡. éuþ¡\u001b^‡(1)§·‚Œ±\n}Á\u0016(½˜‡©ª‚5N\u0013."
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\néuw1 = 0, w2 = 1, w3 = ∞\u001bAÏœ/§´u\bE˜‡÷v(1)\u001b©\nª‚5N\u0013w = f(z)§§òz²¡þ\u001b\u000b±γ N\u0013¤w²¡þ\u001b¢¶.\nez1, z2, z3 ∈C§K\nw = S(z) = (z −z1)(z2 −z3)\n(z −z3)(z2 −z1).\nez1, z2 ∈CÚz3 = ∞§K\nw = S(z) = z −z1\nz2 −z1\n.\nez1, z2¥k˜:•Ã¡\u000f:§KaqŒ\u001a\nS(z) = z2 −z3\nz −z3\n(z1 = ∞),\nS(z) = z −z1\nz −z3\n(z2 = ∞).\n·‚Œ•§þ¡\u001bLˆª\u001bm>Ò´o:z, z1, z2, z3\u001b\u0002'. Ïd§é˜\n„œ/§·‚ke¡½n."
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½ n2.15 éz² ¡ ? ‰ ½ n ‡ ƒ É :z1, z2, z3Úw² ¡ þ ? ‰ ½ n ‡\nƒ É :w1, w2, w3§ K • 3 • ˜ \u001b © ª ‚ 5 N \u0013 § òz1, z2, z3© O N\n¤w1, w2, w3.\ny²µ•‡ŠN\u0013\n(w, w1, w2, w3) = (z, z1, z2, z3)\n½ö\n(w, w3, w1, w2) = (z, z3, z1, z2).\n□"
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.16 ¦˜‡©ª‚5N\u0013w = f(z)§§rz²¡þ:z1 = −1§z2 =\n0§z3 = 1©ON\u0013¤w²¡þ\u001b:w1 = i§w2 = ∞§w3 = 1.\n){˜µ \u0017¤¦\u001bN\u0013•w = az + b\ncz + d§Ù¥a, b, c, d ∈C …ad −bc̸ = 0.\nÏ•:z2 = 0\u001aN\u0013¤w2 = ∞§¤±d = 0§=w = az + b\ncz\n§Ù¥bc̸ = 0.\nqÏ•:z1 = −1Úz3 = 1©O\u001aN\u0013¤:w1 = iÚw3 = 1§¤±§\nk−ic = −a + bÚc = a + b. u´§a = 1 + i\n2\ncÚb = 1 −i\n2\nc. \u0012c = 2§K¤\n¦\u001b˜‡©ª‚5N\u0013•w = (1 + i)z + 1 −i\n2z\n.\n){\u0013µ |^½n2.15•§¤¦\u001bN\u0013•\n(w, 1, i, ∞) = (z, 1, −1, 0),\n=w −i\n1 −i = z + 1\n1 + 1 : z −0\n1 −0. z{\u001aw = (1 + i)z + 1 −i\n2z\n§=•¤¦.\n□"
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3ü‡®•\u000b±γ†γ′þ©O\u0012½n‡ØÓ:\u0000§7•3˜‡©ª‚5N\n\u0013òγN¤γ′§@o¬rγ\u001bSÜN¤ŸoQº\n3©ª‚5N\u0013(˜˜éA)e§γ\u001bSÜØ´N¤γ′\u001bSÜ§B´N\n¤γ′\u001b\tÜ§\rØŒUN¤Qkγ′\u001bSÜ•kγ′\u001b\tÜ\u001b˜Ü©. u´§\n3©ª‚5N\u0013e§e3γS?¿\u001b:z0§§\u001b–3γ′\u001bSÜ§Kγ\u001bS\nÜÒN¤γ′\u001bSÜ¶e:z0\u001b–3γ′\u001b\tÜ§Kγ\u001bSÜÒN¤γ′\u001b\tÜ.\n~ ^, ˜ « • { µ 3γþ \u0012 ½ n :z1, z2, z3§ § ‚ 3γ′þ \u001b – © O\n•w1, w2, w3. eCþ•z1 →z2 →z37•†γ′þ•w1 →w2 →w37•\nƒÓ§Kγ\u001bSÜÒN¤γ′\u001bSÜ¶••ƒ‡ž§γ\u001bSÜÒN¤γ′\u001b\t\nÜ."
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3©ª‚5N\u0013e§1)\bü\u000b±þvk:N\u0013¤∞:ž§ùü\u000b±\u001bl\n¤¤\u001b«•N¤ü\u000bl¤Œ¤\u001b«•¶\n2)\bü\u000b±þk˜:N\u0013¤∞:ž§ùü\u000b±\u001bl¤¤\u001b«•N¤˜‡\n\u000bl†˜^†‚¤Œ¤\u001b«•¶\n3)\bü\u000b±\u0002:¥\u001b˜‡N\u0013¤∞:ž§ùü\u000b±\u001bl¤¤\u001b«•N¤\n\u000e/«•."
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡5ÆSna;.\u001b©ª‚5N\u0013.\n3?n>.d\u000b±!\u000bl!†‚!†‚ã¤|¤\u001b«•\u001b\u0001/N\u0013ž§\n©ª‚5N\u0013Ïäk\u0002\u000b5!\u0002é¡5§k›©-‡\u001bA^.\na.I. òþŒ²¡Im(z) > 0N\u0013¤ü \u000b\u0003|w| < 1\u001b©ª‚5N\u0013. u\n´§•‡ÏL¦_N\u0013\u001b•{§•Œ¦Ñ/rü \u000b\u0003|z| < 1N¤þŒ\n²¡Im(w) > 0\u001b©ª‚5N\u00130."
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n•{˜: rx¶Im(z) = 0w¤Œ»•Ã¡Œ\u001b\u000b±§••Bå„\u0012½n\n:z1 = −1§z2 = 0§z3 = 1§¦§‚•géAu|w| = 1þn:w1 =\n1§w2 = i§w3 = −1. Ï•z1 →z2 →z3†w1 →w2 →w3\u001b7•ƒÓ§¤\n±¤¦\u001b©ª‚5N\u0013•\nw −1\nw −i : −1 −1\n−1 −i = z −(−1)\nz −0\n: 1 −(−1)\n1 −0\n,\n=w = z −i\niz −1.\n52.10 eÀ\u0012Ù§néØÓ:§•Œ±\u001a\u0014÷v‡¦\u0002ØÓuþª\u001b©\nª‚5N\u0013. ¤±§Œ•ù\u0018\u001bN\u0013kÃ¡õ‡."
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n•{\u0013: rþŒ²¡w¤Œ»•Ã¡Œ\u001b\u000b•§¢¶Im(z) = 0 éAu\n\u000b•\u001b>.\u000b±§u´¤¦\u001b©ª‚5N\u00137òIm(z) > 0\u001b>./\u000b\n±0Im(z) = 0 N\u0013¤|w| < 1\u001b>.\u000b±|w| = 1. Ï•okþŒ²¡¥\n˜:z = λN\u0013¤|w| = 1\u001b\u000b%w = 0§x¶Im(z) = 0N\u0013¤|w| = 1¶\n\rz = λ†z = ¯λ´'ux¶\u001b˜éé¡:§w = 0†w = ∞´†ƒéA\nu'u\u000b±|w| = 1\u001b˜éé¡:§¤±§z = ¯λ7N\u0013¤w = ∞. \u0019¤\n¦\u001b©ª‚5N\u0013•w = kz −λ\nz −¯λ§Ù¥k•~ê. qÏ•é?¿z ∈RÑ\nk|w| = 1§¤±|kz −λ\nz −¯λ| = 1. Ïd§|k| = 1=k = eiθ§Ù¥θ ∈R. \u0019¤\n¦\u001b©ª‚5N\u0013\u001b˜„/ª•\nw = eiθz −λ\nz −¯λ,\nθ ∈R,\nIm(λ) > 0.\n‡ƒ½ý.\n□"
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n52.11 þª¥=¦λ‰½§w•Ø•˜§„I(½θ ∈R§7L|^Ù{\néA'X½^=\u000earg w′(λ)§ù‡Šâœ¹äN\r½.\n~2.17 ¦òü \u000b\u0003|z| < 1N\u0013¤þŒ²¡Im(w) > 0\u001b©ª‚5N\n\u0013w = f(z)§…¦\u001af(0) = iÚf(1) = 0.\n)µ k¦_N\u0013z = g(w)§§´òþŒ²¡Im(w) > 0N\u0013¤ü \u000b\n\u0003|z| < 1\u001b©ª‚5N\u0013§…¦\u001ag(i) = 0Úg(0) = 1. |^g(i) = 0•§¤\n±§¤¦\u001bN\u0013•\nz = eiθw −i\nw + i,\nÙ¥θ ∈R. qÏ•g(0) = 1§¤±\neiθ = −1.\nÏd§N\u0013•\nz = −w −i\nw + i\n=•¤¦N\u0013w = f(z)\u001b_N\u0013. \u0019§\nw = f(z) = i1 −z\n1 + z.\n□"
+    },
+    {
+      "page": 37,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 37 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.18 ¦òþŒ²¡Im(z) > 0N\u0013¤\u000b\u0003|w −4i| < 2§…÷vw(4i) =\n4iÚarg w′(4i) = π\n2 \u001b©ª‚5N\u0013w = f(z).\n)µ 5¿\u0014N\u0013\nξ = w −4i\n2\nò\u000b\u0003|w −4i| < 2N\u0013¤\u000b\u0003|ξ| < 1§…ξ(4i) = 0. \ròþŒ²¡Im(z) >\n0N\u0013¤ü \u000b\u0003|ξ| < 1…ξ(4i) = 0\u001b©ª‚5N\u0013•\nξ = eiθz −4i\nz + 4i,\nÙ¥θ ∈R. u´§\nw = 2ξ + 4i = 2eiθz −4i\nz + 4i + 4i.\nl\rw′(z) = 2eiθ\n8i\n(z + 4i)2. ?˜Ú§w′(4i) = −1\n4ieiθ = 1\n4ei(θ−π\n2). qÏ\n•arg w′(4i) = π\n2§¤±Œ\u0012θ = π. Ïd§¤¦N\u0013\nw = f(z) = −2z −4i\nz + 4i + 4i.\n□"
+    },
+    {
+      "page": 38,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 38 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\na.II. òü \u000b\u0003|z| < 1N\u0013¤ü \u000b\u0003|w| < 1\u001b©ª‚5N\u0013."
+    },
+    {
+      "page": 39,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 39 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u0017z²¡þ|z| < 1S˜:z = αN\u0013¤w²¡þ|w| < 1\u001b¥%w = 0§K\n†z = αé¡u|z| = 1\u001b:z = 1\n¯α \u001aN\u0013¤w²¡þw = 0\u001bé¡:w =\n∞.¤¦\u001b©ª‚5N\u0013•w = kz −α\nz −1\n¯α\n= k¯α z −α\n¯αz −1 = k′ z −α\n1 −¯αz§Ù¥k′ =\n−k¯α•~ê. qÏ•z²¡þ|z| = 1þ\u001b:‡N\u0013¤w²¡þ|w| = 1þ\u001b\n:§¤±\u0012z = 1“\\\u001aµ1 = |w| = |k′ 1 −α\n1 −¯α · 1| = |k′||1 −α|\n|1 −¯α| = |k′| ½ö\n1 = |w| = |k′ z −α\n1 −¯αz| = |k′| |z −α|\n|z¯z −¯αz| = |k′|\n|z −α|\n|z| · |¯z −¯α| = |k′|.\nl\r§k′ = eiϕ§Ù¥ϕ ∈R. \u0019¤¦\u001b©ª‚5N\u0013\u001b˜„/ª•\nw = eiϕ z −α\n1 −¯αz,\nϕ ∈R,\n|α| < 1.\n‡ƒ½ý.\n52.12 ‡\u0011\u001c(½þª§Ø(½α(|α| < 1)\t§„I‰Ñϕ ∈R\u001b^‡§\nŠâäNœ¹\r½."
+    },
+    {
+      "page": 40,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 40 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.19 ¦òü \u000b\u0003|z| < 1N\u0013¤ü \u000b\u0003|w| < 1\u001b©ª‚5N\u0013w =\nf(z)§…¦\u001aw( i\n2) = 0Úw′( i\n2) < 0.\n)µÏ•w( i\n2) = 0§¤±§¤¦\u001bN\u0013•\nw = eiϕ z −i\n2\n1 + i\n2z,\nÙ¥ϕ ∈R. u´§w′(z) = eiϕ\n3\n4\n(1 + i\n2z)2. l\r§w′( i\n2) = 4\n3eiϕ. qÏ\n•w′( i\n2) < 0§¤±eiϕ = −1. Ïd§¤¦N\u0013•\nw = −z −i\n2\n1 + i\n2z = i −2z\n2 + iz.\n□"
+    },
+    {
+      "page": 41,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 41 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\na.III. òþŒ²¡Im(z) > 0N\u0013¤þŒ²¡Im(w) > 0\u001b©ª‚5N\u0013."
+    },
+    {
+      "page": 42,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 42 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nrþŒ²¡w¤Œ»•Ã¡Œ\u001b\u000b•§x¶Im(z) = 0 w¤\u000b•\u001b>.\u000b\n±§u´¤¦\u001b©ª‚5N\u00137rIm(z) = 0 N\u0013¤Im(w) = 0§rz²¡\nþ¢¶þn:z1§z2§z3•gN¤w²¡¢¶þn:w1§w2§w3. ¤±¤\n¦\u001b©ª‚5N\u0013•\nw −w1\nw −w2\n: w3 −w1\nw3 −w2\n= z −z1\nz −z2\n: z3 −z1\nz3 −z2\n=w = az + b\ncz + d§Ù¥a, b, c, d ∈Rdzk, wk(k = 1, 2, 3)\u001a\u0014. qÏ•\nIm(w) = w −¯w\n2i\n= 1\n2i(az + b\ncz + d −a¯z + b\nc¯z + d)\n= ad −bc\n|cz + d|2 · z −¯z\n2i\n= ad −bc\n|cz + d|2 Im(z),\n¤±§w = az + b\ncz + dUòIm(z) > 0N\u0013¤Im(w) > 0\u001b¿‡^‡´\na, b, c, d ∈R\n…\nad −bc > 0."
+    },
+    {
+      "page": 43,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 43 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n52.13 aq/§©ª‚5N\u0013w = az + b\ncz + dòþŒ²¡Im(z) > 0N\u0013¤e\nŒ²¡Im(w) < 0\u001b¿‡^‡´\na, b, c, d ∈R\n…\nad −bc < 0.\n~2.20 ¦òþŒ²¡Im(z) > 0N\u0013¤þŒ²¡Im(w) > 0§…rz = 0, i©\nON\u0013¤w = 0, 1 + i \u001b©ª‚5N\u0013w = f(z).\n)µ\u0017¤¦\u001b©ª‚5N\u0013•w = az + b\ncz + d§Ù¥a, b, c, d ∈R. Ï•w(0) =\n0§¤±b = 0. l\r§\nw =\naz\ncz + d =\nz\nhz + k,\nÙ¥h = c\na ∈RÚk = d\na ∈R. qÏ•w(i) = 1 + i§¤±1 + i =\ni\nhi + k§\n=k −h + i(k + h) = i. l\r§h = k = 1\n2. -a = 1§Kc = d = 1\n2. qÏ\n•ad −bc = 1 · 1\n2 −0 · 1\n2 = 1\n2 > 0§¤±w =\n2z\nz + 1=•¤¦N\u0013.\n□"
+    },
+    {
+      "page": 44,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 44 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.3.\n˜¼ê\n˜¼êw = zn (n ≥2)3z²¡S??Œ\u0013…dw\ndz = nzn−1. u´§\bz̸ =\n0ž§dw\ndz̸ = 0§¤±3z²¡SØ\u0016\u0006:\t§N\u0013w = zn??\u0001/.\ne¡·‚5?Ø3z = 0ž\u001b5Ÿ.\n-z = reiθ§w = ρeiϕ§Kρ = rn§ϕ = nθ. u´§N\u0013w = znòz²¡þ\n\u000b±|z| = rN\u0013¤w²¡þ\u001b\u000b±|w| = rn. AO/§N\u0013w = znòü \n\u000b±N\u0013|z| = 1N\u0013¤ü \u000b±|w| = 1¶ò\u0013‚θ = θ0N\u0013¤\u0013‚ϕ =\nnθ0¶ò\u0014¢¶θ = 0N\u0013¤\u0014¢¶ϕ = 0¶ò\u000e/•0 < θ < θ0 < 2π\nn N\u0013\n¤\u000e/•0 < ϕ < nθ0."
+    },
+    {
+      "page": 45,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 45 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nw,§N\u0013w = znò\u000e/•0 < θ < 2π\nn N\u0013¤÷\u0014¢¶}m\u001bw²\n¡0 < ϕ < 2π§rθ = 0 N\u0013¤w²¡\u0014¢¶\u001bþ÷ϕ = 0§rθ = 2π\nn N\n\u0013¤w²¡\u0014¢¶\u001be÷ϕ = 2π.3ù\u0018ü‡•þ\u001b:3N\u0013w = zn½N\n\u0013z =\nn√we˜˜éA.\nu´§w = zn\u001b_N\u0013z =\nn√wòw²¡þ\u001b\u000e/«•D : 0 < arg(w) <\nnα ≤2πC¤z²¡þ\u001b\u000e/«•D′ : 0 < arg(z) < α (Ù¥z =\nn√w´DS\n\u001b˜‡üŠ)Û©|§§\u001bŠ\u0011\u001cdD′(½).\n52.14 e‡ò\u000e/•N\u0013¤\u000e/•§Œ|^˜¼ê½Šª¼ê(\u001b˜‡©\n|)¤\b¤\u001bC†."
+    },
+    {
+      "page": 46,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 46 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.21 ¦r\u000e/•0 < arg(z) < π\n3N\u0013¤ü \u000b\u0003|w| < 1 \u001b˜‡N\n\u0013w = f(z).\n)µ 1) N\u0013w1 = z3r\u000e/•0 < arg(z) < π\n3N\u0013¤þŒ²¡Im(w1) > 0.\n2) N\u0013w = w1 −i\nw1 + i rþŒ²¡Im(w1) > 0N\u0013¤ü \u000b\u0003|w| < 1.\n¤±\nw = w1 −i\nw1 + i = z3 −i\nz3 + i\n=•¤¦\u001b˜‡N\u0013.\n□"
+    },
+    {
+      "page": 47,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 47 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.4.\n•ê¼êw = ez\nÏ•w′ = ez̸ = 0§¤±N\u0013w = ez3Cþ\u0001/.\n\u0017z = x + iy§w = ρeiϕ§Kρ = ex§ϕ = y. u´§é‰½\u001b~êx0, y0 ∈\nR§N\u0013w = ezòz²¡þ†‚x = x0N\u0013¤w²¡þ\u001b\u000b±ρ = ex0¶\nòz²¡þ†‚y = y0N\u0013¤w²¡þ\u001b\u0013‚ϕ = y0¶òz²¡þ‘/«\n• 0 < Im(z) < a ≤2πN\u0013¤w²¡þ\u001b\u000e/• 0 < arg(w) < a. AO\n/§ò‘/•0 < Im(z) < 2π N\u0013¤÷\u0014¢¶}m\u001bw²¡þ\u001b\u000e/\n•0 < arg(w) < 2π."
+    },
+    {
+      "page": 48,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 48 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÏd§Š•N\u0013w = ez\u001b_N\u0013z = ln w(½ö\u0012éê¼êz = Lnw˜‡ü\nŠ)Û©|)§òw²¡þ\u000e/•0 < arg(w) < h < 2πN\u0013¤z²¡þ‘/\n«•0 < Im(z) < h.\n52.15 e‡rY²\u001b‘/•0 < Im(z) < a(≤2π)N\u0013¤\u000e/•0 <\narg(w) < a§~|^•ê¼ê."
+    },
+    {
+      "page": 49,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 49 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.22 ¦r‘/•π < Re(z) < 5πN\u0013¤ü \u000b\u0003|w| < 1 \u001b˜‡N\n\u0013w = f(z).\n)µ 1) N\u0013w1 = z −π\n4\nir‘/•π < Re(z) < 5πN\u0013¤‘/•0 <\nIm(w1) < π.\n2) N\u0013w2 = ew1r‘/•0 < Im(w1) < π N\u0013¤þŒ²¡Im(w2) > 0.\n3) w = w2 −i\nw2 + i rþŒ²¡Im(w2) > 0N\u0013¤ü \u000b\u0003|w| < 1.\n¤±\nw = w2 −i\nw2 + i = ew1 −i\new1 + i = e\nz−π\n4 i −i\ne\nz−π\n4 i + i\n=•¤¦\u001b˜‡N\u0013.\n□"
+    },
+    {
+      "page": 50,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 50 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.23 ¦rþŒ\u000b\u0003D : |z| < 1, Im(z) > 0N\u0013¤þŒ²¡Im(w) > 0\u001b˜\n‡N\u0013w = f(z).\n) { ˜ µ 1) N \u0013w1 = −z + 1\nz −1rDN \u0013 ¤w1² ¡ ¥ « •D1 : 0 <\narg(w1) < π\n2§¿r−1 7→0, 1 7→∞, 0 7→1, i 7→i.\n2)N\u0013w = w2\n1r«•D1N\u0013¤w²¡¥þŒ²¡D2 : Im(w) > 0.\nÏd¤¦\u001b˜‡N\u0013•w = w2\n1 = (−z + 1\nz −1)2 = (z + 1\nz −1)2."
+    },
+    {
+      "page": 51,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 51 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n){\u0013µ 1) N\u0013w1 = z −1\nz + 1rDN\u0013¤w1²¡¥«•D1 : π\n2 < arg(w1) <\nπ§¿r1 7→0, −1 7→∞, 0 7→−1, i 7→i.\n2) N\u0013w2 = −iw1r«•D1N\u0013¤w2²¡¥«•D2 : 0 < arg(w2) < π\n2.\n3)N\u0013w = w2\n2r«•D2N\u0013¤w²¡¥þŒ²¡D3 : Im(w) > 0.\nÏd¤¦\u001b˜‡N\u0013•w = w2\n2 = (−iw1)2 = −(z −1\nz + 1)2 = −(z −1)2\n(z + 1)2."
+    },
+    {
+      "page": 52,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 52 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n){nµ 1) VŒÅdÄ¼êw1 = 1\n2(z + 1\nz)rDN\u0013¤w1²¡¥eŒ\n²¡D1 : Im(w1) < 0§¿r1 7→1, 0 7→∞, −1 7→−1, i 7→0. 2) N\n\u0013w = −w1r«•D1N\u0013¤w²¡¥þŒ²¡D2 : Im(w) > 0. Ïd¤¦\n\u001b˜‡N\u0013•w = −w1 = −1\n2(z + 1\nz).\n□\n52.16∗VŒÅdÄ¼ê(Joukowsky transform, 1908)\nw = 1\n2(z + R2\nz ),\nR > 0\n±\u0002I‰Æ[VŒÅdÄ(N.Y. Zhukovsky, 1841∼1921)·¶§¦´y“\n˜íÄåÆÚ6NåÆCÄ<§\u001a¡•\u0002IÊ˜ƒI(Father of Russian\nAviation). ¦´1˜‡lêÆ\u000eÝ)º˜íÄåÆ¥J,å\r\u001b‰Æ[§\nJÑ\n‚þ(circulation)Vg. ¦|^VŒÅdÄÅÊ\u001f‚\u0016ïÄÅÊ\u0017O\n\u001bnŽ/G§•ïá\n\u0002I1˜‡ºÉ¢\b¿. ÅÊ\u001b\u0017OŒ±ÀJ\nw = z + R2\nz + a\nz2 + b\nz3 + · · · ."
+    },
+    {
+      "page": 53,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 53 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nVŒÅdÄ¼ê\nw = 1\n2(z + R2\nz )\nØz = 0\t3z²¡S??)Û.\nÏ•w′ = 1\n2(1 −R2\nz2 )§¤±VŒÅdÄ¼êØz = 0Úz = ±R\t´??\u0001\n/\u001b.\n§ò˜‡ÏL:z = R†z = −R\u001b\u000b±γ\u001b\tÜ˜˜éA/!\u0001/N\u0013¤\nØ\u0016˜‡ë\u001a:w = R†w = −R\u001b\u000blσ\u001b*¿²¡. AO/§\bγ•\u000b\n±|z| = Rž§\u000blσòòz¤‚ã−R ≤Re(w) ≤R, Im(w) = 0."
+    },
+    {
+      "page": 54,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 54 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.24 ¦ò\u001b/•D : |z| < 1, |z −i\n2| > 1\n2 N\u0013¤þŒ²¡Im(w) > 0\u001b˜\n‡N\u0013w = f(z).\n)µ 1) N\u0013w1 =\nz\nz −irDN\u0013¤w1²¡¥‘/•D1 : 0 < Re(w1) < 1\n2§\n¿r0 7→0, i 7→∞, −i 7→1\n2.\n2) N\u0013w2 = 2πiw1r‘/•D1N\u0013¤w2²¡¥‘/•D2 : 0 < Im(w2) <\nπ.\n3)N\u0013w = ew2r‘/•D2N\u0013¤w²¡¥þŒ²¡D3 : Im(w) > 0.\nÏd¤¦\u001b˜‡N\u0013•\nw = ew2 = e2πiw1 = e2πi z\nz−i.\n□"
+    },
+    {
+      "page": 55,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 55 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.5.\n∗\u0014u¼êw = sin z\né?¿\u001bz = x+iyÚw = u+iv§5¿\u0014sin z = sin x cosh y+i cos x sinh y§\n¤±§u = sin x cosh yÚv = cos x sinh y.\nw,§†‚x = 0(y¶)\u001a˜˜N\u0013¤u = 0(v¶). †‚x = x0 ∈(0, π\n2)þ\u001b\n:\u001aN\u0013¤-‚\nu = sin x0 cosh y,\nv = cos x0 sinh y,\n−∞< y < ∞,\nþ\u001b:§=3\u0000:•w = ±\np\nsin2 x0 + cos2 x0 = ±1\u001bV-‚\nu2\nsin2 x0\n−\nv2\ncos2 x0\n= 1 m|þ."
+    },
+    {
+      "page": 56,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 56 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n¯¢þ§˜˜N\u0013v = cos x0 sinh yL²\b:(x0, y)÷†‚x = x0•þ$Ä\nž§§\u001b”:÷V-‚m|••þ$Ä. aq/§†‚x = x0 ∈(−π\n2, 0)\u001a\nN\u0013¤V-‚\nu2\nsin2 x0\n−\nv2\ncos2 x0\n= 1 †|þ§˜˜N\u0013v = cos x0 sinh yL²\n\b:(x0, y)÷†‚x = x0•þ$Äž§§\u001b”:÷V-‚†|••þ$Ä."
+    },
+    {
+      "page": 57,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 57 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nw,§x¶þY²‚ãy = 0, x ∈[−π, π]\u001aN\u0013¤u¶þ\u001b‚ãv = 0, u =\nsin x ∈[−1, 1]§\u0002Ø´˜˜\u001b. Y²‚ãy = y0 > 0, x ∈[−π, π]þ\u001b:\u001a\nN\u0013¤-‚\nu = sin x cosh y0,\nv = cos x sinh y0,\n−π ≤x ≤π,\nþ\u001b:§=3\u0000:•w = ±\nq\ncosh2 y0 −sinh2 y0 = ±1\u001bý\u000b\nu2\ncosh2 y0\n+\nv2\nsinh2 y0\n=\n1 þ.\n\b Y ² ‚ ãy\n=\ny0\n>\n0, x\n∈\n[−π, π]þ\n\u001b :(x, y0)l :A(−π, y0)² :B(−π\n2, y0)\n→\nC(0, y0)\n→\nD(π\n2, y0)•\nm £ Ä \u0014 :E(π, y0)ž § 3 N \u0013w\n=\nsin ze \u001b ” :(u, v)\n=\n(sin x cosh y0, cos x sinh y0) l :A′(0, −sinh y0)² :B′(−cosh y0, 0)\n→\nC′(0, sinh y0) →D′(cosh y0, 0)3ý\u000b\nu2\ncosh2 y0\n+\nv2\nsinh2 y0\n= 1^ž\u0002••\n£Ä\u0014:E′(0, −sinh y0). 5¿\u0014\b\u0014êy0C\u0002ž§ý\u000b•C\u0002\n§\u0002\u0000:(±1, 0) ØC.\n52.17 |^n\u000eð\u001fªcos z = sin(z + π\n2)§sinh z = −i sin(iz)ÚEÜN\n\u0013§Œ±aq/ïÄN\u0013w = cos zÚw = sinh z\u001b5Ÿ."
+    },
+    {
+      "page": 58,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 58 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.25 ¦4Œ‘/•G : −π\n2 ≤x ≤π\n2, y ≥03N\u0013w = sin ze\u001b”8º\n)µ 1) ·‚Äk•Ä4Œ‘/•G\u001b>.œ/.\nŒ†‚BA : x = π\n2, y ≥03N\u0013w = sin ze\u001aN\u0013¤Œ†‚B′A′ : u =\ncosh y ≥1, v = 0§…\bBAþ:•þ$Äž”:÷B′A′•m$Ä. †‚\nãDB : −π\n2 ≤x ≤π\n2, y = 03N\u0013w = sin ze\u001aN\u0013¤Œ†‚D′B′ : u =\nsin x ∈[−1, 1], v = 0§…\bDBþ:•m$Äž”:÷D′B′•m$Ä. Œ\n†‚DE : x = −π\n2, y ≥03N\u0013w = sin ze\u001aN\u0013¤Œ†‚D′E′ : u =\n−cosh y ≤−1, v = 0§…\bDEþ:•þ$Äž”:÷D′E′•†$Ä.\nÏd§Œ‘/•G\u001b>.\u001aN\u0013w = sin z˜˜N\u0013¤w²¡\u001b¢¶v = 0."
+    },
+    {
+      "page": 59,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 59 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) ·‚Äk•Ä4Œ‘/•G\u001bSÜœ/.\né?¿\u001b:(x, y) ∈G§73Œ†‚x = x0 ∈(−π\n2, π\n2), y > 0þ. \u0014\nXþ¡©Û•§ù\nŒ†‚\u001b”87´éAV-‚\u001bm(½†)þŒ©\n|§¿÷\nw²¡\u001bþŒ²¡. \bŒ†‚x = x0 ∈(0, π\n2), y > 0•†\n£Äª•uy¶x = 0\u001b\u0014Œ¶ž§Š•”8\u001bV-‚mŒþ|•ª•\nuv¶u = 0\u001b\u0014Œ¶. \bŒ†‚x = x0 ∈(0, π\n2), y > 0•m£Äª•u\nŒ†‚BA : x = π\n2, y > 0ž§Š•”8\u001bV-‚mŒþ|ª•uŒ†\n‚B′A′ : u = cosh y > 1, v = 0. \bŒ†‚x = x0 ∈(−π\n2, 0), y > 0•\nm£Äª•uy¶x = 0\u0014Œ¶ž§Š•”8\u001bV-‚†Œþ|•ª•\nuv¶u = 0\u001b\u0014Œ¶. \bŒ†‚x = x0 ∈(−π\n2, 0), y > 0•†£Äª•u\nŒ†‚DE : x = −π\n2, y > 0ž§Š•”8\u001bV-‚†Œþ|ª•uŒ†\n‚D′E′ : u = −cosh y < 1, v = 0.\nÏd§4Œ‘/•G : −π\n2 ≤x ≤π\n2, y ≥03N\u0013w = sin ze\u001b”8•4\n\u001bþŒ²¡Imw ≥0.\n□"
+    },
+    {
+      "page": 60,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 60 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.26 ¦4Ý/•J : −π\n2 ≤x ≤π\n2, 0 ≤y ≤b3N\u0013w = sin ze\u001b”8.\n)µY²‚ãL : −π\n2 ≤x ≤π\n2, 0 < y0 ≤b \u001aN\u0013¤ý\u000b\nu2\ncosh2 y +\nv2\nsinh2 y0\n= 1\u001bþŒÜ©L′. \by0 > 0C\u0002ž§Y²‚ãL•eª•ux¶\nþ\u001b‚ãEOF : −π\n2 ≤x ≤π\n2, y = 0§3N\u0013w = sin ze\u001b”8L′ :\nu2\ncosh2 y0\n+\nv2\nsinh2 y0\n= 1, v ≥0••eª•uu¶þ\u001b‚ãE′O′F ′ : −1 ≤\nu ≤1, v = 0§…N\u0013´˜˜\u001b.\nÏd§4Ý/•J : −π\n2 ≤x ≤π\n2, 0 ≤y ≤b3N\u0013w = sin ze\u001b”8•4\n\u001bþŒý\u000b\u0003\nu2\ncosh2 b +\nv2\nsinh2 b ≤1, v ≥0.\n□"
+    },
+    {
+      "page": 61,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 61 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\nMathematica^‡35EC¼ê6¥\u001bA\n^*\n~XI.17 xÑe\u000f¼êw = f(z)\u001bã/.\n1) f(z) = sinz.\n2) f(z) = 1\n2(z + 9\nz).\n3) f(z) =\nz\n3z −2.\n4) f(z) = ez.\n5) f(z) = Ln(z).\n6) f(z) = z6.\n)\n1)\nÑ\n\\\n/ParametricPlot[With[{z\n=\nx\n+\nI\n∗\ny}, {Re[Sin[z]], Im[Cos[z]]}], {x, −3, 3}, {y, −3, 3}, PlotRange−> 5]0§ë\n„eã."
+    },
+    {
+      "page": 62,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 62 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) Ñ\\/ParametricPlot[With[{z = x + I ∗y}, {Re[1/2 ∗(z +\n9/z)], Im[1/2 ∗(z + 9/z)]}], {x, −2, 2}, {y, −3, 3}, PlotRange−> 5]0§ë\n„þã."
+    },
+    {
+      "page": 63,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 63 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) Ñ\\/ParametricPlot[With[{z = x + I ∗y}, {Re[z/(3 ∗z −2)], Im[z/(3 ∗\nz −2)]}], {x, 0, 1}, {y, −1, 1}, PlotRange−> 1.2]0§ë„þã."
+    },
+    {
+      "page": 64,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 64 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4)\nÑ\n\\\n/ParametricPlot[With[{z\n=\nx\n+\nI\n∗\ny}, {Re[Exp[z]], Im[Exp[z]]]}], {x, −3, 3}, {y, −3, 3}, PlotRange−\n>\n15]0§ë„eã."
+    },
+    {
+      "page": 65,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 65 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5)\nÑ\n\\\n/ParametricPlot[With[{z\n=\nx\n+\nI\n∗\ny}, {Re[Log[z]], Im[Log[z]]]}], {x, −3, 2}, {y, −3, 3}, PlotRange−> 4]0§\në„eã."
+    },
+    {
+      "page": 66,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 66 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n6) Ñ\\\n/ParametricPlot[With[{z = x+I∗y}, {Re[z∧6], Im[z∧6]]}], {x, −3, 3}, {y, −3, 3},\nPlotRange−> 5]0§ë„eã(†ã).\neÑ\\\n/Plot3D[{Re[(x + I ∗y)∧6], Im[(x + I ∗y)∧6]}, {x, −5, 5}, {y, −4, 4}]0§ë\n„eã(mã).\n□"
+    },
+    {
+      "page": 67,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 67 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd \t § 3MathematicaŠ ó ¥ l12.0‡(2019 c) m © Ú \\ \u001b S\n˜ ¼ ê /ComplexPlot[f[z], {z, zmin, zmax}]0 Š é § L « 3 > \u000e\n•zminÚzmax\u001bEÝ/S±›Arg[f]. éArg[f]¦^Ì‚ôÚ¼ê5\nI£A\u000e:§XôÚ¼ê3\":!4:!\u001d5Û:±Œ©O´_ž\u0002!\n^ž\u0002!Ã¡õgÌ‚l−π\u0014π?1XÚ.\n~X§Ñ\\/ComplexPlot[z∧2, {z, −2−3/2∗I, 2+3/2∗I}, PlotLegends−>\nAutomatic]0§Œ\u001aeã. ŠâëêéE²¡¥\u001b:?1XÚ£%@œ¹\ne¤§¿òT&EP¹3ŒÀã~¥. ôÚ¼ê3¼ê\u001b\":NC_ž\u0002\nXÚ. 3õ-\":?§3\":±ŒõgÌ‚XÚ."
+    },
+    {
+      "page": 68,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 68 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n©OÑ\\/ComplexPlot[Arg[z], {z, 3}]0§/ComplexPlot3D[Arg[z], {z, 3}]0§\nŒ\u001aeã."
+    },
+    {
+      "page": 69,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 69 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/ComplexPlot[(1 −z∧3)/(1 + 2 ∗z∧(1/6)), {z, −5 −5 ∗I, 5 + 5 ∗I},\nColorFunction−> ”IslandColors”, PlotLegends−> Automatic]0§Œ\u001a\neã.\næ^ØëY\u001bôÚ•YâÑ©|ƒ•."
+    },
+    {
+      "page": 70,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 70 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/ComplexPlot[Sin[Power[z, 3∧(−1)]], {z, Inﬁnity}]0§Œ\u001aeã. æ\n^IO‚ª½ \u0015‚ª±›Ã.«•."
+    },
+    {
+      "page": 71,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 71 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/ComplexPlot[z + 4/z, {z, −3 −3 ∗I, 3 + 3 ∗I}, ColorFunction−>\n”DarkRainbow”, PlotLegends−> Automatic]0§Œ\u001aeã.\nw«JoukowskiC†\u001bõ‡A\u000e§3z = ±2i?kü\":§ôÚ¬à3d§\n¿3_ž\u0002••þl7Ú-ÉÚ-ùÚÌ‚§†ã~˜—¶3z = 0?kü\n4:§ôÚ¬®àud§\u0002^ž\u0002Ì‚¶3z = −2?„k˜‡Q:§¿\n3ù7\u0002.?k©|ƒ•."
+    },
+    {
+      "page": 72,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 72 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\\n/ComplexPlot[(z\n−\n1\n+\n2\n∗\nI)/(z\n−\n1\n+\n3\n∗\nI), {z, −4\n−\n4\n∗\nI, 4\n+\n4\n∗\nI}, PlotPoints−\n>\n50, Mesh−\n>\n20, MeshStyle−> {Directive[Thick, White], Black}, MeshFunctions−>\n{Log[Abs[#2]]&, Arg[#2]&}, Exclusions−> None]0§Œ\u001aeã. ŒÀz\nL«˜‡©ª‚5C†."
+    },
+    {
+      "page": 73,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 73 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ \\ /ComplexPlot[(z\n+ I)/(z\n−I), {z, −3 −3 ∗I, 3 + 3 ∗\nI}, Exclusions−\n>\nNone, PlotPoints−\n>\n40, Mesh−\n>\n30, MeshFunctions−\n>\n{Log10[Abs[#2]]&, Arg[#2]&}, MeshStyle−\n>\n{White, Black}, ColorFunction−> ”GlobalAbs”]0§Œ\u001aeã. ŒÀz`\n²3z = ±i?ü‡>þƒÓ!>5ƒ‡\u001b:>Ö\u001b|r‚£çÚ¤Ú>\n ‚£xÚ¤."
+    },
+    {
+      "page": 74,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 74 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/{ComplexPlot[Log[z∧3], {z, −2 −2 ∗I, 2 + 2 ∗I}], ComplexPlot[3 ∗\nLog[z], {z, −2 −2 ∗I, 2 + 2 ∗I}]}0§Œ\u001aeã.\nŒÀzã/`²\bRe(z) > 0ž§kLog(z3) = 3Log(z)¶\u0002Re(z) < 0žØ\n¤á."
+    },
+    {
+      "page": 75,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 75 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexContourPlot[Abs[Log[z]]\n==\n2, {z, 10}]0 Ú\n/ComplexRegionPlot[Abs[Log[z]] < 2, {z, 10}]0§Œ\u001ae†ãÚemã.\nã/ŒÀz`²3E²¡þ±›\u001b-‚Ú«•."
+    },
+    {
+      "page": 76,
+      "heading": "工程数学课件 2d 第二章 解析函数·共形映射",
+      "text": "\u0001/N\u0013\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 76 • \u0001 76 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nŠé/ComplexPlot3D[f, {z, zmin, zmax}]03>\u000e•zminÚzmax\u001bEÝ\n/S±›Abs[f]\u001bn‘ã/§¿UArg[f]?1XÚ. éArg[f]¦^Ì‚ô\nÚ¼ê5I£A\u000e:§XôÚ¼ê3\":!4:!\u001d5Û:±Œ©O´\n_ž\u0002!^ž\u0002!Ã¡õgÌ‚l−π\u0014π?1XÚ.\n~X§Ñ\\/ComplexPlot3D[Exp[1/z], {z, −0.1−0.1∗I, 0.1+0.1∗I}]0§\nŒ\u001aeã."
+    }
+  ]
+}

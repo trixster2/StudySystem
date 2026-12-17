@@ -1,0 +1,185 @@
+{
+  "document_id": "doc_4e0a15756aae0ef2",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c10\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1nÙ"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1nÙ\nEÈ©\n\n1˜! EC¼ê\u001bÈ©\n\n1\u0013! CauchyÈ©úªÚp\u001e\u0013êúª\n\n1n! È©\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nEC¼ê\u001bÈ©\n1.1.\n|^¢È©\u0016½ÂEÈ©\n|^¢C\u001b¢Š¼êÈ©§Œ±½Â\n½Â3.1 ¢ê«m[a, b]þEŠëY¼êf(t) = u(t) + iv(t)\u001b½È©(deﬁnite\nintegral)§½Â•\nZ b\na\nf(t)dt ≜\nZ b\na\nu(t)dt + i\nZ b\na\nv(t)dt.\n§•÷vaqu¢È©\u001b˜\n5Ÿ§~X\nZ b\na\n[αf(t) + βg(t)]dt = α\nZ b\na\nf(t)dt + β\nZ b\na\ng(t)dt,\n∀α, β ∈C;\nZ a\nb\nf(t)dt = −\nZ b\na\nf(t)dt;\nZ c\na\nf(t)dt =\nZ b\na\nf(t)dt +\nZ c\nb\nf(t)dt;\n\f\f\f\nZ b\na\nf(t)dt\n\f\f\f ≤\nZ b\na\n|f(t)|dt;\n· · ·"
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nù\n5Ÿ'\u0016N´§e¡·‚•\by\n\f\f\f\nZ b\na\nf(t)dt\n\f\f\f ≤\nZ b\na\n|f(t)|dt§Ù{\u001b\n5Ÿ3‰ÖögCöS.\n¯¢þ§Ø”\u0017\nZ b\na\nf(t)dt = reiθ§Ù¥θ ∈R§K\n\f\f\f\nZ b\na\nf(t)dt\n\f\f\f = r =\nZ b\na\nf(t)e−iθdt = Re\n\u0010 Z b\na\nf(t)e−iθdt\n\u0011\n=\nZ b\na\nRe\n\u0010\nf(t)e−iθ\u0011\ndt ≤\nZ b\na\n\f\f\ff(t)e−iθ\f\f\fdt =\nZ b\na\n|f(t)|dt."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u0017(Uã)1w-‚(½l)\u001bëê•§•\nγ : z = z(t),\nt ∈[a, b],\nEC¼êf(z)3γþëY§Kf(z(t))3lγþëY. u´§·‚k\n½Â3.2 (lγþ\u001bE‚È©) ef(z)3lγþëY§K½Â\nZ\nγ\nf(z)dz ≜\nZ b\na\nf(z(t))z′(t)dt."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5Ÿ3.1 lþ\u001bE‚È©äk±e5Ÿµ\n1)\nZ b\na\nf(z(t))z′(t)dt =\nZ β\nα\nf(z(t(τ)))z′(t(τ))t′(τ)dτ,\nÙ¥t = t(τ), τ ∈[α, β]•Uã1wO¼ê.\n2)\nZ\nγ−f(z)dz =\nZ −a\n−b\nf(z(−t))(−z′(−t))dt = −\nZ\nγ\nf(z)dz,\nÙ¥γ−: z = z(−t), t ∈[−b, −a].\n3)\nZ\nγ1+γ2+···+γn\nf(z)dz =\nZ\nγ1\nf(z)dz +\nZ\nγ2\nf(z)dz + · · · +\nZ\nγn\nf(z)dz,\nÙ¥γ1, γ2, · · · , γn´Ø>.:\tÃú\u0001S:\u001bn ∈N+^Uã1w-‚.\n4)\nI\nγ\nf(z(t))z′(t)dt =\nI\n¯γ\nf(z(t(τ)))z′(t(τ))t′(τ)dτ,\nÙ¥t = t(τ), τ ∈[α, β]•Uã1wµ4-‚\u001b•§.\n5)\nZ\nγ\n[αf(z) + βg(z)]dz = α\nZ\nγ\nf(z)dz + β\nZ\nγ\ng(z)dz,\nÙ¥f, g•Uã1w-‚γþ\u001b?¿ëY¼ê§?¿α, β ∈C."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n/Ï\nn z = x + iy\n¯z = x −iy Ú\nn x = z + ¯z\n2\ny = z −¯z\n2i\n\u001béA'X§·‚Œ±µ\n½Â3.3\nZ\nγ\nf(z) d¯z ≜\nZ\nγ\nf(z)dz,\nZ\nγ\nf(z)dx ≜1\n2\n\u0010 Z\nγ\nf(z)dz +\nZ\nγ\nf(z)d¯z\n\u0011\n,\nZ\nγ\nf(z)dy ≜1\n2i\n\u0010 Z\nγ\nf(z)dz −\nZ\nγ\nf(z)d¯z\n\u0011\n.\nef(z) = u + iv§Kk\nZ\nγ\nf(z)dz =\nZ\nγ\n(u + iv)(dx + idy) =\nZ\nγ\nudx −vdy + i\nZ\nγ\nvdx + udy.\n(1)\n53.1 \b , § • Œ k ½ Â\nZ\nγ\np(x, y)dx + q(x, y)dy§ , \u0000 r(1)ª Š\n•\nZ\nγ\nf(z)dz\u001b½Â."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n„Œ±aqu¢C¢Š¼ê\u001bRiemannÈ©½Â§5½ÂEÈ©.\nä N 5 ` § ® •γ´ « •DS k • \u001b U ã 1 w - ‚ §w = f(z)´\n« •DS \u001b ˜ ‡ E C ¼ ê § r - ‚γ? ¿ © ¤n‡ l ãa\n=\nz0, z1, · · · , zk−1, zk, · · · , zn = b§3z‡lã\n⌢\nzk−1zk(k = 1, 2, · · · , n)þ?\n\u0012˜:ξk§¿ŠÚª\nSn =\nn\nX\nk=1\nf(ξk)(zk −zk−1) =\nn\nX\nk=1\nf(ξk)△zk,\nÙ¥△zk = zk −zk−1§P△sk =\n⌢\nzk−1zk\u001b•Ý§δ = max\n1≤k≤n{△sk}.\bnÃ•\nO•…δ →0ž§ØØéγ\u001b©{Úξk\u001b\u0012{§SnkŽ˜\u001b4•§K¡ù\n‡4••¼êf(z)÷-‚γ \u001bÈ©(integral)§P•\nlim\nn→∞\nn\nX\nk=1\nf(ξk)△zk =\nZ\nγ\nf(z)dz.\n\bf(z)ëYÚγ1wž§EÈ©\nZ\nγ\nf(z)dz˜½•3."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚5w'ul•\u001bÈ©½Â. 5¿\u00143-‚lγþ§•‡©•\n:zk\u00165\u0016õ§z‡lã\n⌢\nzk−1zk(k = 1, 2, · · · , n)\u001b•ÝÑŒ±^†‚\nã△zk = zk −zk−1\u001b•ÝCq. u´§·‚k\n½Â3.4 e3-‚lγþ?¿ŠS\u001aò‚§\bò‚ã\u001b•Œ>•ªu0ž§\nò‚\u001b•Ýª•u˜‡(½\u001b4•§K¡ù‡4••-‚lγ\u001bl• (arc\nlength)§=\ns = lim\nn→∞\nn\nX\nk=1\n|△zk| = lim\nn→∞\nn\nX\nk=1\n|zk −zk−1|,\n¿¡ù‡-‚lγ´Œ¦•\u001b(rectiﬁable).\n´ y µ U ã 1 w lγ´ Œ ¦ • \u001b.\nlγ\n: z = z(t)´ Œ ¦ • \u001b ¿\n‡^‡´z(t)\u001b¢Ü†JÜ´k.C\u000b¼ê(pp66).\nl\r§eγŒ¦\n•§f(z)3γþëY§KŒ½Â\nZ\nγ\nf(z)ds ≜lim\nn→∞\nn\nX\nk=1\nf(z(tk))|z(tk) −z(tk−1)|."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â3.5 \u0017EC¼êf(z)3Œ¦•-‚lγþëY§KÙ'ul•s\u001b-‚\nÈ©½Â•\nZ\nγ\nf(z)ds =\nZ\nγ\nf(z)|dz| =\nZ\nγ\nf(z(t))|z′(t)|dt,\nw,§†ëêÀJÃ'.\n5Ÿ3.2 'ul•\u001bÈ©§kXe5Ÿµ\nZ\nγ−f(z)ds =\nZ\nγ\nf(z)ds,\n\f\f\f\nZ\nγ\nf(z)dz\n\f\f\f ≤\nZ\nγ\n|f(z)|ds."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.1 OŽ\nZ\nγ\nzdz§Ù¥γ•\n1) l\u0006:÷-‚z(t) = t + it2\u0014:1 + i;\n2) l\u0006:÷-‚z(t) = t2 + it\u0014:1 + i;\n3) l\u0006:÷¢¶\u00141§2÷²1uJ¶\u0014:1 + i."
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n)µ\n1)\nZ\nγ\nzdz =\nZ 1\n0\n(t + it2) · (1 + 2ti)dt =\nZ 1\n0\n(t −2t3 + 3t2i)dt = i.\n2)\nZ\nγ\nzdz =\nZ 1\n0\n(t2 + it) · (2t + i)dt =\nZ 1\n0\n(2t3 −t + 3t2i)dt = i.\n3)\nZ\nγ\nzdz =\nZ\nγ1:z=x,x∈[0,1]\nzdz +\nZ\nγ2:z=1+iy,y∈[0,1]\nzdz\n=\nZ 1\n0\nxdx +\nZ 1\n0\n(1 + iy) · idy = i.\n□"
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.2 OŽ\nZ\nγ\n¯zdz§Ù¥γ•\n1) l\u0006:÷-‚z(t) = t + it2\u0014:1 + i;\n2) l\u0006:÷-‚z(t) = t2 + it\u0014:1 + i;\n3) l\u0006:÷¢¶\u00141§2÷²1uJ¶\u0014:1 + i.\n)µ\n1)\nZ\nγ\n¯zdz =\nZ 1\n0\n(t + it2) · (1 + 2ti)dt =\nZ 1\n0\n(t + 2t3 + t2i)dt = 1 + i\n3.\n2)\nZ\nγ\n¯zdz =\nZ 1\n0\n(t2 + it) · (2t + i)dt =\nZ 1\n0\n(2t3 + t −t2i)dt = 1 −i\n3.\n3)\nZ\nγ\n¯zdz =\nZ\nγ1:z=x,x∈[0,1]\n¯zdz +\nZ\nγ2:z=1+iy,y∈[0,1]\n¯zdz\n=\nZ 1\n0\nxdx +\nZ 1\n0\n(1 + iy) · idy = 1 + i.\n□"
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.3△OŽ\nI\nγ\ndz\n(z −z0)n+1§Ù¥γ : |z −z0| = r\u0014•§n ∈Z.\n)µ -‚γ\u001bëê•§•z = z0 + reiθ§Ù¥θ ∈[0, 2π]. u´\nI\nγ\ndz\n(z −z0)n+1 =\nZ 2π\n0\nireiθdθ\nrn+1ei(n+1)θ = i\nrn\nZ 2π\n0\ne−inθdθ\n=\nn 2πi, n = 0,\n0,\nn̸ = 0.\n`²È©Š†È©´‚\u000b±\u001b¥%†Œ»Ã'.\n□"
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu´§\u0017)˜‡¯KµŸo^‡e§?¿EC¼ê÷µ4-‚\u001bÈ©Š\n•\"º\n5¿\u0014µ ~3.1-~3.3¥È©Š†È©´‚Ã'§½÷µ4-‚\u001bÈ©Š\n•\"\u001b^‡§ŒU†\u001aÈ¼ê\u001b)Û59«•\u001büëÏ5k'."
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.2.\nCauchy-GoursatÄ\u001d½n\nØ”3\\r^‡e5wµ\u0017f(z) = u + iv3üëÏ«•DS??)Û§\n…f ′(z)3DSëY.¤±§f ′(z) = ux + ivx = vy −iuy§uÚv9§‚\u001b \u0013\nêux, uy, vx, vy3DSëY§…÷vCauchy-Riemann•§µux = vy§uy =\n−vx.\u0012γ•DS?¿˜^{ü4-‚§G•γ¤Œ\u001b«•§K|^Greenú\nª(ë„N¹II§pp282)ÚCauchy-Riemann•§\u001a\nI\nγ\nf(z)dz =\nI\nγ\nudx −vdy + i\nI\nγ\nvdx + udy\n=\nZZ\nG\n(−vx −uy)dσ + i\nZZ\nG\n(ux −vy)dσ = 0,\n=f(z)÷üëÏ«•DS?Û˜^4-‚\u001bÈ©•\"."
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n3.1 Cauchy-GoursatÄ\u001d½n (½CauchyÈ©½n)\ne¼êf(z)3üëÏ«•DS??)Û§Kf(z)÷DS\u001b?Û˜^µ4-\n‚γ\u001bÈ©•\"§=\nI\nγ\nf(z)dz = 0.\n53.3 1) -‚γ™7´{ü-‚.\n2) eÈ©-‚γ = ∂D§¼êf(z)3DS†γþ)Û(=34«•D = D ∪\nγþ)Û)§K\nI\nγ\nf(z)dz = 0.\n¯¢þ§e¼êf(z)3DS)Û§34«•DþëY§K\nI\n∂D\nf(z)dz = 0."
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*½n3.2 e¼êf(z)34Ý/•R : a ≤x ≤b, c ≤y ≤dþ)Û§\nK\nI\n∂R\nf(z)dz = 0.\ny²µ(\u0013©{)-η(R) =\nI\n∂R\nf(z)dz§©R•o‡Ó{\u001bÝ/R(k)§Ù\n¥k = 1, 2, 3, 4.u´§η(R) = η(R(1))+η(R(2))+η(R(3))+η(R(4)). Ïd§–\n\b•3,‡η(R(j))¦\u001a|η(R(j))| ≥1\n4|η(R)|§Ø”L«ù‡Ý/R(j)•R1.\n•ge\u0016,,§\u001a\u0014Ý/@\nR ⊇R1 ⊇R2 ⊇· · · ⊇Rn ⊇· · ·\n…|η(Rn)| ≥1\n4|η(Rn−1)|. Ïd§|η(Rn)| ≥1\n4n|η(R)|. Ý/RnÂñu:z∗∈\nR (u´§é?¿\u001bδ > 0§¦\u001a\bn¿©Œž§kRn ⊆{z : |z −z∗| < δ})."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÄk§\u0012δ > 0¿©\u0002§¦\u001a3|z −z∗| < δSf(z))Û. Ùg§eε > 0‰\n½§\u0012δ¦\n\f\f\ff(z) −f(z∗)\nz −z∗\n−f ′(z∗)\n\f\f\f < ε¤á. |^\nI\n∂Rn\ndz = 0Ú\nI\n∂Rn\nzdz =\n0\u001a\nη(Rn) =\nI\n∂Rn\n[f(z) −f(z∗) −f ′(z∗)(z −z∗)]dz.\nu ´ §|η(Rn)|\n≤\nε\nI\n∂Rn\n|z −z∗| · |dz|\n≤\nεdnLn§ Ù ¥Ln•Rn\u001b ±\n•§dn•Rn\u001bé\u000e‚•Ý. eL•R\u001b±•§d•R\u001bé\u000e‚•Ý§Kdn =\n2−nd§Ln = 2−nL. \u0019|η(R)| ≤4n|η(Rn)| ≤4n · 4−ndLε = dLε. 2dε\u001b?\n¿5§=\u001a·K(Ø.\n□"
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*½n3.3 \u0017¼êf(z)3R′þ)Û§Ù¥R′´Ý/R¥Ø\u0016k•õ‡S\n:ξj\u001b«•. eé?¿j§klim\nz→ξj(z −ξj)f(z) = 0§K\nI\n∂R\nf(z)dz = 0.\ny²µØ”••Äü:ξœ/§dž©R•9‡Ý/§u´\nI\n∂R\nf(z)dz =\nI\n∂R0\nf(z)dz§Ù¥R0´RS\u001b•¹S:ξ\u001b\u0002Ý/. db\u0017§é?¿¿\n©\u0002\u001bε > 0§\u0012R0¿©\u0002¦\u001a|f(z)| ≤\nε\n|z −ξ|§Ù¥z ∈∂R0. Ø”\n\u0017ξ´∂R0\u001b¥%§•\nI\n∂R0\n|dz|\n|z −ξ| < 8. ¤±§\n\f\f\f\nI\n∂R\nf(z)dz\n\f\f\f =\n\f\f\f\nI\n∂R0\nf(z)dz\n\f\f\f ≤ε\nI\n∂R0\n|dz|\n|z −ξ| < 8ε.\n2dε\u001b?¿5Œ•§·K(Ø¤á.\n□"
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*½n3.4 e¼êf(z)3m\u000b\u0003D : |z −z0| < ρS)Û§KéDS?¿4-\n‚γ§k\nI\nγ\nf(z)dz = 0.\ny²µ-F(z) =\nZ\nσ\nf(z)dz§Ù¥σ•²1‹I¶\u001bò‚.u´§dF(z)\ndz\n=\nf(z).\n□\n*½n3.5 \u0017¼êf(z)3«•D′S)Û§Ù¥D′´m\u000b\u0003D¥Ø\u0016k•õ\n‡S:ξj\u001b«•. eé?¿j§klim\nz→ξj(z −ξj)f(z) = 0§Ké?¿D′S4-\n‚γ§k\nI\nγ\nf(z)dz = 0.\nw,§é˜„\u001büëÏ«•§‚È©÷4-‚\u001bÈ©•\"\u001b¿‡^‡´\n-‚È©†´‚Ã'."
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n3.6 e¼êf(z)3üëÏ«•DSëY§K¼êf(z)3DS??)Û\n\u001b¿‡^‡´\nZ\nγ\nf(z)dz†ë(å:9ª:\u001b´‚γÃ'.\ny²µ(7‡5) dCauchy-Goursat½n=•.\n(¿©5) \u001b½:z0 ∈D§?\u0012˜:z ∈D§db\u0017•\nZ z\nz0\nf(z)dz\u001bŠ†ë\n(å:z09ª:z\u001b´‚Ã'§¤±§½Â\n˜‡z ∈D•üŠ¼ê\nF(z) =\nZ z\nz0\nf(z)dz."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n±z•¥%Š˜‡¹uDS\u001b\u0002\u000bΓ§\u0012|△z|¿©\u0002¦\u001az + △zE¹uΓS.\nu´§dÈ©†´‚Ã'£Œk\u0012z0\u0014z\u001b†‚ã§2\u0012z\u0014z + △z \u001b†\n‚ã¤§\u001a\u0014\nF(z + △z) −F(z) =\nZ z+△z\nz0\nf(ξ)dξ −\nZ z\nz0\nf(ξ)dξ =\nZ z+△z\nz\nf(ξ)dξ.\nÏ•f(z)3DSëY§¤±é?‰½\u001bε > 0§•3δ > 0¦\u001aé÷v|ξ −\nz| < δ\u001b˜ƒ\u001bξÑ3ΓS(=\b|△z| < δž)§ok|f(ξ) −f(z)| < ε¤á. ¤\n±\n\f\f\fF(z + △z) −F(z)\n△z\n−f(z)\n\f\f\f =\n1\n|△z|\n\f\f\f\nZ z+△z\nz\nf(ξ)dξ −\nZ z+△z\nz\nf(z)dξ\n\f\f\f\n≤\n1\n|△z|\nZ z+△z\nz\n|f(ξ) −f(z)| · |dξ| ≤\n1\n|△z| · ε · |△z| = ε.\nl\r§F ′(z) = f(z). Ïd§F(z)´DS\u001b˜‡)Û¼ê. 2d½n/)Û\n¼ê\u001b\u0013êE´)Û¼ê0(½n3.10, pp78)•§f(z)´DS\u001b˜‡)Û¼\nê.\n□"
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\níØ3.1 e¼êf(z)3üëÏ«•DS??)Û§K7•3DS\u001b˜‡)\nÛ¼êF(z)¦\u001aF ′(z) = f(z).\n½Â3.6 e¼êF(z)3«•DS\u001b\u0013ê\u001fuf(z)§=F ′(z) = f(z)§K\n¡F(z)´f(z)3«•DS\u001b˜‡\u0006¼ê(primitive function).\nw,§¼êf(z)\u001b?Ûü‡\u0006¼êF1, F2ƒ\u000b˜‡~ê. ¯¢þ§Ï\n•(F1(z) −F2(z))′ = F ′\n1(z) −F ′\n2(z) = f(z) −f(z) = 0§¤±§F1(z) −\nF2(z) =~ê.\n?˜Ú§e¼êf(z)3«•DSk˜‡\u0006¼êF(z)§Kf(z)kÃ¡õ‡\u0006\n¼ê§…äk˜„LˆªF(z) + C§Ù¥C•?¿~ê.\n½Â3.7 ½Âf(z)\u001b\u0006¼ê\u001b˜„LˆªF(z) + C •f(z)\u001bØ½È© (in-\ndeﬁnite integral)§P\nZ\nf(z)dz = F(z) + C."
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n3.7 ef(z)3üëÏ«•DS??)Û§F(z)•f(z)\u001b˜‡\u0006¼ê§\nK\nZ z1\nz0\nf(z)dz = F(z1) −F(z0),\nÙ¥?¿\u001bz0, z1 ∈D.\ny²µÏ•\nZ z\nz0\nf(z)dz•´f(z)\u001b˜‡\u0006¼ê§¤±§\nZ z\nz0\nf(z)dz −F(z) = C,\nÙ¥C•~ê. \bz = z0ž§kC = −F(z0). l\r§\nZ z\nz0\nf(z)dz = F(z) −F(z0),\n(Øá\u001a.\n□"
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.4 \u0017v(x, y) = ex(y cos y + x sin y) + x + y§¦,˜‡NÚ¼êu¦\n\u001af(z) = u(x, y) + iv(x, y))Û…f(0) = 0.\n)µ(Ø½È©{) Ï•v(x, y) = ex(y cos y + x sin y) + x + y§¤±\nvx = ex[y cos y + (x + 1) sin y] + 1,\nvy = ex[(1 + x) cos y −y sin y] + 1.\nqÏ•f(z) = u(x, y) + iv(x, y))Û§¤±\nf ′(z) = vy + ivx\n= ex[(1 + x) cos y −y sin y] + 1 + ex[y cos yi + (x + 1) sin y i] + i\n= ex(cos y + i sin y)(1 + x + iy) + 1 + i = ez(1 + z) + 1 + i.\nl\r§\nf(z) =\nZ\nf ′(z)dz =\nZ\n[ez(1 + z) + 1 + i]dz = zez + (1 + i)z + C,\nÙ¥C•?¿~ê. qÏ•f(0) = 0§¤±f(z) = zez + (1 + i)z. Ïd§\nu(x, y) = Re(f(z)) = Re\n\u0010\nzez + (1 + i)z\n\u0011\n= ex(x cos y −y sin y) + x −y.\n□"
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.5 ¦È©\nZ\nγ\nzez2dz\u001bŠ§Ù¥γ ´l\u0006:\u0014i\u001b†‚ã.\n)µÏ•¼êf(z) = zez23\u0012‡E²¡þ??)Û§¤±È©\nZ\nγ\nzez2dz\u001b\nŠ••6uå:0Úª:i. qÏ•f(z) = zez2 \u001b˜‡\u0006¼ê•\nF(z) = 1\n2ez2,\n¤±§\nZ\nγ\nzez2dz =\nZ i\n0\nzez2dz = 1\n2ez2\f\f\f\ni\nz=0 = 1 −e\n2e .\n□"
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.6 ¦È©\nZ\nγ\nf(z)dz\u001bŠ§Ù¥¼êf(z) = e−y(cos x + i sin x)ÚÈ©-\n‚γ : z = z(t) = (1 −t2) + it§t ∈[−1, 1].\n)µÏ•¼êf(z) = e−y(cos x + i sin x) = e−y · eix = ei(x+iy) = eiz3\u0012‡E\n²¡þ??)Û§¤±È©\nZ\nγ\nf(z)dz\u001bŠ••6uå:−iÚª:i. qÏ\n•f(z) = eiz \u001b˜‡\u0006¼ê•\nF(z) = −ieiz,\n¤±§\nZ\nγ\nf(z)dz =\nZ i\n−i\nf(z)dz = −ieiz\f\f\f\ni\nz=−i = i(e −e−1).\n□"
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.3.\nEÜ4´½n\ne¡§·‚òüëÏ«•þ\u001bCauchy-Goursat½ní2\u0014õëÏ«•þ.\n\u0017¼êf(z)3õëÏ«•DS)Û§γ•DS\u001b?¿˜^{ü4-‚.\neγ\u001bSÜ\u0011\u001c¹uD§f(z)3γþ9ÙSÜ)Û§K\nI\nγ\nf(z)dz = 0. \u0002\n´§\bγ\u001bSÜØ\u0011\u001c¹uDž§Ø˜½kÈ©Š\nI\nγ\nf(z)dz = 0.\nb\u0017γ, γ1•DS\u001b?¿ü^{ü4-‚§γ13γ\u001bSÜ§…±γ9γ1•>.\n\u001b«•D1\u0011\u001c¹uD§Šü^Øƒ\u0002\u001blã\n⌢\nAA′ 9\n⌢\nBB′§Xeã"
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu ´ §AEBB′E′A′A9AA′F ′B′BFA/ ¤ ü ^ \u001c 3DS \u001b { ü 4\n- ‚ § § ‚ \u001b S Ü \u0011 \u001c ¹ uD§ ¤ ± k\nI\nAEBB′E′A′A\nf(z)dz\n=\n0Ú\nI\nAA′F ′B′BFA\nf(z)dz = 0. ƒ\\þ¡üª\u001aµ\nI\nγ\nf(z)dz +\nI\nγ−\n1\nf(z)dz = 0\n½\nI\nγ\nf(z)dz =\nI\nγ1\nf(z)dz."
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nþ¡\u001bL§`²µ\nerγ9γ1w¤˜^EÜ4´Γ = γ ∪γ−\n1 §\b¤«•D\u001b>.§Ù½•\n•µ÷Γ\u001b\u0014•c?ž§Γ\u001bSÜ«•D1o3Γ\u001b†>§K\nI\nΓ\nf(z)dz = 0.\n½ö`§3«•S\u001b˜‡)Û¼êf(z)÷4-‚γ\u001bÈ©\nI\nΓ\nf(z)dz§ØÏ\n4-‚γ3«•SŠëYC/(=4-‚\u001bÓÔC/)\rUCÙŠ§•‡3\nC/L§¥-‚Ø²Lf(z)Ø)Û\u001b:))¡•4´C/½n.\n~3.7 OŽ\nI\nγ\ndz\nz −z0\n§Ù¥Ù¥γ••¹z0\u001b?Û˜^{ü4-‚(\u0012\u0014•).\n) µ \u0012 A Ï \u001b { ü 4 - ‚γ\n:\n|z −z0|\n=\nr§ Ù ¥r\n>\n0§ d\n~3.3•§\nI\n|z−z0|=r\ndz\nz −z0\n= 2πi. 2|^4´C/½nŒ•§\nI\nγ\ndz\nz −z0\n= 2πi.\n□"
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\no(þ¡\u001b(J§?˜ÚŒ±\u001a\u0014µ\n½ n3.8(E Ü 4 ´ ½ n) \u0017γ• õ ë Ï « •DS \u001b ˜ ^ { ü 4 -\n‚§γ1, · · · , γn´3γ SÜ\u001b{ü4-‚§§‚pØ•¹•pØƒ\u0002§\n¿…±γ§γ1, · · · , γn•>.\u001b«•\u0011\u001c¹uD. e¼êf(z)3DS)Û§\nK\n1)\nI\nγ\nf(z)dz =\nn\nX\nk=1\nI\nγk\nf(z)dz§Ù¥γ†γ1, · · · , γnþ\u0012\u0014•.\n2)\nI\nΓ\nf(z)dz = 0§Ù¥Γ = γ\n[ \u0010\nn[\nj=1\nγ−\nj\n\u0011\n´dγ9γ1, · · · , γn¤Œ¤\u001bEÜ\n4´§γ±_ž\u0002••Š•4-‚Γ\u001b\u0014•§\rγ1, · · · , γn±^ž\u0002••Š\n•4-‚Γ\u001b\u0014•."
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.8 ¦e\u000fÈ©\u001bŠµ1)\nI\n|z|=1\ndz\n(z −2)2(z + 3).\n2)\nI\n|z|=3\ndz\nz2 −3z −4.\n3)\nI\n|z−1|=2\n3z −2i\nz2 −iz dz.\n4)\nI\n|z−i|=1\n2\n1\n(z2 + 1)zdz.\n)µ1) Ï•¼êf(z) =\n1\n(z −2)2(z + 3)3«•|z| < 1S)Û§¤±\ndCauchy-Goursat½n•§\nI\n|z|=1\ndz\n(z −2)2(z + 3) = 0.\n2)\nI\n|z|=3\ndz\nz2 −3z −4 =\nI\n|z|=3\n1\n5(\n1\nz −4 −\n1\nz + 1)dz\n= 1\n5\nI\n|z|=3\n1\nz −4dz −1\n5\nI\n|z|=3\n1\nz + 1dz = 0 −1\n5 · 2πi = −2πi\n5 .\n3)\nI\n|z−1|=2\n3z −2i\nz2 −iz dz =\nI\n|z−1|=2\n2\nzdz +\nI\n|z−1|=2\n1\nz −idz = 2 · 2πi + 2πi = 6πi.\n4)\nI\n|z−i|=1\n2\n1\n(z2 + 1)zdz =\nI\n|z−i|=1\n2\n1\nzdz −1\n2\nI\n|z−i|=1\n2\n1\nz −idz −1\n2\nI\n|z−i|=1\n2\n1\nz + idz\n= 0 −1\n2 · 2πi −0 = −πi.\n□"
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.4.\nMathematica^‡35EC¼ê6¥\u001bA^*\n~XI.11 OŽe\u000fÈ©\u001bŠ.\n1)\nZ\nγ\n(5z + 8¯z)dz§Ù¥-‚γ´l\u0006:\u0014:1 −2i\u001b†‚ã.\n2)\nZ\nγ\nei3zdz§Ù¥-‚γ´_ž\u0002••l:−i÷\u000bl|z| = 1 \u0014:i\u001blã.\n3)\nI\n|z−1|=2\nsin 3z\nz −1dz.\n) 1) dK¿•§-‚γ\u001bëê•§•µz = (1 −2i)t§Ù¥t ∈[0, 1]. ¤\n±§\nZ\nγ\n(5z + 8¯z)dz =\nZ 1\n0\n[5(1 −2i)t + 8(1 −2i)t](1 −2i)dt. Ñ\\\nIntegrate[(5∗(1−2∗I)∗t+8∗Conjugate[(1−2∗I)∗t])∗(1−2∗I), {t, 0, 1}]\nŒ\u001aÑÑ\u001b(J/25\n2 −10i0.\ne†\u001aÑ\\/NIntegrate[5 ∗z + 8 ∗Conjugate[z], z, 0, 1 −2 ∗I]0§Œ\u001aÑ\nÑ\u001b(J/12.5 −10.i0."
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) dK¿•§-‚γ\u001bëê•§•µz =\np\n1 −t2 + it§Ù¥t ∈[−1, 1]. ¤\n±§\nZ\nγ\nei3zdz =\nZ 1\n−1\nei3(\n√\n1−t2+it)(\n−t\n√\n1 −t2 + i)dt. Ñ\\\n/Integrate[Exp[I∗3∗(Sqrt[1−t∧2]+I∗t)]∗((−t)/Sqrt[1−t∧2]+I), {t, −1, 1}]0§\n$1ÐÈ˜†™k(J. e\u0012-‚γ\u001bëê•§•µz = eit§Ù¥t ∈\n[−π\n2, π\n2]. ¤±§\nZ\nγ\nei3zdz =\nZ\nπ\n2\n−π\n2\nei3(cos t+i sin t)eitidt. Ñ\\\n/Integrate[Exp[I∗3∗(Cos[t]+I∗Sin[t])]∗Exp[I∗t]∗I, {t, −Pi/2, Pi/2}]0§\nŒ\u001aÑÑ\u001b(J/2\n3iSinh[3]0.\ne5¿\u0014\u001aÈ¼êei3z3E²¡þ)Û§KÈ©-‚γŒO†•J¶þ\n\u001b†‚ã§Ùëê•§•µz = it§Ù¥t ∈[−1, 1]. ¤±§\nZ\nγ\nei3zdz =\nZ 1\n−1\ne−3tidt. Ñ\\/Integrate[Exp[−3 ∗t] ∗I, {t, −1, 1}]0§Œ\u001aÑÑ\u001b(J\n2\n3iSinh[3]."
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 3a 第三章 复积分·复变函数的积分",
+      "text": "EC¼ê\u001bÈ©\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 36 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) dK¿•§-‚γ\u001bëê•§•µz = 1 + 2eit§Ù¥t ∈[0, 2π]. ¤±§\nI\n|z−1|=2\nsin 3z\nz −1dz =\nZ 2π\n0\nsin(3(1 + 2eit))idt.\nÑ\\/Integrate[Sin[3 ∗(1 + 2 ∗Exp[I ∗t])] ∗I, {t, 0, 2 ∗Pi}]0§Œ\u001aÑÑ\n\u001b(J/2πiSin[3]0.\n,˜«•{§|^1ÊÙ\u001b3ê½n§Ï•\nI\n|z−1|=2\nsin 3z\nz −1dz = 2πiRes\nhsin 3z\nz −1, 1\ni\n.\nÑ\\/Residue[Sin[3 ∗z]/(z −1), {z, 1}]0§Œ\u001a(J/Sin[3]0. ¤±§¤\n¦\u001bÈ©Š•/2πiSin[3]0.\n□"
+    }
+  ]
+}

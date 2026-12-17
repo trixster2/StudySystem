@@ -1,0 +1,260 @@
+{
+  "document_id": "doc_117014b1ff123208",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c11\u001b\nó§êÆµÈ©C†\nEngineering Mathematics: Integral Transforms\n18Ù\nFp“C†"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5È©C†6ë•Ö8\n•\n1. Ü\u0003\u0015§È©C†£1o‡¤§p\u001f\u0013˜Ñ‡\u0016§2004.\n•\n2. D. Zwillinger, Standard Mathematical Tables and Formulae,\nChapman & Hall/ CRC, New York, 2003.\n•\n3. B. Davies, Integral Transforms and Their Applications (Third Ed.),\nSpringer Verlag, 2002.\n•\n4. A. Erdelyi, Tables of Integral Transforms, Vol. I and II,\nMcGraw-Hill, New York, 1954.\n•\n5. L. Grafakos, Classical Fourier Analysis (Second Ed.), Springer Verlag,\n2008.\n•\n6. R. Iorio, V.M. Iorio, Fourier Analysis and Partial Differential Equations,\nCambridge University Press, 2001."
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5È©C†6ë•Ö8(Y)\n•\n7. E.I. Jury, Theory and Applications of the z-Transform Method, Krieger,\n1964.\n•\n8. M.J. Lighthill, Introduction to Fourier Analysis and Generalized Functions,\nCambridge University Press, Cambridge, 1964.\n•\n9. O.P. Misra and J.L. Lavoine, Transform Analysis of generalized functions,\nElsevier Science Publ. B.V., 1986.\n•\n10. E.M. Stein, G. Weiss, Introduction to Fourier Analysis on Euclidean\nSpaces, Princeton University Press, 1971.\n•\n11. C.J. Tranter, Integral Transforms in Mathematical physics (2nd ed.),\nJohn Wiley & Sons, New York, 1956. (¥È\u001d, 3rd Ed. 1966)\n•\n12. D.V. Widder, An Introduction to Transform Theory, Academic Press,\nNew York, 1972."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÈ©C†\u001b˜„/ª•\nF(s) =\nZ b\na\nf(x)K(s, x)dx,\nÙ¥K(s, x)¡•Ø¼ê(kernel function)§¡F(s)•f(x)\u001bÈ©C† (Inte-\ngral Transform)§\rdF(s)¦f(x)¡•_C†(inverse transform)§¦_C\n†\u001búª¡•‡üúª(reciprocal formula).\n~ ^ \u001b kFourierC † !LaplaceC † !MellinC † !HankelC\n†!StieltjesC†!HilbertC†!RadonC†\u001f."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÜ©C†\u001b½ÂXeµ\nFourierC†\nF(λ) = F[f(x)] =\nZ +∞\n−∞\nf(x)e−iλxdx,\nf(x) = F−1[F(λ)] = 1\n2π\nZ +∞\n−∞\nF(λ)eiλxdλ.\nFourier\u0014uC†\nF(λ) = Fs[f(x)] =\nZ +∞\n0\nf(x) sin(λx)dx,\nf(x) = F−1\ns [F(λ)] = 2\nπ\nZ +∞\n0\nF(λ) sin(λx)dλ.\nFourier{uC†\nF(λ) = Fc[f(x)] =\nZ +∞\n0\nf(x) cos(λx)dx,\nf(x) = F−1\nc [F(λ)] = 2\nπ\nZ +∞\n0\nF(λ) cos(λx)dλ."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nLaplaceC†\nF(s) = L[f(x)] =\nZ +∞\n0\nf(x)e−sxdx,\nf(x) = L−1[F(s)] = 1\n2πi\nZ β+i∞\nβ−i∞\nF(s)esxds,\nÙ¥βŒuF(s)¤kÛ:\u001b¢Ü.\nMellinC†\nM(s) = M[f(x)] =\nZ ∞\n0\nf(x)xs−1dx,\nf(x) = M−1[M(s)] = 1\n2πi\nZ β+i∞\nβ−i∞\nM(s)x−sds.\nHankelC†\nH(t) = H[f(x)] =\nZ +∞\n0\nxJν(tx)f(x)dx,\nf(x) = H−1[H(t)] =\nZ +∞\n0\ntJν(tx)H(t)dt,\nÙ¥Jν(x)•ν\u001eBessel¼ê."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n56.1 ˜„5`§˜‡C†vk•˜\u001b_C†.\n~X§ü‡==3˜‡:þØÓ\u001b¼êkƒÓ\u001bC†.\u0002´§?¿\u001bC†\n–õk˜‡ëY\u001b_C†§Ó˜‡C†\u001b_C†˜„•=3§‚\u001bØë\nY:þØÓ(ë„[R. Churchill, Operational Mathematics (3rd ed.), McGraw-\nHill, New York, 1972]).\nÈ©C†\u001b-‡A^Ò´ÏLÈ©C†r~‡©•§C¤“ê•§!½\nör ‡©•§C¤~‡©•§§{z¦)Ñ”¼ê.,\u00002¦”¼ê\u001b\n_C†§\u001a\u0014”\u0006¼ê§=\u0006•§\u001b)."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n18Ù\nFourier C†\n\n1˜! Fourier C†\u001bÚ\\\n\n1\u0013! Fourier C†\u001b5Ÿ\n\n1n! Fourier C†\u001bA^\n\n1o! lÑFourier C†\n\n1Ê! ¯„Fourier C†"
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nFourierC†\u001bÚ\\\n1.1.\nFourierC†\u001b½Â\nFourierÈ©¢Sþ´Fourier?ê\u001b˜«4•/ª. §•@´dFp“(B.J.\nFourier, 1786 ∼1830)31822cÍ¶\u001b;Í59\u001b)ÛnØ6¥Ú\\.\n½ n6.1(Fourier? ê ½ n) e ˜ ‡ ± Ï •2l\u001b ¼ êf(x)3[−l, l]þ ÷\nvDirichlet^‡§=f(x)3[−l, l]þ÷v: 1)ëY½•kk•‡1˜am\nä:; 2)•kk•‡4Š:§Kf(x)3[−l, l]þŒÐm¤Fourier?ê. 3ë\nY:?§(n\u000e/ª)\nf(x) = a0\n2 +\n∞\nX\nn=1\n(an cos nπ\nl x + bn sin nπ\nl x),\n(1)\nÙ¥Xê\na0 = 1\nl\nZ l\n−l\nf(t)dt,\nan = 1\nl\nZ l\n−l\nf(t) cos nπ\nl tdt,\nbn = 1\nl\nZ l\n−l\nf(t) sin nπ\nl tdt,\nn = 1, 2, · · · ."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nòXêan, bn“\\(1)§¿|^n\u000e¼ê\u001bÚ\u000bzÈúªŒ\u001a\nf(x) = 1\n2l\nZ l\n−l\nf(t)dt +\n∞\nX\nn=1\n1\nl\nZ l\n−l\nf(t) cos nπ\nl (x −t)dt\n= 1\n2l\nZ l\n−l\nf(t)dt + 1\nπ\n∞\nX\nn=1\n△λn\nZ l\n−l\nf(t) cos λn(x −t)dt,\nÙ¥\nλn = nπ\nl ,\n△λn = λn+1 −λn = π\nl .\nØ”\u00174•\nlim\nl→+∞\nZ l\n−l\n|f(t)|dt\n•3§K\bl →+∞ž§ 1\n2l\nZ l\n−l\nf(t)dt →0§…/ªþ(CauchyÌŠ¿Âe)\n1\nπ\n∞\nX\nn=1\n△λn\nZ l\n−l\nf(t) cos λn(x −t)dt →1\nπ\nZ +∞\n0\ndλ\nZ +∞\n−∞\nf(t) cos λ(x −t)dt."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n¤±§Œ±ßŽ(CauchyÌŠ¿Âe)\nf(x) = 1\nπ\nZ +∞\n0\ndλ\nZ +∞\n−∞\nf(t) cos λ(x −t)dt.\n2|^Eulerúªeiθ = cos θ + i sin θ§K\u001arþ¡Fourier?ê\u001bn\u000e/ª\n=z•E•ê/ª\nf(x) = 1\n2π\nZ +∞\n0\ndλ\nZ +∞\n−∞\nf(t)eiλ(x−t)dt + 1\n2π\nZ +∞\n0\ndλ\nZ +∞\n−∞\nf(t)e−iλ(x−t)dt\n= 1\n2π\nZ +∞\n0\ndλ\nZ +∞\n−∞\nf(t)eiλ(x−t)dt + 1\n2π\nZ 0\n−∞\ndλ\nZ +∞\n−∞\nf(t)eiλ(x−t)dt\n= 1\n2π\nZ +∞\n−∞\ndλ\nZ +∞\n−∞\nf(t)eiλ(x−t)dt\n= 1\n2π\nZ +∞\n−∞\nh Z +∞\n−∞\nf(t)e−iλtdt\ni\neiλxdλ.\n(2)\nþª•¡•FourierÈ©úª."
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n•\nî‚y²FourierÈ©úª§Ú\\e¡Ún.\nÚn6.1 (Riemann-LebesgueÚn)\n\u0017f ∈C[a, b]§K\nlim\nn→+∞\nZ b\na\nf(x) sin(nx)dx = 0.\nRiemann-LebesgueÚn\u001by²Œ±ë„5êÆ©Û6½5¢C¼ê6\u0013\ná§ùplÑ."
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n6.2 eRþ\u001b¼êf(x)÷ve\u000f^‡µ\n1) f(x)3Rþ?˜k•«mþ÷vDirichlet^‡¶\n2) È©\nZ +∞\n−∞\n|f(x)|dxÂñ(•¡•f(x)3Rþ´ýéŒÈ\u001b)§\nK¼êF(λ) =\nZ +∞\n−∞\nf(x)e−iλxdx3Rþ•3§…÷v\n(1) lim\n|λ|→∞F(λ) = 0.\n(2) |F(λ)| ≤\nZ +∞\n−∞\n|f(x)|dx.\n(3) F(λ)3Rþ´˜—ëY\u001b.\ny²µ (1)´Riemann-LebesgueÚn. (2)w,. éu(3)§Ï•\n|F(λ + h) −F(λ)| ≤\nZ +∞\n−∞\n|e−i(λ+h)xf(x) −e−iλxf(x)|dx\n≤\nZ +∞\n−∞\n|e−ihx −1| · |f(x)|dx\n¥mà†λÃ'§¤±d››Âñ½n•µþª3h →0žÂñu0. □"
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n6.3 (FourierÈ©½n)\neRþ\u001b¼êf(x)´ýéŒÈ\u001b§…äkëY\u001b\u0013¼êf ′(x)§Ké?¿\n\u001bx ∈R§k\n1\n2π p.v.\nZ +∞\n−∞\nF(λ)eiλxdλ = f(x),\nÙ¥F(λ) =\nZ +∞\n−∞\nf(x)e−iλxdx§\u001dÙ\u001b‡~È©ÂñÑ´•CauchyÌŠ\n¿Âe\u001bÂñ§\u0000¡Ø2rN.\n*y²µdb\u0017Ú½n6.2•§F(λ)3Rþ´˜—ëY\u001b. e¡\u001b½x ∈\nRÚ¿©Œ\u001b\u0014êN§·‚k\n1\n2π\nZ N\n−N\nF(λ)eiλxdλ = 1\n2π\nZ +∞\n−∞\nh Z N\n−N\neiλ(x−t)dλ\ni\nf(t)dt\n= 1\nπ\nZ +∞\n−∞\nf(t)sin N(x −t)\nx −t\ndt = 1\nπ\nZ +∞\n−∞\nf(x + ξ)sin Nξ\nξ\ndξ."
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n-M > 0§P\nI1 = 1\nπ\nZ −M\n−∞\nf(x + ξ)sin Nξ\nξ\ndξ,\nI2 = 1\nπ\nZ M\n−M\nf(x + ξ)sin Nξ\nξ\ndξ,\nI3 = 1\nπ\nZ +∞\nM\nf(x + ξ)sin Nξ\nξ\ndξ.\né?¿\u001bε > 0§\u0012½¿©Œ\u001bM > 0§Kk\n|I1| + |I3| ≤\n1\nMπ\nZ +∞\n−∞\n|f(x + ξ)|dξ < ε\n2.\nÏ•¼êf(x)3RþäkëY\u001b\u0013¼ê§¤±\nI2 = 1\nπ\nZ M\n−M\nf(x + ξ) −f(x)\nξ\nsin Nξdξ + f(x)\nπ\nZ M\n−M\nsin Nξ\nξ\ndξ\n= 1\nπ\nZ M\n−M\nh Z 1\n0\nf ′(x + τξ)dτ\ni\nsin Nξdξ + f(x)\nπ\nZ NM\n−NM\nsin η\nη dη."
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n? ˜ Ú § | ^Riemann-LebesgueÚ n Ú \u001f ª\nZ +∞\n−∞\nsin t\nt dt\n=\nπ(ë „\n~5.18)§\u0012¿©Œ\u001bN0 > 0§¦\u001a\bN > N0žk\n\f\f\f1\nπ\nZ M\n−M\nh Z 1\n0\nf ′(x + τξ)dτ\ni\nsin Nξdξ\n\f\f\f < ε\n4,\n\f\f\ff(x)\nπ\nZ NM\n−NM\nsin η\nη dη −f(x)\n\f\f\f < ε\n4.\nu´§\bN > N0žk|I2−f(x)| < ε\n2. Ïd§é?¿\u001bε > 0§\bN > N0ž\nk\n\f\f\f 1\n2π\nZ N\n−N\nF(λ)eiλxdλ −f(x)\n\f\f\f < ε.\n□"
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n56.2 1)þ¡FourierÈ©½n\u001b^‡==´¿©\u001b. ½n\u001b^‡Œ±·\b\n~f§~X§ef3x0?÷vFourier?êÂñ\u001b^‡§Kf\u001bFourierÈ©\n•3x0?Âñ. AO/§e•3~êε > 0¦\u001a\nZ ε\n0\n|f(x0+t)+f(x0−t)\n2\n−f(x0)|\nt\ndt < ∞,\nK\nlim\nN→+∞\n1\n2π\nZ N\n−N\nF(λ)eiλx0dλ = f(x0).\n*?˜Ú§ef3x0\u001b,‡\u0019•S´k.C\u000b\u001b§K\nlim\nN→+∞\n1\n2π\nZ N\n−N\nF(λ)eiλx0dλ = f(x0 + 0) + f(x0 −0)\n2\n."
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n¯¢þ§X½ny²L§\n1\n2π\nZ N\n−N\nF(λ)eiλx0dλ = 1\n2π\nZ +∞\n−∞\nh Z N\n−N\neiλ(x0−t)dλ\ni\nf(t)dt\n= 1\nπ\nZ +∞\n−∞\nf(t)sin N(x0 −t)\nx0 −t\ndt = 1\nπ\nZ +∞\n−∞\nf(x0 + ξ)sin Nξ\nξ\ndξ\n= 1\nπ\nZ +∞\n0\n[f(x0 + ξ) + f(x0 −ξ)]sin Nξ\nξ\ndξ\n= 2\nπ\nZ σ\n0\nf(x0 + ξ) + f(x0 −ξ)\n2\nsin Nξ\nξ\ndξ\n+2\nπ\nZ +∞\nσ\nf(x0 + ξ) + f(x0 −ξ)\n2\nsin Nξ\nξ\ndξ\n→f(x0 + 0) + f(x0 −0)\n2\n+ 0 = f(x0 + 0) + f(x0 −0)\n2\n(N →+∞). □\n2) (Ž˜5) \u0017¼êf(x)3RþäkëY\u001b\u0013¼ê§÷výéŒÈ^‡§…\né?¿\u001bλ ∈R§kF(λ) =\nZ +∞\n−∞\nf(x)e−iλxdx = 0§Kf(x) = 0.\nþ¡'u¼êf(x)\u001b^‡Œ±·\b~f§(Ø•\u0003‡f\n(ëw56.1)."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) Œ\u001aFourierÈ©úª\u001bn\u000e/ª\nf(x) = 1\nπ\nZ +∞\n0\nh Z +∞\n−∞\nf(τ) cos ω(x −τ)dτ\ni\ndω.\n¯¢þ§d(2)•§\nf(x) = 1\n2π\nZ +∞\n−∞\nh Z +∞\n−∞\nf(τ)e−iλτdτ\ni\neiλxdλ\n= 1\n2π\nZ +∞\n−∞\nh Z +∞\n−∞\nf(τ)eiλ(x−τ)dτ\ni\ndλ\n= 1\n2π\nZ +∞\n−∞\nh Z +∞\n−∞\nf(τ) cos λ(x −τ)dτ + i\nZ +∞\n−∞\nf(τ) sin λ(x −τ)dτ\ni\ndλ\n= 1\nπ\nZ +∞\n0\nh Z +∞\n−∞\nf(τ) cos λ(x −τ)dτ\ni\ndλ."
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n?˜Ú§\bf(x)•Û¼êž§\nf(x) = 1\nπ\nZ +∞\n0\nh Z +∞\n−∞\nf(τ)(cos λx cos λτ + sin λx sin λτ)dτ\ni\ndλ\n= 2\nπ\nZ +∞\n0\nh Z +∞\n0\nf(τ) sin λτdτ\ni\nsin λx dλ,\n¡•Fourier\u0014uÈ©úª. aq/§\bf(x)•ó¼êž§\nf(x) = 2\nπ\nZ +∞\n0\nh Z +∞\n0\nf(τ) cos λτdτ\ni\ncos λx dλ,\n¡•Fourier{uÈ©úª.\nÏd§ef(x)=3(0, +∞)þk½Â§…÷vFourierÈ©½n\u001b^‡§\nKŒ±æ^aquFourier?ê¥\u001bÛ(½ó)òÿ\u001b•{§\u001a\u0014f(x)ƒA\n\u001bFourier\u0014(½{)uÈ©È©Ðmª."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu´§Ú\\Xe½Â.\n½Â6.1 ef(x)3Rþ÷vFourierÈ©½n\u001b^‡§K¡\nF(λ) =\nZ +∞\n−∞\nf(x)e−iλxdx\n•f(x)\u001bFourierC†(ª)(Fourier transform)§P•F(λ) = F[f(x)]½ ˆf(λ).\n¡\nf(x) = 1\n2π\nZ +∞\n−∞\nF(λ)eiλxdλ\n•F(λ)\u001bFourier_ C †(ª)(inverse\nFourier\ntransform)§ Pf(x)\n=\nF−1[F(λ)] ½ ˇF(x).\n• ¡F(λ)•f(x)\u001b” ¼ ê§f(x)•F(λ) \u001b” \u0006 ¼\nê.\nŠ•C†§F(λ)Úf(x)\b¤˜‡FourierC†é(Fourier transform pair)."
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n56.3 1) Ù¦\u0013á½ë•Ö¥§•\u0012(ë„[Benedetto97], [Grafakos08],\n[Stein71])\nF(λ) =\n1\n√\n2π\nZ +∞\n−∞\nf(x)e−iλxdx,\nf(x) =\n1\n√\n2π\nZ +∞\n−∞\nF(λ)eiλxdλ\n½\nF(λ) =\nZ +∞\n−∞\nf(x)e−i2πλxdx,\nf(x) =\nZ +∞\n−∞\nF(λ)ei2πλxdλ\nŠ•½Â.\n2) Œí2\u0014p‘œ/µ\nF(λ) =\nZ\nRn f(x)e−iλ·xdx,\nf(x) =\n1\n(2π)n\nZ\nRn F(λ)eiλ·xdλ.\n3) FourierÈ©½n•Œ\u0015¤\nF−1h\nF[f(x)]\ni\n= f(x)\n½ö\n( ˆf)∨= f.\n4) êÆ¥~^i = √−1L«Jêü §k\n\u0013áK^”j”L«§5\ru>\nóÆ¥S.."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*5) {en =\n1\n√\n2πeint : n = 0, ±1, ±2, · · · }´L2[−π, π]¥\u001b˜|IO\u0014\u0002Ä§\né?¿\u001bu ∈L2[−π, π]éA\u001bFourierXê•\nun ≜(u, en) =\n1\n√\n2π\nZ π\n−π\nu(t)e−intdt,\nu´u =\n+∞\nX\nn=−∞\nunen§ù´Fourier©Û\u001bå\rÚÄ:§•´lù:gŽÑ\nu?˜ÚuÐ•NÚ©Ûù‡êÆ©|(ë„[Iorio01]).\nþ¡gŽ•Œ±w¤k•FourierC†(ﬁnite Fourier transform)\nFe(n) ≜Fe[f(t)](n) =\n1\n√\n2π\nZ π\n−π\nf(t)e−intdt,\nn ∈Z\nÚk•Fourier•ê_C†(inverse ﬁnite Fourier transform)\nf(t) ≜F−1\ne [Fe(n)] =\n1\n√\n2π\n+∞\nX\nn=−∞\nFe(n)eint."
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd\t§Í¶\u001bParseval\u001fª\nZ π\n−π\n|f(t)|2dt =\n+∞\nX\nn=−∞\n|Fe(n)|2\n•´)ºþfåÆ¥Åâ\u0013–5\u001b-‡êÆ•â.\n*6) Š•N\u0013§\nF : Lp(R) →L\np\np−1(R)\nf 7→F = F[f],\n1 ≤p ≤2\nk.§…∥F∥≤\n\u0010 1\n√\n2π\n\u0011\np\np−1 (¡•Hausdorff-YoungØ\u001fª)."
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â6.2 1) \bf(x)•Û¼êž§\nFs(λ) ≡Fs[f(x)] =\nZ +∞\n0\nf(x) sin λx dx,\n¡•f(x)\u001bFourier\u0014uC†(ª)(Fourier sine transform)§\nf(x) ≡F−1\ns [Fs(λ)] = 2\nπ\nZ +∞\n0\nFs(λ) sin λx dλ,\n¡•f(x)\u001bFourier\u0014u_C†(ª)(inverse Fourier sine transform).\n2)\bf(x)•ó¼êž§\nFc(λ) ≡Fc[f(x)] =\nZ +∞\n0\nf(x) cos λx dx,\n¡•f(x)\u001bFourier{uC†(ª)(Fourier cosine transform)§\nf(x) ≡F−1\nc [Fc(λ)] = 2\nπ\nZ +∞\n0\nFc(λ) cos λx dλ,\n¡•f(x)\u001bFourier{u_C†(ª)(inverse Fourier cosine transform)."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*56.4 é A u(0, l]þFourier? ê § Œ ± a q ½ Âk •Fourier\u0014 u C\n†(ﬁnite Fourier sine transform)\nFs(n) ≜Fs[f(t)](n) =\nZ l\n0\nf(t) sin nπt\nl dt,\nn ∈N\nÚk•Fourier\u0014u_C†\nf(t) ≜F−1\ns [Fs(n)] = 2\nl\n∞\nX\nn=1\nFs(n) sin nπt\nl .\nÓ\u0018Œ±½Âk•Fourier{uC†(ﬁnite Fourier cosine transform)\nFc(n) ≜Fc[f(t)](n) =\nZ l\n0\nf(t) cos nπt\nl dt,\nn ∈N ∪{0}\nÚk•Fourier{u_C†\nf(t) ≜F−1\nc [Fc(n)] = Fc(0)\nl\n+ 2\nl\n∞\nX\nn=1\nFc(n) cos nπt\nl ."
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.1 e Ý / ü ó À ¼ êf1(x) =\n\n\n\n1, |x| ≤A,\n0, |x| > A,\nÙ ¥A > 0§\n¦F[f1(x)].\n)µ\nF[f1(x)] =\nZ A\n−A\n1 · e−iλxdx\n= 2\nZ A\n0\ncos(λx)dx = 2 sin(Aλ)\nλ\n.\n□"
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.2 e•êP~¼êf2(x) =\n\n\n\ne−βx, x ≥0,\n0,\nx < 0,\nÙ¥β > 0§¦F[f2(x)].\n)µ\nF[f2(x)] =\nZ +∞\n0\ne−βx · e−iλxdx\n=\nZ +∞\n0\ne−(β+iλ)xdx =\n1\nβ + iλ.\n□"
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.3 ¦Ý/\u0013ªóÀ¼êg(x) =\n\n\n\nA cos λ0x, |x| ≤B,\n0,\n|x| > B,\nÙ¥A, B > 0§\n¦F[g(x)] ¿y²\nZ +∞\n0\nλ0 sin Bλ0 cos Bλ −λ cos Bλ0 sin Bλ\nλ2\n0 −λ2\n·cos λxdλ =\n\n\n\n\n\n\n\n\n\nπ\n2 cos λ0x, |x| < B,\nπ\n4 cos λ0B, |x| = B,\n0,\n|x| > B."
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n)µ Äk§g(x)\u001bFourierC†•\nG(λ) = F[g(x)] =\nZ B\n−B\nA cos λ0x · e−iλxdx\n=\nZ B\n−B\nA cos λ0x · cos λxdx −i\nZ B\n−B\nA cos λ0x · sin λxdx\n=\nZ B\n−B\nA cos λ0x · cos λxdx\n= A\nZ B\n−B\ncos(λ0x + λx) + cos(λ0x −λx)\n2\ndx\n= A\nZ B\n0\n[cos(λ0 + λ)x + cos(λ0 −λ)x]dx\n= A[sin(λ0 + λ)B\nλ0 + λ\n+ sin(λ0 −λ)B\nλ0 −λ\n].\nÙg§G(λ)\u001bFourier_C†•\ng(x) = F−1[G(λ)] = 1\n2π\nZ +∞\n−∞\nA\nhsin(λ0 + λ)B\nλ0 + λ\n+ sin(λ0 −λ)B\nλ0 −λ\ni\n· eiλxdλ\n= A\n2π\nZ +∞\n−∞\n2λ0 sin Bλ0 cos Bλ −2λ cos Bλ0 sin Bλ\nλ2\n0 −λ2\n· eiλxdλ"
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ng(x) = · · · = A\nπ\nZ +∞\n−∞\nλ0 sin Bλ0 cos Bλ −λ cos Bλ0 sin Bλ\nλ2\n0 −λ2\n· cos λxdλ\n= 2A\nπ\nZ +∞\n0\nλ0 sin Bλ0 cos Bλ −λ cos Bλ0 sin Bλ\nλ2\n0 −λ2\n· cos λxdλ.\n•\u0000§|^FourierÈ©½n•\nZ +∞\n0\nλ0 sin Bλ0 cos Bλ −λ cos Bλ0 sin Bλ\nλ2\n0 −λ2\n· cos λxdλ\n=\n\n\n\n\n\n\n\n\n\nπ\n2 cos λ0x, |x| < B,\nπ\n4 cos λ0B, |x| = B,\n0,\n|x| > B.\n□\n3~6.3¥§\bλ0 = 0Úx = 0ž§Œ±\u001a\u0014Í¶\u001bDirichletÈ©\nZ +∞\n0\nsin λ\nλ dλ = π\n2."
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.2.\nδ¼ê\ne¡·‚5w˜‡~f.\n~6.4 >Æp‚5>´¥§ïÄÉ\u0014óÀ5Ÿ\u001b>³Š^\u0000¤\u0017)>\n6i(t)\u001b5Æ.\n)µ b\u00173\u00065>6•\"\u001b‚5>´¥§,˜]ž(Ø”\u0017•t = 0)?\\\n˜‡ü >þ\u001bóÀ§±q(t)L«‚5>´¥lž•0\u0014ž•tÏL\u0013N\u001f\n¡\u001b>Ö¼ê(½¡\\È>þ)§Kq(t) =\n\n\n\n0,\nt ≤0,\n1,\nt > 0.\nÏ•>6rÝ´>\nÖ¼êéžm\u001bCzÇ§¤±\ni(t) = d\ndtq(t) = lim\n△t→0\nq(t + △t) −q(t)\n△t\n.\nddŒ„§\bt̸ = 0ž§i(t) = 0. \bt = 0ž§¼êq(t)ØëY§3²;\u001b\u0013\nê¿Âe§q′(0)Ø•3. ¿…§\nq′\n−(0) =\nlim\n△t→0−\nq(0 + △t) −q(0)\n△t\n=\nlim\n△t→0−\n0 −0\n△t\n= 0,\nq′\n+(0) =\nlim\n△t→0+\nq(0 + △t) −q(0)\n△t\n=\nlim\n△t→0+\n1\n△t = +∞.\nu´§3Ï~¿Âe\u001b¼êa¥éØ\u0014˜‡¼ê5Lã>6rÝi(0). □"
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n•d§Ú\\\nó§þ\u001bü óÀ¼ê(unit impulse function)§Ò´δ¼\nê(delta function)§•¡Dirac¼ê(Dirac function). §3¢SA^¥L«8\n¥u˜:½˜]ž\u001bþ§X:>Ö!:9\r!:Ÿþ!óÀ\u001f.\n*Š •2 Â ¼ ê(generalized function)½© Ù(distribution)§δ¼ ê Œ ½ Â\n•,Ä\u001d¼ê˜m(D(Ω), ℘)þ\u001bëY‚5•¼.\nƒ'VgÚ(Ø®²‡Ñ\n5ó§êÆ6‘§\u001b\u0013ÆŒj§ùp==L\nã'uFourierC†§\u001b˜\n5ŸÚ(J§•[:\u001b(JŒwò\u001b\u001dÖ.\n/ªþ§δ¼êŒ½Â•\nδ(x) =\n\n\n\n0,\nx̸ = 0\n+∞, x = 0.\n(3)\n½ör§/ªwŠ4•lim\nε→0 δε(x) = δ(x)§=é?¿˜‡Ã¡gŒ‡\u001b¼\nêϕ§Ñk\nZ +∞\n−∞\nδ(x)ϕ(x)dx = lim\nε→0+\nZ +∞\n−∞\nδε(x)ϕ(x)dx,"
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÙ¥¼ê\u000fδε(x)Œ±À\u0012Ý/óÀ¼ê\u000fδε(x) =\n\n\n\n\n\n\n\n\n\n0, x < 0\n1\nε, 0 ≤x ≤ε,\n0, x > ε\n¨/\nóÀ¼ê\u000f 1\n√επe−x2\nε §½Ù¦˜\n¼ê\u000f. u´§é?¿˜‡Ã¡gŒ‡\n\u001b¼êϕ§K\nZ +∞\n−∞\nδ(x)ϕ(x)dx = ϕ(0).\n(4)\n¯¢þ§dÈ©¥Š½n(θ ∈(0, 1))\nZ +∞\n−∞\nδ(x)ϕ(x)dx = lim\nε→0+\nZ +∞\n−∞\nδε(x)ϕ(x)dx = lim\nε→0+\nZ ε\n0\n1\nεϕ(x)dx\n= lim\nε→0+ 1 · ϕ(εθ) = ϕ(0).\n□\n˜„/§é?¿˜‡Ã¡gŒ‡\u001b¼êϕÚ?¿\u001b½\u001b:x0 ∈R§|^²\n£C†Kk\nZ +∞\n−∞\nδ(x −x0)ϕ(x)dx = ϕ(x0)."
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nAO/§\u0012þãϕ ≡1§Kk\nZ +∞\n−∞\nδ(x −x0)dx = 1,\nZ +∞\n−∞\nδ(x)dx = 1.\n(5)\nó§Öþ§òδ¼ê^˜‡•Ý\u001fu1\u001bk•‚ã5L«§•ÝL«δ¼ê\n\u001bÈ©Š§¡•δ¼ê\u001brÝ. |^(4)Œ\u001a§δ¼ê\u001bFourierC†•\nF[δ(x)] =\nZ +∞\n−∞\nδ(x)e−iλxdx = e−iλx\f\f\f\nx=0 = 1.\n¤±§¼êδ(x)†1\b¤˜‡FourierC†é.\n?˜Ú§δ(x −x0)†e−iλx0\b¤˜‡FourierC†é."
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd\t§δ¼êäk5Ÿµi) δ¼ê´ó¼ê§=δ(−x) = δ(x).\nii) éš\"\u001ba§kδ(ax) = δ(x)\n|a| .\niii) xδ(x) = 0. ‡ƒ§e2Â¼êf, g÷vxf(x) = xg(x)§K•3,‡~\nêc§¦\u001af(x) = g(x) + cδ(x).\niv)\nZ x\n−∞\nδ(τ)dτ = H(x)§ d\ndxH(x) = δ(x)§Ù¥H(x) =\n\n\n\n1,\nx > 0,\n0,\nx < 0,\n¡\n•ü \u001e\u0017¼ê.\nv) e?¿˜‡Ã¡gŒ‡\u001b¼êϕ ∈C∞(R)§K\nZ +∞\n−∞\nδ(n)(x)ϕ(x)dx = (−1)nϕ(n)(0).\n5µ 3ÔnÆÚó§Eâ¥§kNõ~„\u001b-‡¼êØ÷vFourierÈ©\n½n¥\u001b/ýéŒÈ0^‡§X~ê!ÎÒ¼ê!ü \u001e\u0017¼ê!\u0014u\n¼ê!{u¼ê\u001f§,\r§‚\u001b2ÂFourierC†••3. XÛî‚½Â\nQº"
+    },
+    {
+      "page": 37,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 37 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*¯¢þ§/ÏL2(R)þ\u001bParseval\u001fª(f, g) = 1\n2π( ˆf, ˆg)§·‚Œ±½Â2\nÂ¼êf \u001bFourierC†•\n( ˆf, ˆϕ) ≜2π (f, ϕ),\nÙ¥?¿\u001bϕáu,‡Ä\u001d¼ê˜m.\n~X§d(δ, ϕ) = ϕ(0) = 1\n2π\nZ +∞\n−∞\nˆϕ(λ)eiλ·0dλ = 1\n2π (1, ˆϕ)•µ\nˆδ(λ) = 1.\n2 X § d(1, ϕ) =\nZ +∞\n−∞\n1 · ϕ(x)dx =\nZ +∞\n−∞\nϕ(x)e−i0·xdx =\nˆϕ(0) =\nZ +∞\n−∞\nδ(λ) ˆϕ(λ)dλ = (δ(λ), ˆϕ) = 1\n2π(2πδ(λ), ˆϕ)•µ\nˆ1(λ) = 2πδ(λ)."
+    },
+    {
+      "page": 38,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 38 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.5 y²µü \u001e\u0017¼ê H(x) =\n\n\n\n1,\nx > 0,\n0,\nx < 0,\n\u001bFourierC†•\nF[H(x)] = 1\niλ + πδ(λ).\ny²µ \u0017F(λ) = 1\niλ + πδ(λ)§K\nf(x) = F−1[F(λ)] = 1\n2π\nZ +∞\n−∞\nh 1\niλ + πδ(λ)\ni\neiλxdλ\n= 1\n2\nZ +∞\n−∞\nδ(λ)eiλxdλ + 1\n2π\nZ +∞\n−∞\neiλx\niλ dλ\n= 1\n2 + 1\n2π\nZ +∞\n−∞\nsin(λx)\nλ\ndλ = H(x).\n□"
+    },
+    {
+      "page": 39,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 39 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.6 y²~Š¼êf(x) ≡1\u001bFourierC†•\nF[1] = 2πδ(λ).\ny²µ \u0017F(λ) = 2πδ(λ)§K\nF−1[F(λ)] = 1\n2π\nZ +∞\n−∞\n2πδ(λ) · eiλxdλ\n=\nZ +∞\n−∞\nδ(λ)eiλxdλ = 1.\n□"
+    },
+    {
+      "page": 40,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 40 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.3.\nFourierC†\u001bÔn¿Â\n3Fourier?ênØ(½n6.1)¥§±2l•±Ï\u001bš\u0014u¼êfl(x)\u001b1ng\u0014\nÅ(n\u000e/ª)\nan cos nπ\nl x + bn sin nπ\nl x = An sin nπ\nl (x + θn)\n\u001b\bÌAn =\np\na2n + b2n§ ƒ•θn =\nl\nnπ arctan an\nbn\n. z•E•ê/ª§\n1ng\u0014Å•\ncneinπ\nl x + c−ne−inπ\nl x,\nÙ¥cn = an −ibn\n2\n§c−n = an + ibn\n2\n§|cn| = |c−n| = 1\n2\np\na2n + b2n.\nu\n´§An = 2|cn| (n = 0, 1, 2, · · · )£ã\nˆg\u0014Å\u001b\bÌ‘ªÇCz\u001b\n©Ùœ¹.\nªÌã~•ªÇ( frequency ) Ú\bÌ( amplitude ) \u001b'Xã. 3ó§Eâ\nÚ&Ò?n¥ªÌãA^š~2•§§˜ß/L²\n˜‡š\u0014u±Ï¼\nê•¹\n=\nªÇ©þ§±9ˆ©þ¤Ó\u001b'-§~X\bÌ\u001bŒ\u0002§Ù\n¥An ¡•f(x) \u001b\bÌªÌ§{¡ªÌ(frequency spectrum). eAn\u001bã/\nØëY(n = 0, 1, 2, · · · )§¡•lÑªÌ(discrete frequency)."
+    },
+    {
+      "page": 41,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 41 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.7 xÑ±Ï•2l\u001bÝ/ü óÀ¼êf2l(x) =\n\n\n\n\n\n\n\n\n\n\n\n0,\n−l ≤x < −l\n2,\n1,\n−l\n2 ≤x ≤l\n2,\n0,\nl\n2 < x ≤l,\n\u001bªÌã.\n)µ dFourier?ênØ(½n6.1)•\nbn = 1\nl\nZ l\n−l\nf2l(x) sin nπ\nl xdx = 1\nl\nZ\nl\n2\n−l\n2\n1 · sin nπ\nl xdx = 0,\nn ∈N,\na0 = 1\nl\nZ l\n−l\nf2l(x)dx = 1\nl\nZ\nl\n2\n−l\n2\n1dx = 1,\nÚ\nan = 1\nl\nZ l\n−l\nf2l(x) cos nπ\nl xdx = 1\nl\nZ\nl\n2\n−l\n2\n1 · cos nπ\nl xdx = 2\nnπ sin nπ\n2\n=\n\n\n\n\n\n0,\nn = 2k,\nk ∈N,\n2\n(2k −1)π(−1)k−1,\nn = 2k −1, k ∈N."
+    },
+    {
+      "page": 42,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 42 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n¤±§f2l(x)\u001bFourier?ê•\nf2l(x) = 1\n2 +\n+∞\nX\nk=1\n2\n(2k −1)π(−1)k−1 cos (2k −1)π\nl\nx.\n§\u001bªÌ•\nA0 = |a0| = 1\n2, A2k = |a2k| = 0, A2k−1 = |a2k−1| =\n2\n(2k −1)π, k ∈N.\nλ = 2π\n2l = π\nl ,\nλn = nπ\nl ,\nn ∈N+.\n□"
+    },
+    {
+      "page": 43,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 43 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\né÷vFourierÈ©½n^‡\u001bš±Ï¼êf(x)§\bgCþx´žmtž§\nÑ\\¼êf(t)L«˜‡Ôn&Ò§λÒL«~„\u001bªÇ. éz‡ªÇλ§\nÑ \\ ¼ êf(t)\u001bFourierC † Ò \u0017 ) \n ˜ ‡ ª • ¼ ê(frequency-domain\nfunction)F(λ)\nF(λ) =\nZ +∞\n−∞\nf(t)e−iλtdt.\nEêF(λ)DxXªÇ•λžù‡Ôn&Ò\u001b\bÌÚ ƒ. ,\u0000§f(t)ÒU\nL«•¤kŒUªÇ\u001bE©þ\u001b-#|Ü§=•F(λ) \u001bFourier_C†\nf(t) = 1\n2π\nZ +∞\n−∞\nF(λ)eiλtdλ.\nÏ d § 3 ª Ì © Û ¥ §F(λ) ¡ •f(x)\u001bª Ì ¼ ê(frequency distribu-\ntion)§|F(λ)| ¡•f(x)\u001b\bÌªÌ§{¡ªÌ. Ï•λ´ëYCz\u001b§¡ƒ\n•ëYªÌ(continuum of frequencies).\nFourierÈ©½n`²§?¿˜‡Åf(x)Œ±©)•{\u0014Åeiλx\u001bU\\§Ù\n¥FourierC†ªF(λ)TÐL«f(x)¥•¹\u001bªÇ•λ \u001b{\u0014Å\u001bE\bÌ."
+    },
+    {
+      "page": 44,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 44 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~6.8 xÑÎÒ¼êsgn(x) =\n\n\n\n\n\n\n\n\n\n−1,\nx < 0,\n0,\nx = 0,\n1,\nx > 0\n\u001bªÌã.\n)µ Ï•\nZ +∞\n0\nsin x\nx dx = π\n2§¤±\nF−1h 2\niλ\ni\n= 1\n2π\nZ +∞\n−∞\n2\niλ · eiλxdλ = 1\nπi\nZ +∞\n−∞\ncos λx + i sin λx\nλ\ndλ\n= 2\nπ\nZ +∞\n0\nsin λx\nλ\ndλ = sgn(x).\nl\r§ÎÒ¼êsgn(x)\u001bFourierC†F(λ)•F(λ) = F[sgn(x)] = 2\niλ. u\n´§|F(λ)| = 2\n|λ|.\n□"
+    },
+    {
+      "page": 45,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 45 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.4.\nMathematica^‡35È©C†6¥\u001bA^*\nMathematica^ ‡ ¥ \u001b F p “ © Û Œ ? n E • ê \u001b Ø ¼ ê § ª\nÌ Ï ~ ^ E ê L « \b Ì Š Ú ƒ & E. Mathematica^ ‡ J ø\n\nFourierTransformÚInverseFourierTransformŠé.\n˜\nÙ¦\u0013á½‰Eë•Ö•ŒUÀJ\nØÓëê\u001bFp“C††_C\n†§Ù¥Fp“C†\nF[f(x)] =\ns\n|b|\n(2π)1−a\nZ +∞\n−∞\nf(x)eibλxdx ≜F(λ)\nÚéA\u001bFp“_C†\nF−1[F(λ)] =\ns\n|b|\n(2π)1+a\nZ +∞\n−∞\nF(λ)eibλxdλ ≜f(x).\n~ „ \u001b ë ê À J ´ µ y “ Ô n ¥ À J{a, b} = {0, 1}§ ² ; Ô n\n¥ À J{−1, 1}§ ê Æ Ú X Ú ó § ¥ À J{1, −1}§ & Ò ? n ¥ À\nJ{0, −2π}. ·‚ùp†\u0013á˜—§ÀJ{1 −1}. Mathematica^‡Jø\n\nFourierParametersŠéŠ•/ØÓëê\u001bFp“C††_C†0\u001bA^.\nFp“C†Ú_C†Œ±í2\u0014p‘œ/."
+    },
+    {
+      "page": 46,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 46 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.18 ¦e\u000f¼êf(x)\u001bFp“C†.\n1)\n\n\n\n1, |x| ≤4,\n0, |x| > 4.\n2)\n\n\n\n3 cos(2x), |x| ≤5,\n0,\n|x| > 5.\n.\n3)\n\n\n\ne−7x, x ≥0,\n0,\nx < 0.\n4)\n\n\n\n1, x ≥0,\n0, x < 0.\n5) δ(x).\n6) sgn(x).\n7) e−5|x|.\n8) e−4x2.\n) 1) |^Mathematica^‡Jø\nFourierTransformÚFourierParametersŠ\né§Ñ\\/FourierTransform[Piecewise[{{1, Abs[x] <= 4}, {0, Abs[x] >\n4}}], x, w, FourierParameters−> {1, −1}]0§Œ\u001aÑÑ\u001b”¼êF(w)(\nJ2 sin(4w)\nw\n.\n2\n|\n^Mathematica^\n‡\nJ\nø\n\nInverseFourierTransformŠ\né\n¦\n”\n¼\nêF(w)\u001b\nF\np\n“\n_\nC\n†\n§\nÑ\n\\\n/InverseFourierTransform[%, w, x, FourierParameters−> {1, −1}]0§Œ\n\u001aÑÑ\u001b(J/2(1\n4Sign[4 −x] + 1\n4Sign[4 + x])0§z{=´Ý/ü ó\nÀ¼êf(x)."
+    },
+    {
+      "page": 47,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 47 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2)\nÑ \\ /FourierTransform[Piecewise[{{3 ∗Cos[2 ∗x], Abs[x]\n<=\n5}, {0, Abs[x] > 5}}], x, w, FourierParameters−> {1, −1}]0§Œ\u001aÑÑ\n\u001b”¼êF(w)(J\n/6[−2 cos(5w) sin(10) + w cos(10) sin(5w)]\n−4 + w2\n0.\n2 Ñ \\ /InverseFourierTransform[%, w, x, FourierParameters−\n>\n{1, −1}]0§Œ\u001aÑÑ\u001b(J\n/3\n4\nn\n2 cos(2x)(sgn(5 −x) + sgn(5 + x)) + cos(10)[sin(10 −2x) ·\n[sgn]′(5 −x) + sin(10 + 2x)[sgn]′(5 + x)]\no\n0,\nz{\u0000=´Ý/\u0013ªóÀ¼êf(x)."
+    },
+    {
+      "page": 48,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 48 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) Ñ \\ /FourierTransform[Piecewise[{{Exp[−7 ∗x], x >= 0}, {0, x <\n0}}], x, w, FourierParameters−> {1, −1}]0§Œ\u001aÑÑ\u001b”¼êF(w)(\nJ/−\ni\n−7i + w0.\n2 Ñ \\ /InverseFourierTransform[%, w, x, FourierParameters−\n>\n{1, −1}]0 § Œ \u001a Ñ Ñ \u001b ( J /e−7xHeavisideTheta[x]0 § = ´ • ê\nP~¼êf(x) = e−7xH(x)§Ù¥H(x) =\n\n\n\n1, x > 0,\n0, x < 0.\n´ü \u001e\u0017¼ê§\n•´Mathematica^‡p\u001aHeavisideTheta¼êHθ(x)."
+    },
+    {
+      "page": 49,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 49 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4)Heaviside¼ êH(x)\n=\n\n\n\n1, x ≥0,\n0, x < 0,\n• ¡ ü \u001e \u0017 ¼ ê ½ Ú •\n¼ê§Ñ\\/FourierTransform[Unitstep[x], x, w, FourierParameters−>\n{1, −1}]0§Œ\u001aÑÑ\u001b”¼êF(w)(J/−i\nw + πDiracDelta[w]0. 2\nÑ\\\n/InverseFourierTransform[%, w, x, FourierParameters−> {1, −1}]0§\nŒ\u001aÑÑ\u001b(J/1\n2(1 + sgn(x))0.\naq/§éHeavisideTheta¼êHθ(x)Œ\u001a˜\u0018\u001b(J.\n5)\né ü ó À ¼ ê ½Dirac¼ êδ(x)\u001bFourierC † § Ñ \\\n/FourierTransform[DiracDelta[x], x, w, FourierParameters−\n>\n{1, −1}]0 § Œ \u001a Ñ Ñ \u001b ” ¼ ê ( J /10.\n2 Ñ \\\n/InverseFourierTransform[%, w, x, FourierParameters−> {1, −1}]0§Œ\n\u001aÑÑ\u001b(J/DiracDelta[x]0."
+    },
+    {
+      "page": 50,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 50 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n6) éÎÒ¼êsgn(x)\u001bFourierC†§Ñ\\/FourierTransform[Sign[x], x, w,\nFourierParameters−> {1, −1}]0§Œ\u001aÑÑ\u001b”¼êF(w)(J/−2i\nw0.\n2 Ñ \\ /InverseFourierTransform[%, w, x, FourierParameters−\n>\n{1, −1}]0§Œ\u001aÑÑ\u001b(J/Sign[x]0.\n7) Ñ\\/FourierTransform[Exp[−5 ∗Abs[x]], x, w, FourierParameters−>\n{1, −1}]0§Œ\u001aÑÑ\u001b”¼êF(w)(J/\n10\n25 + w20. 2Ñ\\\n/InverseFourierTransform[%, w, x, FourierParameters−> {1, −1}]0§\nŒ\u001aÑÑ\u001b(J/e−5|x|0.\n8) Ñ\\/FourierTransform[Exp[−4 ∗x∧2], x, w, FourierParameters−> {1,\n−1}]0§Œ\u001aÑÑ\u001b”¼êF(w)(J/\n√π\n2 e−w2\n16 0. 2Ñ\\\n/InverseFourierTransform[%, w, x, FourierParameters−> {1, −1}]0§\nŒ\u001aÑÑ\u001b(J/e−4x20.\n□"
+    },
+    {
+      "page": 51,
+      "heading": "工程数学课件 6a 第六章 Fourier变换（含参考书目）",
+      "text": "FourierC†\u001bÚ\\\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 51 • \u0001 51 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd\t§•Œ±ÏLã/\u001bŒÀz`²Fp“C†\u001b”¼ê.\nÑ\\/ft = FourierTransform[Exp[−x∧2] ∗UnitStep[x], x, w];\nComplexPlot[ft, {w, −10\n−\n10\n∗\nI, 10\n+\n0\n∗\nI}]0\nÚ\n/ComplexPlot[ft, {w, −10 −10 ∗I, 10 + 10 ∗I}]0§Œ\u001a†eãÚm\neã.\n¯ ¢ þ § ¼ êf(x)\n=\ne−x2H(x)\u001b F p “ C † \u001b ” ¼ ê\n•\n1\n2e−w2\n4 √π + iDawsonF[w\n2 ]\n√\n2π\n."
+    }
+  ]
+}

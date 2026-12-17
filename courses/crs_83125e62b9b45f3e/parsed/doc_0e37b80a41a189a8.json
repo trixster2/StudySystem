@@ -1,0 +1,240 @@
+{
+  "document_id": "doc_0e37b80a41a189a8",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c9\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1˜Ù"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1˜Ù\n\n1˜! Úó\n\n1\u0013! Eê\u001b½Â\n\n1n! Eê\u001b“ê$Ž†Eê•\n\n1o! Eê\u001bAÛL«†E²¡\n\n1Ê! EC¼ê†Ð\u001f¼ê\n~\n18! Eê\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nEC¼ê†Ð\u001f¼ê\nEC¼ênØ\u001b8I´r¢C¢Š¼ê\u001b‡È©$Ž*¿\u0014Eê•þ.‡\n©ÚÈ©$Ž‡¦#\u001b\u001dÝÚ¿Â§ÓžA^‰Œ•ƒ\b\u001bî‚.¯¢\nþ§•k)Û¼ê£½\u001cX¼ê¤Ugd/?1‡©ÚÈ©$Ž§´{\nŠ/Th´eorie des fonctions0Ú\u0019Š/Funktionen theories0¿Âe•˜ý\u0014\n\u001b¼ê/functions0."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.1.\nEC¼ê\u001b½Â\n½Â1.10 \u0017D ⊆C§ek˜(½\u001b{K•3µé?¿\u001bz ∈D§k\n˜‡½A‡Eêw = u + iv†ƒéA§K¡ECêw´ECêz\u001bEŠ\n¼ê(complex function of a complex variable z)§{¡EC¼ê§Pw =\nf(z)½f : D →C.\n~~½Â\u001b8ÜD´˜²¡«•§¡•¼êw = f(z)\u001b½Â•(domain of\ndeﬁnition)§Ranf = {w = f(z) : z ∈D}¡•¼êw = f(z)\u001b”8(image\nset)§=¼êŠ8Ü({¡Š•)(range of function).\new = f(z) = u(z) + iv(z)½öw = f(z) = f(x + iy) = u(x, y) + iv(x, y)§\n·‚ru¡•f\u001b¢Ü§rv¡•f\u001bJÜ.\nez\u001b˜‡ŠéAXw\u001b˜‡Š§K¡¼êw = f(z)´üŠ¼ê(single-\nvalued function)¶ez\u001b˜‡ŠéAXw\u001bü‡Š½ü‡±þ\u001bŠ§K¡\n¼êw = f(z)´õŠ¼ê(multiple-valued function).\n~X§w = z4´E²¡þ\u001bEC¼ê§\rw = √z´E²¡þ\u001bõŠ¼ê.\n51.3 EC¼êÃ{^Ó˜²¡S\u001bAÛã/L«Ñ5§7Lr§w¤ü\n‡E²¡þ\u001b:8ƒm\u001béA'X."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.8 ¦˜¼êw = z3 + 1\u001b¢Üu(x, y)ÚJÜv(x, y).\n)µ Ï•\nw = u + iv = (x + iy)3 = x3 −3xy2 + 1 + i(3x2y −y3),\n¤±§\nu(x, y) = x3 −3xy2 + 1,\nv(x, y) = 3x2y −y3.\n□\n½Â1.11 é‰½\u001b¼êf : D →f(D)§ez1̸ = z27kf(z1)̸ = f(z2)§K\n¡f´˜˜¼ê(one-one function).\n‰½lD\u0014f(D)þ\u001b¼êw = f(z)§é?˜w ∈f(D)7k7k˜‡(½\nA‡) z ∈D†ƒéA§¡dN\u0013•f\u001b‡¼ê(inverse function)§P•z =\nf −1(w).\n~X§¼êw = z\n1\n5´E²¡Cþ¼êw = z5\u001b‡¼ê."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.2.\n•ê¼êez½exp z\n½Â1.12 é?¿Eêz = x + iy§½Â•ê¼ê(exponential function) •\nez ≜ex(cos y + i sin y) = exeiy,\n•PŠexp z.\nw,§EC•ê¼êez´¢C•ê¼ê\u001bí2§=\bz = xž§ez = ex.\nAO/§\bx = 0ž§\neiy = cos y + i sin y,\n¡•Eulerúª. l\r§\nez = ex(cos y + i sin y) = exeiy.\nd\t§EC•ê¼êez„kXe5Ÿµ\n5Ÿ1.3 1) é?¿Eêz§ez̸ = 0§|ez| = exÚArg(ez) = y + 2kπ, k ∈Z.\n2) •ê¼êez´˜‡±2πi•±Ï\u001b±Ï¼ê§=ez+2πi = ez.\ny²3‰gC\by."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.9 é?¿\u001bEêz1, z2 ∈C§y²µez1+z2 = ez1ez2.\ny²µ\u0017z1 = x1 + iy1Úz2 = x2 + iy2§K\nez1ez2 = ex1(cos y1 + i sin y1) · ex2(cos y2 + i sin y2)\n= ex1ex2[(cos y1 cos y2 −sin y1 sin y2) + i(sin y1 cos y2 + cos y1 sin y2)]\n= ex1+x2[cos(y1 + y2) + i sin(y1 + y2)]\n= ex1+x2ei(y1+y2)\n= ez1+z2.\n□\néz‡Eêz = x + iy§5¿\u0014Eêz\u001b\u001cr = |z|ÚË\u000eθ = Arg z§|\n^Eêz\u001bn\u000eL«ª z = r(cos θ + i sin θ) = |z| [cos(Argz) + i sin(Argz)]\nÚEulerúªeiθ = cos θ + i sin θ§r\nz = reiθ = |z|eiArgz\n¡•Eêz\u001b•êL«ª(exponential expression)."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ndArg(z1z2) = Argz1 + Argz2ÚArg(z1\nz2\n) = Argz1 −Argz2\u001by²¿|^•ê\nL«ª§\u0017\nzj = rjeiθj ∈C,\nj = 1, 2\nK\nz1z2 = r1r2ei(θ1+θ2).\nez = reiθ ∈C§K\nzn = rn(cos nθ + i sin nθ),\nn ∈N+.\n-r = 1§ez = eiθ = cos θ + i sin θ§Œ\u001a\ncos nθ + i sin nθ = (cos θ + i sin θ)n,\n¡•De Moivreúª."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.10 \u0017Eêz = reiθ̸ = 0§\nn ∈N+§y²µzkn‡ƒÉ\u001bŠ n√z\nwj = r\n1\nn(cos θ + 2jπ\nn\n+ i sin θ + 2jπ\nn\n),\nj = 0, 1, · · · , n −1.\ny²µdŠ\u001b½Â§\u0017z\u001bngŠw = ρeiϕ÷v•§wn = z§K\nρneinϕ = reiθ ⇔ρn = r, einϕ = eiθ\n⇔ρ =\nn√r, inϕ = iθ + 2kπi, ∀k ∈Z\n⇔ρ =\nn√r, ϕ = θ + 2kπ\nn\n, ∀k ∈Z.\nu´\nw =\nn√z = r\n1\nneiθ+2kπ\nn\n= r\n1\nn(cos θ + 2kπ\nn\n+ i sin θ + 2kπ\nn\n), ∀k ∈Z.\nl\r§zkn‡ƒÉ\u001bŠ\nwj = r\n1\nn(cos θ + 2jπ\nn\n+ i sin θ + 2jπ\nn\n),\nj = 0, 1, · · · , n −1.\n□"
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nlAÛþw§ n√z\u001bn‡ŠÒ´±\u0006:•¥%!r\n1\nn•Œ»\u001b\u000b\u001bS\u001a\u0014n>\n/\u001bn‡º:.\n\bn = 2ž§z\u001b²•Š√z•\nw1 = √r(cos θ\n2 + i sin θ\n2),\nw2 = √r(cos θ + 2π\n2\n+ i sin θ + 2π\n2\n) = −w1.\nAO/§\bz = 1ž§wj = e\n2jπ\nn i = cos 2jπ\nn\n+ i sin 2jπ\nn ¡•ü Š (root of\nunity).\nePw = e\n2π\nn i = cos 2π\nn + i sin 2π\nn §Kwn = 1§wj = wjÚ1 + w + w2 + · · · +\nwn−1 = 0."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.11 ¦\n3√1 + i.\n)µÏ•1 + i =\n√\n2(cos π\n4 + i sin π\n4)§¤±\n3√\n1 + i =\n6√\n2\n\u0010\ncos\nπ\n4 + 2kπ\n3\n+ i sin\nπ\n4 + 2kπ\n3\n\u0011\n,\nk = 0, 1, 2.\näN5w§\nw1 =\n6√\n2(cos π\n12 + i sin π\n12),\nw2 =\n6√\n2(cos 3π\n4 + i sin 3π\n4 ),\nw3 =\n6√\n2(cos 17π\n12 + i sin 17π\n12 ).\n□"
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.12 \u0017a, b, c•E~ê§…a̸ = 0§¦\u0013g•§az2 + bz + c = 0\u001b).\n): (\u001b•{) 3§az2 + bz + c = 0\u001bü>Óž¦±4aŒ\u001a\n4a2z2 + 4abz + b2 = b2 −4ac,\n=§(2az + b)2 = b2 −4ac. ¤±§\n2az + b = (b2 −4ac)\n1\n2 = ±\np\nb2 −4ac.\nu´§z = −b ±\n√\nb2 −4ac\n2a\n=•¤¦.\n□\n·‚••\u0017µþã²•Š\u001b\u0014K§TÐ´²•Š¼ê\u001bü‡Š§Ïd§\n•Œ±•\u0012Ù¥ƒ˜§=\nz = −b +\n√\nb2 −4ac\n2a\n."
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.3.\néê¼êLn z\n½Â1.13 ¡÷v•§eω = z̸ = 0\u001b¼êω = f(z)•éê¼ê(logarithmic\nfunction)§PLnz.\n\u0017ω = u + iv§deω = z\u001a\u0014µu = ln |z|Úv = Arg(z). Ïd§´•\nLnz = ln |z| + iArgz.\n½Â1.14 éu˜‡«•Dþ\u001bõŠ¼êw = f(z)§eF(z)3«•DSü\nŠ!ëY§…äkA\u000eµé?¿\u001bz ∈D§ŠF(z)´f(z)\u001bÙ¥ƒ˜§K\n¡¼êw = F(z)´¼êw = f(z)\u001b˜‡©|(branch).\n∗•\n˜Ù`²õŠ¼êf(z)ˆ‡©|§rë\u001aˆ‡©|\u001b†‚(½-\n‚)\u001b˜Ü©§¡•¼êf\u001b©|ƒ•(branch cuts). r¼êf\u001b¤k©|ƒ\n•\u001bz˜‡\u0001Ó:§¡•f\u001b˜‡©|:(branch point).\nAO/§"
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â1.15 ¡üŠ¼êln |z| + i arg z•éê¼êLnz\u001bÌŠ(principal value\nof logarithmic function)§Pln z§§´éê¼êLn z\u001bÌ‡©|(principal\nbranch).\nu´§Lnz = ln z + 2kπi§Ù¥?¿k ∈Z. éz˜\u001b½\u001bk§•˜‡üŠ\n¼ê§¡•Lnz\u001b˜‡(üŠ)©|.\n51.4 1)3Eê‰ŒS§\u0014¢ê\u001béê•´Ã¡õŠ\u001b. Kê•kéê§\n\u00020Ãéê.\n2) Ln(z1z2) = Lnz1 + Lnz2§Lnz1\nz2\n= Lnz1 −Lnz2.\n\u0002´§én > 1ž§Ln(zn) = nLnzÚLn n√z = 1\nnLnzÑØ¤á."
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.13 ¦Ln(−3 + 5i)9ÙÌŠ.\n)µd½Â•§\nLn(−3 + 5i) = ln | −3 + 5i| + iArg(−3 + 5i)\n= ln\n√\n34 + (π −arctan 5\n3)i + i2kπ,\nÙ¥k•?¿\u0012ê. d½Â•§Ln(−3 + 5i)\u001bÌŠ•\nln(−3 + 5i) = ln | −3 + 5i| + iarg(−3 + 5i)\n= ln\n√\n34 + (π −arctan 5\n3)i.\n□"
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.4.\nn\u000e¼êÚV-¼ê\n½Â1.16 ½Ân\u000e¼ê(trigonometric function)ÚV-¼ê(hyperbolic func-\ntion)©O•\ncos z = eiz + e−iz\n2\n,\nsin z = eiz −e−iz\n2i\n,\ntan z = sin z\ncos z,\ncot z = cos z\nsin z ,\nsec z =\n1\ncos z,\ncsc z =\n1\nsin z,\ncosh z = ez + e−z\n2\n,\nsinh z = ez −e−z\n2\n,\ntanh z = ez −e−z\nez + e−z."
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd½ÂÑu§´\u001aXe\u001b(Ø:\n1) eiz = cos z + i sin z,\ncos(iy) = cosh y Ú sin(iy) = i sinh y.\n2) ±Ï5 cos(z + 2π) = cos zÚsin(z + 2π) = sin z,\nsinh(z + 2πi) = sinh zÚcosh(z + 2πi) = cosh z.\n3) Ûó5 cos(−z) = cos zÚsin(−z) = −sin z,\nsinh(−z) = −sinh zÚcosh(−z) = cosh z.\n4) n\u000eÆ¥éõúªE,¤á§~X\ncos2 z + sin2 z = 1,\ncos(z1 + z2) = cos z1 cos z2 −sin z1 sin z2,\nsin(z1 + z2) = sin z1 cos z2 + cos z1 sin z2.\n\u0002´§\n51.5 | sin z| ≤1Ú| cos z| ≤1\u001bk.53Eê‰ŒSØ2¤á."
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.14 ¦sin z = 0\u001bŠº\n)µÏ•\nsin z = 0,\n¤±\neiz = e−iz,\n=\nei2z = 1.\nl\r§\n2iz = Ln1 = ln 1 + i2kπ = i2kπ,\nÙ¥k •?¿\u0012ê. Ïd§\nz = kπ\n=•¤¦.\n□"
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.5.\n‡n\u000e¼êÚ‡V-¼ê\n‡n\u000e¼ê(inverse trigonometric functions)½Â•n\u000e¼ê\u001b‡¼ê. ‡V\n-¼ê(inverse hyperbolic functions)½Â•V-¼ê\u001b‡¼ê.\n~X§‡\u0014u¼ê\nw = Arcsin z = −i Ln(iz +\np\n1 −z2)\n´dsin w = z(½\u001a\u0014\u001b. ¯¢þ§w÷v\ne2iw −2izeiw −1 = 0.\nu´§\neiw = iz +\np\n1 −z2,\n,\u0000üà\u0012éê=\u001a(Ø."
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\naq/§Œ±\u001a\u0014\n‡{u¼ê Arccosz = −iLn(z +\np\nz2 −1),\n‡\u0014ƒ¼ê Arctanz = −i\n2Ln1 + iz\n1 −iz,\n‡V-\u0014u¼ê Arsinh z = Ln(z +\np\nz2 + 1),\n‡V-{u¼ê Arcosh z = Ln(z +\np\nz2 −1),\n‡V-\u0014ƒ¼ê Artanh z = 1\n2Ln1 + z\n1 −z."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.15 ¦‡V-\u0014ƒ¼êw = Artanh z\u001bLˆªº\n)µ Ï•\ntanh w = z,\n¤±\new −e−w\new + e−w = z,\n=\ne2w = 1 + z\n1 −z.\nl\r§\n2w = Ln1 + z\n1 −z.\nÏd§\nw = 1\n2Ln1 + z\n1 −z\n=•¤¦.\n□"
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1.6.\n˜„˜¼ê\n½ Â1.17 \u0017z\n∈\nC \\ {0},\nb\n∈\nC§ ½ Â˜ „ ˜ ¼ ê(power\nfunction)zb•ebLnz§=\nzb = ebLnz = eb[ln |z|+i arg z+2kπi],\nÙ¥?¿k ∈Z.\n˜„/§zb´õŠ\u001b.\n\bb ∈Zž§zbäkü˜Šzb = eb(ln |z|+i arg z).\n\bb = p\nq (Ù¥§pÚq•pŸ\u001b\u0012ê§…q > 0)ž§zbäkq‡Š\nzb = e\np\nq ln |z|+ip\nq arg z+kp\nq 2πi,\nk = 0, 1, · · · , q −1."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n51.6 AO/§1) \bb = n ∈N•\u0014\u0012êž§\nzb = zn = enLnz = eLnz+Lnz+···+Lnz(•ên‘ƒÚ)\n= eLnz·eLnz· · · · ·eLnz\n(Ïfn‡ƒÈ)\n= z·z· · · · ·z\n(Ïfn‡ƒÈ).\nù†/z\u001bng˜0(§1.2¥½Â1.6)´\u0011\u001c˜—\u001b.\n2) \bb = 1\nnž§Ù¥n ∈N•\u0014\u0012ê§Kk\nzb = z\n1\nn = e\n1\nnLnz = e\n1\nn(ln |z|+i arg z+i2kπ) = e\n1\nn ln |z| · e\n1\nn(arg z+2kπ)i\n= |z|\n1\nn(cos arg z + 2kπ\nn\n+ i sin arg z + 2kπ\nn\n), k = 0, 1, · · · , n −1.\nù†/z\u001bng•Š0(§1.2¥½Â1.6Ú§1.4.2¥~1.10)´\u0011\u001c˜—\u001b."
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n51.7 ˜„œ¹e§˜¼êω = zb•´˜‡õŠ¼ê.\n• \bb = n ∈N•\u0014\u0012êž§˜¼êω = zn´˜‡üŠ¼ê.\n• \bb = 1\nnž§˜¼êω = z\n1\nn´˜‡äkn‡©|\u001bõŠ¼ê.\n• \bb•Ãnê½Eêž§˜¼êω = zb´˜‡äkÃ¡©|\u001bõŠ¼\nê."
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.16 ¦(1 + i)i\u001bŠº\n)µ\n(1 + i)i = eiLn(1+i)\n= ei[ln |1+i|+iπ\n4+2kπi]\n= e−(2kπ+π\n4)+ i\n2 ln 2\n= e−(2kπ+π\n4)(cos ln 2\n2 + i sin ln 2\n2 ).\n□"
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\nEê\u001bA^\n2.1.\nAÛþ\u001bA^µ²¡-‚\u001bL«\n/ÏDescartes\u001bgŽ§éõ²¡ã/U^Eê/ª\u001b•§£½Ø\u001fª¤\n5L«. ‡ƒ§•Œ±dEê/ª\u001b•§£½Ø\u001fª¤5(½§¤L«\u001b\n²¡ã/. ~X§\n\u000b•§•|z −z0| = R (Ù¥R > 0)¶\ný\u000b•§•|z −z1| + |z −z2| = 2a (Ù¥a > 0§|z1z2| < 2a)¶\nV-‚•§•|z −z1| −|z −z2| = 2a (Ù¥a > 0§|z1z2| > 2a)¶\nŒ\u0013‚•§arg(z −z0) = θ0L«l:z0Ñu§†x¶\u001b\u0002\u000e•θ0\u001bŒ^\u0013\n‚£Ø•¹å:z0¤¶\n†‚•§ ¯z0z + z0¯z + a = 0(Ù¥Eêz0̸ = 0Ú?¿¢êa)L«E²¡þ\u001b\n˜^†‚."
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â1.18 ex(t), y(t)´ü‡ëY\u001b¢C¼ê§K•§|x = x(t), y =\ny(t)(t ∈[a, b]) L«˜^²¡-‚γ§¡\n(\nx = x(t),\ny = y(t),\nt ∈[a, b] •ëY-\n‚(continuous curve)γ\u001bëêL«ª(parametric representation of continuous\ncurve γ). e-\nz(t) = x(t) + iy(t),\nKT-‚Œ^z = z(t)(t ∈[a, b])5L«§¡•²¡-‚γ\u001bEêL«\nª(complex representation).\ne3a ≤t ≤bþ§x′(t)Úy′(t)Ñ´ëY\u001b…é?¿\u001bt ∈[a, b]k[x′(t)]2 +\n[y′(t)]2̸ = 0§K¡ù^-‚γ´1w\u001b(smooth). dAã•gƒpë\u001a\u001b1\nw-‚¤|¤\u001b-‚γ¡•Uã1w-‚(piecewise smooth curve).\n\u0017γ : z = z(t)(t ∈[a, b])•˜ëY-‚§z(a)Úz(b)©O¡•γ\u001bå:(initial\npoint)†ª:(terminal point). é÷va < t1 < b, a ≤t2 ≤b \u001bt1†t2§\n\bt1̸ = t2ž\rkz(t1) = z(t2)ž§K¡:z(t1)•-‚γ\u001b\u0002:(intersection\npoint). vk\u0002:\u001bëY-‚¡•{ü-‚(simple curve)½\u0015\b-‚(Jordan\ncurve). e{ü-‚γ\u001bå:†ª:-Ü§K¡T-‚•{ü4-‚(simple\nclosed curve)."
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.17 ¦Ñ²¡þ²LØÓ\u001bü:z1 = x1 + iy1Úz2 = x2 + iy2 \u001b†‚•\n§\u001bëêL«ªÚEêL«ª.\n): ·‚ÆL§²L²¡þØÓ\u001bü:(x1, y1)Ú(x2, y2) \u001b†‚•§\u001bëê\nL«ª•\nx = x1 + t(x2 −x1),\ny = y1 + t(y2 −y1),\nt ∈(−∞, +∞).\n¤±§¤¦†‚•§\u001bEêL«ª•\nz = z1 + t(z2 −z1),\nt ∈(−∞, +∞).\n□\n5¿\u0014§XJ·‚3þªüà\u0012\u0001Ý\u0000§ž\u0016ëêt§•Œ\u001a†‚•§\u001b\n,˜«EêL«ª\n(z2 −z1)z −(z2 −z1)¯z + (z1z2 −z1z2) = 0."
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.18 ¦Ñ²¡þ\u000eÔ‚•§y = 4x2\u001bEê/ª\u001b•§L«ªº\n)µ Ï•\nx = z + ¯z\n2\n,\ny = z −¯z\n2i\n,\n¤±\u000eÔ‚•§y = 4x2 C•\nz −¯z\n2i\n= 4(z + ¯z\n2\n)2,\n=\n2i(z + ¯z)2 −z + ¯z = 0.\n□"
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.19 ¦Ñe\u000f•§¤L«\u001b-‚µ\n(1) Re(¯z −2 + 5i) = 3.\n(2) |z −i| = |z + 3i|.\n(3) |z −1 + 2i| = 4.\n)µ(1) \u0017z = x+yi§K¯z−2+5i = (x−2)+(−y+5)i. l\r•§Re(¯z−2i) =\n3C•x −2 = 3§=x = 5§½öRe(z) = 5.\n(2) Ï•lAÛþw•§|z −i| = |z + 3i|L«\u0014:iÚ:−3iålƒ\u001f\u001b:\n\u001b;,§¤±•§|z −i| = |z + 3i|L«\u001b-‚´ë\u001a:iÚ:−3i\u001b‚ã\u001b\nR†²©‚§=y = −1§½öIm(z) = −1.\n(3) Ï•lAÛþw•§|z−(1−2i)| = 4L«\u0014:1−2iål\u001fu4\u001b:\u001b;\n,§¤±•§|z−(1−2i)| = 4L«\u001b-‚´¥%´:1−2i!Œ»•4\u001b\u000b.\nXJ\u0017z = x+yi§@o•§|z−1+2i| = 4C•\np\n(x −1)2 + (y + 2)2 = 4§\n=(x −1)2 + (y + 2)2 = 16§L«T\u000b\u001b²¡†\u000e‹I•§.\n□"
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.2.\n|Øþ\u001bA^))²¡•þ|\n3|Ø¥§·‚•\u0017²¡•þ|(planar vector ﬁeld)´••þ|¥\u001b•þ\nÑ²1u˜‡‰½\u001b²¡π§…3R†u²¡π\u001b?Û˜^†‚þ\u001b¤k\n:?\u001b•þÑƒ\u001f.w,§ù«•þ|3¤k²1uπ\u001b²¡S©Ùœ¹\n\u0011\u001cƒÓ§¤±Œ±^˜‡ u²1²¡¥\u001b²¡π0S\u001b•þ|5L«.\n\u0012½²¡π0S\u001b†\u000e‹IXxOy§u´•þ|−→\nA\u001bL«ª•\n−→\nA = P(x, y, t) + i Q(x, y, t).\n~X§˜^à6àY\u001bL¡/¤˜‡²¡6„|ŒL«•\n−→\nV = u(x, y, t) + i v(x, y, t)."
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.3.\n∗>Æþ\u001bA^\nEê3>ÆþA^2•§Ì‡†ž\u0014½\u0014u&Òk'§Ù¥k˜‡\nVg{|(electrical impedance)§é\u00026>k{NŠ^§§d>{Ú>|\n|¤. >{^¢êL«§d\u0013Ná\u000e\u001fÏƒû½¶\r>|^XJêL\n«§´\u00026>¥>N!>aé>6¤å\u001b{NŠ^§AO´ªÇ\u001b\nCzE¤\u001b. =©âŠimpedance´dc|6·°‘m\u0019(Oliver Heaviside,\n1850∼1925)u1886cØ©5>ó6¥‰Ñ§\rdæÙ·’D|(Arthur Ken-\nnelly, 1861∼1939)31893c•k±EêL«{|.\nOŽ\u00026>\u001b>Ø†>6\u001b'X§kEê/ª\u001bî0½Æ§§Ò´E>\n6⃗I!E>Ø⃗UÚE{|\nZ = R + i(ωL −1\nωC)\n÷v⃗U = Z⃗I§Ù¥iωL•a|§−i 1\nωC•N|."
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.4.\nN\u0013†õEC¼ê*\nŠ•êÆÄ\u001dVgƒ˜\u001bN\u0013§Ï~´¼ê\u001bí2.\rõEC¼êØ´ï\nÄõ‡ECþ\u001b\u001cX£)Û¤¼ê5ŸÚ(\b\u001bnØ§/¤\u0016\u0014§\u0002u\nÐ×„.§•,küEC¼ê\u001b\u0001\r§\u0002du§Ak\u001b(JÚE,5§3\nïÄ-:Ú•{þÑÚüEC¼êØkwÍ\u001b\u000bO. Ï•õEC\u001cX¼ê\n\u001b5Ÿ3éŒ§Ýþd½Â\u001b«•\u001bAÛÚÿÀ5Ÿ¤›\u0015§¤±ïÄ\n\u001b-:²{\n˜‡lÛÜ5Ÿ\u0014\u0012N5Ÿ\u001b=£."
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â1.19 \u0017A, B´ü‡š˜8Ü§eéz‡a ∈A§Uì,˜«(½\u001b\néA{Kf§Ñk(½\u001bb ∈B†§ƒéA§K¡ù«éA{Kf•˜‡\nlA\u0014B\u001bN\u0013(mapping)§P•f : A →B. ¡A•N\u0013f\u001b½Â• §P\n•Dom(f). rA¥\u0003ƒa¤éA\u001bB ¥\u0003ƒb¡•a3N\u0013fe\u001b”:(image\npoint)§P•f(a). éua ∈A§¤kÚaƒéA\u001bb\u001b\u001cN|¤B\u001b˜‡f\n8§¡•N\u0013f\u001bŠ•(range of a mapping)§P•Ran(f).\n~X§AL«²¡þn\u000e/\u001b\u001cN§BL«²¡þ\u000b\u001b\u001cN§¦?¿˜‡\nn\u000e/†§\u001b\t\u001a\u000bƒéA§K\u001a\u0014˜‡lA\u0014B\u001bN\u0013.\n½Â1.20 ü‡N\u0013fÚg§\b…=\b§‚kƒÓ\u001b½Â•ÚŠ•§â¡\n•ƒ\u001f.\né?¿š˜\u001b8ÜA§N\u0013x 7→x¡•lA\u0014A\u001bð\u001fN\u0013(identity map-\nping)§P•Id½IdA."
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â1.21 \u0017k˜‡N\u0013f : A →B§eB = Ran(f)§K¡f´A\u0014B\u001b÷\n\u0013(surjection)§½ö¡fòAN\u0014Bþ.\neéB¥\u001b?¿˜‡\u0003ƒb§–õ•kA¥\u001b˜‡\u0003ƒa†ƒéA§K\n¡f´A\u0014B\u001bü\u0013(injection).\nefQ´lA\u0014B\u001bü\u0013§q´÷\u0013§K¡f´A\u0014B\u001bV\u0013 (bijection)\n½˜˜N\u0013 (one-one mapping).\n\u0017f•A\u0014B\u001b÷\u0013§@oéB¥\u001b?¿˜‡\u0003ƒb§•3A¥\u001b˜‡(½A\n‡)a¦\u001af(a) = b§ù‡a¡•b\u001b\u0006”:(inverse image point)§P•f −1(b).\nu´§b 7→f −1(b)Ò(½\nB\u0014A\u001b˜‡N\u0013§¡•f\u001b_N\u0013(inverse\nmapping)§P•f −1.\nw,§(f −1)−1 = f."
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â1.22 \u0017f´lA\u0014B\u001bN\u0013§g´lB\u0014C\u001bN\u0013§Ka 7→g(f(x)) Ò\n(½\n˜‡lA\u0014C\u001bN\u0013§¡•f†g\u001bEÜ(composite of mappings)§P\n•g ◦f.\n·K1.4 1) (h ◦g) ◦f = h ◦(g ◦f);\n2) f −1 ◦f = IdA,\nf ◦f −1 = IdB."
+    },
+    {
+      "page": 37,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 37 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~1.20 eš˜8ÜA ⊂Xn§B ⊂Y m§K\u001a\u0014˜‡N\u0013§§d±em‡\nN\u0013bk = fk(a1, a2, · · · , an)|¤(k = 1, 2, · · · , m)§Ù¥(a1, a2, · · · , an) ∈\nA§(b1, b2, · · · , bm) ∈B.\n½Â1.23 \u0017f´lA\u0014B\u001bN\u0013§\ba ∈Až¤kSé(a, f(a))|¤\u001b†\nÈA × B\u001bf8¡•f\u001bã”(graph of f)."
+    },
+    {
+      "page": 38,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 38 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nl/ªþw§õEC\u001cX¼ê´üEC\u001cX¼ê\u001bí2.üökNõƒ\nq\u001bÄ\u001d5Ÿ§XõEC\u001cX¼ê\u001bz‡©þÑ÷vCauchy-Riemann•\n§!Ž˜5½n!4Œ\u001c\u0006n\u001f\u001f.\u0002•k§\u001bÕA5Ÿ§X)Ûmÿ!\n\":\u001bÛÜ5G\u001f\u001f. (ë„\u0000¡nÙSN)\n½Â1.24 \u0017Ω⊂Cn´˜‡m8§õEC¼êf : Ω→C ÷vµ\né?¿:z0 = (z0\n1, z0\n2, · · · , z0\nn) ∈Ω§f(z)3z0NCŒ±L«¤eã/ª\u001b\nÂñ˜?ê\nf(z) =\nX\nk1,k2,··· ,kn\nck1k2···kn(z1 −z0\n1)k1 · (z2 −z0\n2)k2 · · · (zn −z0\nn)kn,\n¡•f3Ωþ´\u001cX\u001b(holomophic)."
+    },
+    {
+      "page": 39,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 39 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.5.\nMathematica^‡35EC¼ê6¥\u001bA^*\nMathematica´ { IWolfram Research ú i ï › \u001b ˜ « ê Æ ^\n‡ § 8 © \u001d ? 6 ! Î Ò O Ž ! ê Š O Ž ! Ü 6 © Û ! ã\n/ ! Ä x ! ( Ñ u ˜ N § õ U › © r Œ. †Matlab!Maple˜ å\n\u001a ¡ • I S þ • 6 1 \u001b n Œ ê Æ ^ ‡. • [ 0 \u000b § Œ ± ë „\n( • \u001f Õ µhttps://www.wolfram.com/mathematica/\nN ¹XI\u001b 0 \u000b ·\nAMathematica 11.3±þ‡\u001d.\nMathematica\u001bõU¯õ§±ÎÒOŽ„•§ÓžäkrŒ\u001bã/õ\nUÚp°Ý\u001bêŠOŽõU. X1) ¦^˜1“èŒ±w«ã/. 2) Ä\u001dê\nÆ¼ê¥. 3) ˆ«AÏá5¼ê¥. 4) |±Eê!?¿°Ýê!«mŽâ\nÚÎÒ$Ž. 5) 2‘Ú3‘êâ!¼ê\u001bŒÀzÚÄxóä. 6). ¦)“ê•\n§£|¤!~‡©•§! ‡©•§!‡©“ê•§!ž¢‡©•§!\n4í'Xª£\u000b©•§¤\u001f. 7) lÑÚëY‡È©\u001bêŠÚÎÒóä. 8)\nëYÚlÑ\u001bÈ©C†. ,,"
+    },
+    {
+      "page": 40,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 40 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nMathematica^‡35EC¼ê6¥\u001bA^*\n~XI.1 |^S˜¼ê¥§©O¦Eê4 + 3i\u001b¢Ü!JÜ!\u001c!Ë\u000e!\u0001\nÝ!\u0014uŠ!{uŠ!\u0014ƒŠ!•êŠ!éêŠ!²•ŠŠ§±9‡\u0014\nuŠ!‡\u0014ƒŠ.\n)µ Äk§Ñ\\/z = 4 + 3 ∗I;Re[z]0§Œ\u001aÑÑ(J/40. •gÑ\\\n/Im[z]0! /Abs[z]0! /Arg[z]0§/Conjugate[z]0§Œ\u001aÑÑ\u001b(\nJ©O•/30!/50!/ArcTan[3\n4]0!/4 −3i0.\nÙ g § Ñ \\ /Sin[z]0 Ú /N[Sin[z]]0 § Œ \u001a Ñ Ñ ( J © O •\n/Sin[4+3i]0Ú/−7.61923 −6.54812i0.\n2 g § • g Ñ \\ /N[Cos[z]]0 ! /N[Tan[z]]0 ! /N[Exp[z]]0 !\n/N[Log[z]]0 ! /N[Sqrt[z]]§ Œ \u001a Ñ Ñ ( J © O • /−6.58066 +\n7.58155i0 ! /0.00490826 + 1.00071i0 ! /−54.0518 + 7.70489i0 !\n/1.60944 + 0.643501i0!/2.12132 + 0.707107i0.\n•\u0000§Ñ\\/N[ArcSin[z]]0Ú/N[ArcTan[z]]0§Œ\u001aÑÑ(J©O•\n/0.917617 + 2.29991i0!/1.40992 + 0.117501i0.\n□"
+    },
+    {
+      "page": 41,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 41 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nMathematica^‡35EC¼ê6¥\u001bA^*\n~XI.3 ^¢ê•\u001b¼ê5½Âe\u000fEê•þ\u001b¼ê§¿u\b§‚31−i\u001b\nŠ.\n1) exp(z).\n2) sin(z).\n3) √z.\n) 1) Ñ\\/exp[z Complex] := Exp[Re[z]] ∗Cos[Im[z]] + I ∗Exp[Re[z]] ∗\nSin[Im[z]]0ƒ\u0000§©OÑ\\/exp[1-I]0Ú/Exp[1-I]0§Œ\u001a/e Cos[1]-\ni e Sin[1]0Ú/e1−i0. 2©OÑ\\/N[exp[1-I]]0Ú/N[Exp[1-I]]0§þ\nŒ\u001a/1.46869 −2.28736i0Ú/1.46869 −2.28736i0.\n2) Ñ\\/sin[z Complex] := Sin[Re[z]] ∗Cosh[Im[z]] + I ∗Cos[Re[z]] ∗\nSinh[Im[z]]0 ƒ \u0000 § © O Ñ \\ /sin[1-I]0 Ú /Sin[1-I]0 § Œ \u001a\n/Cosh[1]Sin[1]-i Cos[1] Sinh[1]0 Ú /−iSinh[1 + i]0.\n2 © O Ñ \\\n/N[sin[1-I]]0 Ú /N[Sin[1-I]]0 § þ Œ \u001a /1.29846 −0.634964i0 Ú\n/1.29846 −0.634964i0."
+    },
+    {
+      "page": 42,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 42 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nMathematica^‡35EC¼ê6¥\u001bA^*\n\b , § ù p • Œ ± | ^ E • ê ¼ êez5 ½ Âsin(z).\nÑ \\\n/sin1[z Complex] := (Exp[I ∗z] −Exp[−I ∗z])/(2 ∗I)0 ƒ \u0000 § ©\nOÑ\\/sin1[1-I]0Ú/N[sin1[1-I]]0§Œ\u001a/−1\n2i(−e−1−i + e1+i)0Ú\n/1.29846 −0.634964i0.\n3) Ñ \\ /sqrt[z Complex]\n:=\n±Sqrt[Abs[z]] ∗(Cos[Arg[z]/2] + I ∗\nSin[Arg[z]/2])0ƒ\u0000§©OÑ\\/sqrt[1 −I]0Ú/Sqrt[1 −I]0§Œ\u001a\n/±2\n1\n4(Cos[π\n8] −iSin[π\n8])0Ú/\n√\n1 −i0. 2©OÑ\\/N[sqrt[1 −I]]0Ú\n/N[Sqrt[1−I]]0§Œ\u001a/(0.92388−0.382683i)(±1.18921)0Ú/1.09868−\n0.45509i0.\n□"
+    },
+    {
+      "page": 43,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 43 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nMathematica^‡35EC¼ê6¥\u001bA^*\n~XI.4 ¦e\u000f“ê•§£|¤\u001b).\n1) z2 + (1 + i)z + 3 + 4i = 0.\n2) az2 + bz + c = 0§Ù¥a, b, c ∈C.\n3)\n\n\n\nx2 + y2 = 1,\n2x + y = 5.\n) 1) Ñ\\/Solve[z∧2 + (1 + I) ∗z + 3 + 4 ∗I == 0, z]0§Œ\u001aÑÑ\u001b\n(J/{{z−> 1/2((−1 −i) −Sqrt[−12 −14i])}, {z−> 1/2((−1 −i) +\nSqrt[−12 −14i])}}0. =¤¦•§\u001b)z•−1 −i\n2\n±\n√−12 −14i\n2\n.\n2) Ñ\\/Solve[a ∗z∧2 + b ∗z + c == 0, z]0§Œ\u001aÑÑ\u001b(J/{{z−>\n(−b −Sqrt[b2 −4ac])/(2a)}, {z−> (−b + Sqrt[b2 −4ac])/(2a)}}0. =¤¦\n•§\u001bz)•−b ±\n√\nb2 −4ac\n2a\n.\n3) Ñ\\/Solve[x∧2 + y∧2 == 1 && 2 ∗x + y == 5, {x, y}]0§Œ\u001aÑ\nÑ\u001b(J/{{x−> 2/5(5 −iSqrt[5]), y−> 1/5(5 + 4iSqrt[5])}, {{x−>\n2/5(5 + iSqrt[5]), y−> 1/5(5 −4iSqrt[5])}}0. =¤¦•§|(x, y)\u001b)\n•(2(5 ∓i\n√\n5)\n5\n, 5 ± 4i\n√\n5\n5\n).\n□"
+    },
+    {
+      "page": 44,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 44 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.5 ¦e\u000f•§£|¤\u001bCq).\n1) z2 +(1+i)z +3+4i = 0.\n3)\n\n\n\nx2 + y2 = 1,\n2x + y = 5.\n4)\n\n\n\nx2 + 2y3 = 0.5,\n√x −2y = 1.\n) 1) Ñ\\/NSolve[z∧2 + (1 + I) ∗z + 3 + 4 ∗I == 0, z]0§Œ\u001aÑÑ\u001b(\nJ/{{z−> −1.39715 + 1.45061i}, {z−> 0.397154 −2.45061i}}0. =¤\n¦•§\u001bCq)•/−1.39715 + 1.45061i0½/0.397154 −2.45061i0.\n3) Ñ\\/NSolve[x∧2 + y∧2 == 1 && 2 ∗x + y == 5, {x, y}]0§Œ\u001a\nÑÑ\u001b(J/{{x−> 2. + 0.894427i, y−> 1. −1.78885i}, {x−> 2. −\n0.894427i, y−> 1. + 1.78885i}}0. =¤¦•§|\u001bCq)(x, y)•/(2 ±\n0.894427i, 1 ∓1.78885i)0.\n4) Ñ\\/NSolve[x∧2 + 2 ∗y∧3 == 0.5 && Sqrt[x −2 ∗y] == 1, {x, y}]0§\nŒ\u001aÑÑ\u001b(J/{{x−> −0.855673 + 1.86686i, y−> −0.927836 +\n0.933432i}, {x−> −0.855673 −1.86686i, y−> −0.927836 −0.933432i},\n{x−> 0.711346, y−> −0.144327i}}0. =¤¦•§|\u001bCq)(x, y)•\n/(−0.855673 ± 1.86686i, −0.927836 ± 0.933432i)0§\nÚ(0.711346, −0.144327i)0.\n□\n5¿µduêŠØ\u000b\u001b•3§Cq)ŒUØ÷v•§."
+    },
+    {
+      "page": 45,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 45 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.16 •Ñe\u000f•§L«\u001b:z\u001b;,§¿xÑÙã.\n1) arg(z −5) = 1.\n2) |z −i| + |z + i| = 4.\n3) |z −3| −|z + 3| = 2.\n) 1) arg(z −5 + i) = 1L«l:5 −iÑu§Ë\u000e•1\u001b\u0013‚. Ñ\\\n/ContourPlot[Arg[x −5 + (y + 1) ∗I] == 1, {x, 5, 100}, {y, −1, 100}]0§\në„þã§•w«x ∈(5, 100)Úy ∈(−1, 100)Ü©."
+    },
+    {
+      "page": 46,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 46 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) |z −i| + |z + i| = 4L«\u0000:3±i\u001b˜‡ý\u000bx2\n3 + y2\n4 = 1.\nÑ\\/{ContourPlot[Abs[x + (y + 1) ∗I] + Abs[x + (y −1) ∗I] ==\n4, {x, −2, 2}, {y, −3, 3}], ParametricPlot[{Sqrt[3] ∗Cos[t], 2 ∗\nSin[t]}, {t, 0, 2 ∗Pi}]}0§ë„þã."
+    },
+    {
+      "page": 47,
+      "heading": "工程数学课件 1b 第一章 复数与复变函数",
+      "text": "EC¼ê†Ð\u001f¼ê\nEê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 47 • \u0001 47 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) |z −3| −|z + 3| = 2L«V-‚x2 −y2\n8 = 1\u001b†|(x < 0).\nÑ\\/ContourPlot[Abs[x −3 + y ∗I] −Abs[x + 3 + y ∗I] ==\n2, {x, −5, 1}, {y, −10, 10}]0§ë„þã.\n□"
+    }
+  ]
+}

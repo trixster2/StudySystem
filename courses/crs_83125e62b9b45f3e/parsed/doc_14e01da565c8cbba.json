@@ -1,0 +1,145 @@
+{
+  "document_id": "doc_14e01da565c8cbba",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c11\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1ÊÙ"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1ÊÙ\n3ê9ÙA^\n\n1˜! 3êÚ3ê\u001bOŽ\n\n1\u0013! 3ê½n\n\n1n! 3ê\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\n3êÚ3ê\u001bOŽ\ndCauchy-Goursat½n•µe¼êf(z)3z0\u001b\u0019•S)Û§K\nI\nγ\nf(z)dz = 0,\nÙ¥γ•z0\u001b\u0019•S?¿˜^{ü4-‚. ez0•f(z)\u001b˜‡\u0011áÛ:§K\n˜„\nI\nγ\nf(z)dz̸ = 0§Ù¥γ•z0 \u001b,˜‡\u0016%\u0019•0 < |z −z0| < δ\u0019•S\n•¹z0\u001b?¿˜^{ü4-‚. •d§éLaurent?ê\nf(z) =\n+∞\nX\nn=−∞\ncn(z −z0)n\nü>È©§¿|^\nI\nγ\n1\nz −z0\ndz = 2πi•µ\nI\nγ\nf(z)dz = 2πi c−1."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½ Â5.1 e ¼ êf(z)3z0\u001b , ˜ ‡ \u0016 % \u0019 •0 < |z −z0| < δ\u0019 • S\nkLaurentÐmª\nf(z) =\n+∞\nX\nn=−∞\ncn(z −z0)n,\nK¡c−1•f(z)3z = z0?\u001b3ê½íê (residue)§P•Res [f(z), z0].\nu´§\nRes [f(z), z0] = c−1 = 1\n2πi\nI\nγ\nf(z)dz,\nÙ¥z0•f(z)\u001b˜‡\u0011áÛ:§γ••¹z0\u001b?¿˜^{ü4-‚§¦\n\u001af(z)3γS£Øz0\t¤Úγþ)Û."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\néÃ¡\u000f:∞\ró§kvk3êQº\n½Â5.2∗e¼êf(z)3\u000b‚•R < |z| < +∞S)Û§γ•T\u000b‚«•S\n7z = 0\u001b?¿˜^{ü4-‚§KkT\u000b‚«•S\u001bLaurentÐmª\nf(z) =\n+∞\nX\nn=−∞\ncnzn,\ncn = 1\n2πi\nI\nγ\nf(ξ)\nξn+1dξ,\nn ∈Z.\nw,§\bn = −1ž§È©\n−c−1 = 1\n2πi\nI\nγ−1 f(ξ)dξ,\n\u001bŠ†4-‚γ\u001bÀJÃ'§K¡ù‡Š•f(z)3∞?\u001b3ê(residue)§\nP•Res [f(z), ∞].\nu´§\nRes [f(z), ∞] = −c−1 = 1\n2πi\nI\nγ−f(z)dz."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u001d!·‚5w\u0011áÛ:\u001b3êOŽ•{.\n½n5.1 (3ê\u001bOŽ5K)\n1) ez0´f(z)\u001bŒ\u0016Û:§KRes [f(z), z0] = 0.\n2) ez0´f(z)\u001b˜?4:§KRes [f(z), z0] = lim\nz→z0(z −z0)f(z).\n3) ez0´f(z)\u001bm?4:§K\nRes [f(z), z0] =\n1\n(m −1)! lim\nz→z0\ndm−1\ndzm−1{(z −z0)mf(z)}.\n4) ez0´f(z)\u001b\u001d5Û:§KRes [f(z), z0] = c−1 = 1\n2πi\nI\nγ\nf(z)dz.\n5) \u0017f(z) =\nP(z)\nQ(z)§P(z)ÚQ(z)3z0Ñ ) Û. eP(z0)̸ = 0§Q(z0) =\n0§Q′(z0)̸ = 0§Kz0´f(z)\u001b˜?4:§…Res [f(z), z0] = P(z0)\nQ′(z0).\n6)* Res [f(z), ∞] = −Res [f(1\nz) · 1\nz2, 0]."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ 1)Ú4)d½Â=•. 2)´3)\u001bAÏœ/§y²Xe.\n3) Ï•z0´f(z)\u001bm?4:§¤±\nf(z) = c−m(z −z0)−m + c−m+1(z −z0)−m+1 + · · ·\n+c−1(z −z0)−1 + c0 + · · · ,\nc−m̸ = 0.\nl\r§\n(z −z0)mf(z) = c−m + c−m+1(z −z0) + · · · + c−1(z −z0)m−1 + c0(z −z0)m + · · ·\nü>¦m −1\u001e\u0013ê§\u001a\ndm−1\ndzm−1{(z −z0)mf(z)} = (m −1)!c−1 + ¹k (z −z0)\u001b\u0014˜‘.\n23þªü>\u00124• lim\nz→z0\u0000=\u001a.\nAO/§m = 1ž§=•2)."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n5) Ï •Q(z0) = 0§Q′(z0)̸ = 0§ ¤ ±z0´Q(z)\u001b ˜ ? \" : § ? ˜\nÚ§z0´\n1\nQ(z)\u001b˜?4:. Ïd§\n1\nQ(z) = ϕ(z)\nz −z0\n,\nÙ¥ϕ(z)3z0)Û…ϕ(z0)̸ = 0. u´§\nf(z) = P(z)ϕ(z)\nz −z0\n=\n1\nz −z0\ng(z),\nÙ ¥g(z)\n=\nP(z)ϕ(z)3z0) Û …g(z0)\n=\nP(z0)ϕ(z0)̸\n=\n0.\n¤\n±§z0´f(z)\u001b˜?4:§…d2)•µ\nRes [f(z), z0] = lim\nz→z0(z −z0)f(z) = lim\nz→z0 P(z)ϕ(z)\n= lim\nz→z0 P(z)z −z0\nQ(z) = lim\nz→z0\nP(z)\nQ(z)−Q(z0)\nz−z0\n= P(z0)\nQ′(z0)."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n6)* d∞?3ê\u001b½Â§\u0012γ•Œ»v\nŒ\u001b\u0014•\u000b±|z| = r§\u0017z =\nreiθÚξ = ρeiω. ŠC†ξ = 1\nz§Kρ = 1\nrÚω = −θ. u´§\nRes [f(z), ∞] = 1\n2πi\nI\nγ−f(z)dz\n= 1\n2πi\nZ −2π\n0\nf(reiθ) · rieiθdθ\n= −1\n2πi\nZ 2π\n0\nf( 1\nρeiω) ·\ni\nρeiωdω\n= −1\n2πi\nZ 2π\n0\nf( 1\nρeiω)\n1\n(ρeiω)2d(ρeiω)\n= −1\n2πi\nI\n|ξ|= 1\nρ\u0014•\nf(1\nξ) 1\nξ2dξ\n= −Res [f(1\nz) · 1\nz2, 0].\n□"
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n55.1 3½n5.1\u001b3)¥§•‡z0´f(z)\u001bm?4:§kž•\n•Bå„§\n•Œ±|^Xeúª\nRes [f(z), z0] =\n1\n(n −1)! lim\nz→z0\ndn−1\ndzn−1{(z −z0)nf(z)},\nn ≥m,\nOŽ§y²L§\u0011\u001caqu½n5.1\u001b3)\u001by²L§.\n~5.1 OŽ3êRes[1 −e2z\nz4\n, 0]\u001bŠ.\n){˜µ Ï•\n1 −e2z\nz4\n= −2z + (2z)2\n2! + · · · + (2z)n\nn! + · · ·\nz4\n= −2\nz3 −22\n2!z2 −23\n3!z −24\n4! −· · ·\n¤±§d½Â•\nRes[1 −e2z\nz4\n, 0] = c−1 = −4\n3."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n){\u0013µ Ï•z = 0´1 −e2z\nz4\n\u001bn?4:§¤±|^·K5.1¥\u001b3)•\nRes[1 −e2z\nz4\n, 0] = 1\n2! lim\nz→0\nd2\ndz2[z3 · 1 −e2z\nz4\n]\n= 1\n2! lim\nz→0\ne2z(4z2 −4z + 2) −2\nz3\n= −4\n3.\n){nµ |^þ¡\u001b55.1Œ•\nRes[1 −e2z\nz4\n, 0] = 1\n3! lim\nz→0\nd3\ndz3[z4 · 1 −e2z\nz4\n]\n= 1\n3! lim\nz→0(−23e2z) = −4\n3.\n□"
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*~5.2 \bn ≥2ž§OŽ3êRes[zn, ∞].\n)µ\nRes [zn, ∞] = −Res [(1\nz)n · 1\nz2, 0]\n= −Res [z−(n+2), 0]\n= 0.\n□"
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~5.3 \u0017z0 •f(z) \u001b˜?4:§…Res[f(z), z0] = 2§y²\nRes[\nf ′(z)\n(z −z0)f 2(z), z0] = −1\n2.\ny²µ \u0017f(z) = ϕ(z)\nz −z0\n§Ù¥ϕ(z)3z0?)Û…ϕ(z0)̸ = 0§K\n2 = Res[f(z), z0] = lim\nz→z0(z −z0)f(z) = ϕ(z0).\nqÏ•f ′(z) =\n−ϕ(z)\n(z −z0)2 + ϕ′(z)\nz −z0\n§¤±\nf ′(z)\n(z −z0)f 2(z) = −ϕ(z) + (z −z0)ϕ′(z)\n(z −z0)ϕ2(z)\n.\nÏd§z0´¼ê\nf ′(z)\n(z −z0)f 2(z) \u001bü4:§…\nRes[\nf ′(z)\n(z −z0)f 2(z), z0] = lim\nz→z0\nf ′(z)\nf 2(z) = lim\nz→z0\n−ϕ(z) + (z −z0)ϕ′(z)\nϕ2(z)\n= −1\n2.\n□"
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\n3ê½n\n½ n5.2 (3 ê ½ n) \u0017 ¼ êf(z)3 « •DS Ø \u0016 k • ‡ \u0011 á Û\n:z1§z2§· · · §zn\t??)Û§γ•DS•Œù\nÛ:\u001b˜^\u0014•{ü\n4-‚§K\nI\nγ\nf(z)dz = 2πi\nn\nX\nk=1\nRes [f(z), zk].\ny²µ r3γS\u001b\u0011áÛ:zk( k = 1, 2, · · · , n) ^pØ•¹\u001b\u0014•{ü4\n-‚γkŒ7å5§KdEÜ4´½nk\nI\nγ\nf(z)dz =\nn\nX\nk=1\nI\nγk\nf(z)dz\n=\nn\nX\nk=1\n2πi Res [f(z), zk] = 2πi\nn\nX\nk=1\nRes [f(z), zk].\n□\n55.2 3ê½nr÷4-‚γ\u001bÈ©§=z•¦\u001aÈ¼êf(z)3γ¥\u001bˆ‡\n\u0011áÛ:?\u001b3ê§•=´¦f(z)30 < |z −z0| < δ\u0019•SLaurent?ê¥\n\u001bXêc−1."
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~5.4 OŽÈ©\nI\n|z|=1\ne\n1\nz2dz\u001bŠ.\n)µ Ï•\ne\n1\nz2 =\n∞\nX\nn=0\n( 1\nz2)n\nn!\n=\n∞\nX\nn=0\n1\nn!z2n\n¤±§\nRes[e\n1\nz2, 0] = c−1 = 0.\n\u0019d3ê½n•µ\nI\n|z|=1\ne\n1\nz2dz = 2πi Res[e\n1\nz2, 0]\n= 0.\n□"
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~5.5 OŽÈ©\nI\n|z−i|=3\n2\neiz\nz2(z2 + 1)dz\u001bŠ.\n)µ Ï•¼ê\neiz\nz2(z2 + 1)3\u000b±|z −i| = 3\n2Sk\u0013?4:z = 0Úü4\n:z = i§¤±d3ê½n•\nI\n|z−i|=3\n2\neiz\nz2(z2 + 1)dz = 2πi\nn\nRes\nh\neiz\nz2(z2 + 1), 0\ni\n+ Res\nh\neiz\nz2(z2 + 1), i\nio\n= 2πi\nn\nlim\nz→0(\neiz\nz2 + 1)′ +\neiz\nz2(z + i)\n\f\f\f\nz=i\no\n= 2πi\nn\nlim\nz→0\neizi(z2 + 1) −eiz · 2z\n(z2 + 1)2\n+ e−1\n−2i\no\n= −2π −π\ne.\n□"
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~5.6 OŽÈ©\nI\n|z−1\n2|=1\nz\nsin πzdz\u001bŠ.\n)µ Ï•¼ê\nz\nsin πz3\u000b±|z −1\n2| = 1S•kŒ\u0016Û:z = 0Úü4\n:z = 1§¤±d3ê½n•\nI\n|z−1\n2|=1\nz\nsin πzdz = 2πi\nn\nRes\nh\nz\nsin πz, 0\ni\n+ Res\nh\nz\nsin πz, 1\nio\n= 2πi\nn\n0 +\nz\nπ cos πz\n\f\f\f\nz=1\no\n= −2i.\n□"
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½ n5.3 e ¼ êf(z)3 * ¿ E ² ¡ þ Ø k • \u0011 á Û :zk(k\n=\n1, 2, · · · , n)†∞\t??)Û§K\nRes [f(z), ∞] +\nn\nX\nk=1\nRes [f(z), zk] = 0.\ny²µ \u0017γ´?¿˜^7\u0006:\u001b\u0014•{ü4-‚§¦\u001a¤k•\u0011áÛ\n:zk(k = 1, 2, · · · , n)Ñ3§\u001bSÜ.K|^3ê½nÚ3∞?3ê\u001b½\nÂ§k\nRes [f(z), ∞] +\nn\nX\nk=1\nRes [f(z), zk] = 1\n2πi\nI\nγ−f(z)dz + 1\n2πi\nI\nγ\nf(z)dz = 0.\n□\n5µ ½n5.3\u001bÔn¿Â•=´·>Æ¥\u001b>ÖÅð½Æµ3\u001c˜m(•\n¹∞?)o>Ö•\"§=\u0014K>Öƒ-žÅð. ~X§XJ•k˜‡\u0014>\nÖq§§\u001bå‚l\u0014\u0014K§@o3∞?7k˜‡†ƒéA\u001bK>Ö−q."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*~5.7 OŽÈ©\nI\n|z|=2\nz10e\n1\nz\n(z −1)10(z −4)dz \u001bŠ.\n)µ \u001aÈ¼ê\nz10e\n1\nz\n(z −1)10(z −4)\u001bÛ:k0, 1, 4Ú∞§Ù¥(\u0014•)\u000b±|z| =\n2Sk\u001d5Û:z = 0Ú›?4:z = 1§\u000b±\tkü4:z = 4Ú∞. Ï•\nRes [f(z), 4] = lim\nz→4(z −4)f(z) = lim\nz→4\nz10e\n1\nz\n(z −1)10 = 410e\n1\n4\n310 ,\nRes [f(z), ∞] = −Res [f(1\nz) 1\nz2, 0] = −Res [\n1\nz10ez\n(1\nz −1)10(1\nz −4)\n1\nz2, 0]\n= −Res [\nez\nz(1 −z)10(1 −4z), 0] = −1,\n¤±§\nI\n|z|=2\nz10e\n1\nz\n(z −1)10(z −4)dz = 2πi\nn\nRes [f(z), 0] + Res [f(z), 1]\no\n= −2πi\nn\nRes [f(z), ∞] + Res [f(z), 4]\no\n= 2πi\nn\n1 −410e\n1\n4\n310\no\n.\n□"
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚‰Ñ˜‡(J§•1ÔÙ?ØLaplaceC†\u001b_C†ŠO\u0017.\n~5.8 (AÏ/ª”¼ê\u001bLaplaceC†\u001b_C†)\n\u0017t > 0§s1, s2, · · · , sn´EC¼êF(s)\u001b¤kÛ:(·\bÀ\u0012β¦ù\nÛ:\n\u001c3Re(s) < β‰ŒS)§… lim\ns→∞F(s) = 0§K\n1\n2πi\nZ β+i∞\nβ−i∞\nF(s)estds =\nn\nX\nk=1\nRes[F(s)est, sk].\ny²µ Xã4-‚γ = L + γR§\bR¿©Œ¦F(s)\u001b¤kÛ:•¹3γŒ\n¤\u001b«•S§u´§F(s)est\u001bÛ:Ò´F(s)\u001bÛ:."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd3ê½nŒ\u001a\nZ β+iR\nβ−iR\nF(s)estds +\nZ\nγR\nF(s)estds =\nI\nγ\nF(s)estds = 2πi\nn\nX\nk=1\nRes[F(s)est, sk].\n-R →+∞ž§eyµ lim\nR→+∞\nZ\nγR\nF(s)estds = 0.\n¯¢þ§Ï•s = β + Reiθ§θ ∈(π\n2, 3π\n2 )§¤±\n\f\f\f\nZ\nγR\nF(s)estds\n\f\f\f =\n\f\f\f\nZ\n3π\n2\nπ\n2\nF(β + Reiθ)eβt+(R cos θ+iR sin θ)tRieiθdθ\n\f\f\f\n≤\nZ\n3π\n2\nπ\n2\n\f\fF(β + Reiθ)\n\f\f · eβteRt cos θRdθ."
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nqÏ• lim\ns→∞F(s) = 0§¤±§ lim\nR→+∞F(β + Reiθ) = 0§Ù¥θ ∈(π\n2, 3π\n2 ). u\n´§é?¿‰½\u001bε > 0§•3R0 = R0(ε) > 0§¦\u001a\bR > R0ž§Ñ\nk|F(β + Reiθ)| < ε¤á. l\r§\n\f\f\f\nZ\nγR\nF(s)estds\n\f\f\f ≤Reβtε\nZ\n3π\n2\nπ\n2\neRt cos θdθ = 2Reβtε\nZ π\nπ\n2\neRt cos θdθ\n= 2Reβtε\nZ\nπ\n2\n0\ne−Rt sin ξdξ ≤2Reβtε\nZ\nπ\n2\n0\ne−Rt· 2\nπξdξ\n= eβtπ\nt (1 −e−Rt)ε ≤eβtπ\nt ε,\nÙ¥þ¡|^\nC†θ = π\n2 + ξ ÚØ\u001fª2\nπξ ≤sin ξ ≤ξ§ξ ∈(0, π\n2). Ï\nd§(Ø¤á.\n□"
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3\nMathematica^‡35EC¼ê6¥\u001bA\n^*\ne¡·‚|^MathemticaŠó¥Šé/Residue[ ]05OŽ¼ê3‰½Û\n:?\u001b3ê.\n~XI.12 ¦e\u000f¼ê3‰½Û:?\u001b3êŠ.\n1) Res\nh 1\nsin z, 0\ni\n.\n2) Res\nh1 −e3z\nz7\n, 0\ni\n.\n3) Res\nh\nz9e\n1\nz\n(z −1)9(z −3), ∞\ni\n.\n4) Res\nh\nf(z)\n(z −z0)6, z0\ni\n.\n5) Res\nh\n1\np\nz(z2 −1)\n, 1\ni\n.\n): 1) Ñ\\/Residue[1/Sin[z], {z, 0}]0§Œ\u001aÑÑ\u001b(J/10.\n2) Ñ\\/Residue[(1−Exp[3∗z])/z∧7, {z, 0}]0§Œ\u001aÑÑ\u001b(J/−81\n800.\n3) Ñ\\/Residue[z∧9 ∗Exp[1/z]/((z −1)∧9 ∗(z −3), {z, Inﬁnity}]0§Œ\n\u001aÑÑ\u001b(J/−10."
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4) Ñ \\ /Residue[f[z]/(z −z0)∧6, {z, z0}]0 § Œ \u001a Ñ Ñ \u001b ( J\n/−1\n120f (5)[z0]0.\n5) Ñ\\/Residue[1/Sqrt[z ∗(z∧2 −1)], {z, 1}]0§Œ\u001aÑÑ\u001b(J\n/Residue\nh\n1\np\nz(−1 + z2)\n, {z, 1}\ni\n0.\nù´Ï•z = 1´¼ê\n1\np\nz(z2 −1)\n\u001b©|:§\r©|:?vk3ê.\n□"
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.13 |^3ê½n§OŽe\u000fÈ©\u001bŠ.\n1)\nI\n|z+2i|=2\ncos(5z)\nz + i dz. 2)\nI\n|z|=2\n1\nz2 + z + 1dz. 3)\nI\n|z|=4\nz + i\nz3 + 3zdz.\n4)\nI\n|z−1|=5\ne4z\n(z −1)(3z + 1)3dz.\n5)\nI\n|z+i|=4\nsin(2z)\n(z + 2)(z −i)2dz.\n6)\nI\n|z|=2\n1\ncos(2z)dz.\n7)\nI\n|z|=4\nz2\nsin4(πz)dz.\n): 1) d3ê½n•§\nI\n|z+2i|=2\ncos(5z)\nz + i dz = 2πiRes[cos(5z)\nz + i , −i].\nÑ\\/Residue[Cos[5∗z]/(z +I), {z, −I}]0§Œ\u001aÑÑ\u001b(J/Cosh[5]0.\n¤±§¤¦\u001bÈ©Š•/2πiCosh[5]0.\nd\t§¤¦È©•ŒdCauchyÈ©úª\u001a\nI\n|z+2i|=2\ncos(5z)\nz + i dz = 2πi cos(5z)\n\f\f\f\nz=−i = 2πi cosh(5)."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) d3ê½n•§\nI\n|z|=2\n1\nz2 + z + 1dz = 2πi\nn\nRes[\n1\nz2 + z + 1, e\n2πi\n3 ] + Res[\n1\nz2 + z + 1, e−2πi\n3 ]\no\n.\nÑ\\/Residue[1/(z∧2+z+1), {z, Exp[2∗Pi∗I/3]}]0Ú/Residue[1/(z∧2+\nz + 1), {z, Exp[−2 ∗Pi ∗I/3]}]0§©O\u001a\u0014ÑÑ\u001b(J/\n1\n1 + 2(−1)\n2\n3 0\nÚ /−\n1\n−1 + 2(−1)\n1\n3 0.\n¤ ± § ¤ ¦ \u001b È © Š • /\n2πi\n1 + 2(−1)\n2\n3 +\n2πi\n1 −2(−1)\n1\n3 0§OŽ•0.\n3) d3ê½n•§\nI\n|z|=4\nz + i\nz3 + 3zdz = 2πi\nn\nRes[ z + i\nz3 + 3z, 0] + Res[ z + i\nz3 + 3z,\n√\n3i] + Res[ z + i\nz3 + 3z, −\n√\n3i]\no\n.\nÑ\\/Residue[(z +I)/(z∧3+3∗z), {z, 0}]0!/Residue[(z +I)/(z∧3+3∗\nz), {z, Sqrt[3]∗I}]0Ú/Residue[(z +I)/(z∧3+3∗z), {z, −Sqrt[3]∗I}]0§\n©O\u001a\u0014ÑÑ\u001b(J/ i\n30!/−1\n6i(1 +\n√\n3)0!Ú/1\n6i(−1 +\n√\n3)0. ¤\n±§²OŽ¤¦\u001bÈ©Š•/π\n30. ¯¢þ§dCauchyÈ©úªŒ\u001aÓ\u0018\n\u001b(J."
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4) d3ê½n•§\nI\n|z−1|=5\ne4z\n(z −1)(3z + 1)3dz\n= 2πi\nn\nRes[\ne4z\n(z −1)(3z + 1)3, 1] + Res[\ne4z\n(z −1)(3z + 1)3, −1\n3]\no\n.\nÑ \\ /Residue[Exp[4 ∗z]/((z −1) ∗(3 ∗z + 1)∧3), {z, 1}]0 Ú\n/Residue[Exp[4∗z]/((z−1)∗(3∗z+1)∧3), {z, −1/3}]0§©O\u001a\u0014ÑÑ\u001b\n(J/e4\n640Ú/−185\n576e\n4\n3 0. ¤±§¤¦\u001bÈ©Š•/2πi\n\u0010e4\n64 −185\n576e\n4\n3\n\u0011\n0.\n5) d3ê½n•§\nI\n|z+i|=4\nsin(2z)\n(z + 2)(z −i)2dz = 2πi\nn\nRes[\nsin(2z)\n(z + 2)(z −i)2, −2] + Res[\nsin(2z)\n(z + 2)(z −i)2, i]\no\n.\nÑ\\/Residue[Sin[2∗z]/((z+2)∗(z−I)∧2), {z, −2}]0Ú/Residue[Sin[2∗\nz]/((z + 2) ∗(z −I)∧2), {z, I}]0§©O\u001a\u0014ÑÑ\u001b(J/−3 + 4i\n25\nsin 40Ú\n/3 −4i\n25\n((4 + 2i) cosh 2 −i sinh 2)0. ¤±§¤¦\u001bÈ©Š•\n/2πi\nh−3 + 4i\n25\nsin 4 + 3 −4i\n25\n((4 + 2i) cosh 2 −i sinh 2)\ni\n0."
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 5a 第五章 留数及其应用·留数和留数的计算",
+      "text": "3êÚ3ê\u001bOŽ\n3ê½n\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 28 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n6) d3ê½n•§\nI\n|z|=2\n1\ncos(2z)dz = 2πi\nn\nRes[\n1\ncos(2z), π\n4] + Res[\n1\ncos(2z), −π\n4]\no\n.\nÑ \\ /Residue[1/Cos[2\n∗\nz], {z, Pi/4}]0 Ú /Residue[1/Cos[2\n∗\nz], {z, −Pi/4}]0 § © O \u001a \u0014 Ñ Ñ \u001b ( J /−1\n20 Ú /1\n20.\n¤ ± § ¤\n¦\u001bÈ©Š•/00.\n7) d3ê½n•§\nI\n|z|=4\nz2\nsin4(πz)dz\n= 2πi\nn\nRes[\nz2\nsin4(πz), 0] + Res[\nz2\nsin4(πz), −1] + Res[\nz2\nsin4(πz), 1]\no\n.\nÑ \\ /Residue[z∧2/(Sin[Pi ∗z])∧4, {z, 0}]0 ! /Residue[z∧2/(Sin[Pi ∗\nz])∧4, {z, −1}]0Ú/Residue[z∧2/(Sin[Pi ∗z])∧4, {z, 1}]0§©O\u001a\u0014Ñ\nÑ\u001b(J/00!/−4\n3π20Ú/ 4\n3π20. ¤±§¤¦\u001bÈ©Š•/00.\n□"
+    }
+  ]
+}

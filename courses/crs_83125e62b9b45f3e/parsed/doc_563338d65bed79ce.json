@@ -1,0 +1,245 @@
+{
+  "document_id": "doc_563338d65bed79ce",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c11\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1oÙ"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1oÙ\n?ê\n\n1˜! Ã¡?ê\n\n1\u0013! ˜?êÚTaylor?ê\n\n1n! Laurent?ê\n\n1o! ?ê\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nLaurent?ê\nâK(P.A. Laurent,1813∼1854)Äk•Ä\n/3Û:NC˜‡¼ê´ÄŒ±\nÐm¤˜?ê0¯K.\n|^TaylorÐm½n·‚Œ•µ˜‡3z0•¥%\u001b\u000b•S)Û¼êf(z)Œ\n3T\u000b•\u0019•SÐm¤z −z0\u001b˜?ê.\n?ê\nb0 + b1z−1 + b2z−2 + · · · + bnz−n + · · ·\nw¤C\u00031\nz\u001b\u0014~˜?ê,K§3,\u000b|z| = R\tÂñ(ØR = +∞) …3«\n•|z| ≥ρ > RS˜—Âñ§l\rT?êL««•|z| > RS\u001b˜‡)Û¼\nê.\n•Ä•˜„/ª\u001b?ê\n+∞\nX\nn=−∞\ncn(z −z0)n§§\u001bñÑ5No\u0018Qº"
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u0014˜‘£¹~ê‘¤Ü©µ\n+∞\nX\nn=0\ncn(z −z0)n\u001bÂñŒ»•R2§3|z −z0| <\nR2ž?êÂñ¶3|z −z0| > R2ž?êuÑ.\nK˜‘Ü©µ\n+∞\nX\nn=1\nc−n(z −z0)−n 3|z −z0| > R1ž?êÂñ¶3|z −z0| <\nR1ž?êuÑ.\né?ê\n+∞\nX\nn=−∞\ncn(z −z0)n \u001bñÑ5§·‚5½µ\n+∞\nX\nn=−∞\ncn(z −z0)n Âñ\b…=\b\n+∞\nX\nn=0\ncn(z −z0)nÚ\n+∞\nX\nn=1\nc−n(z −z0)−n þÂñ.\nu´§r\n+∞\nX\nn=−∞\ncn(z −z0)n wŠ\n+∞\nX\nn=0\ncn(z −z0)n†\n+∞\nX\nn=1\nc−n(z −z0)−n\u001bÚ."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n´•§\bR1 > R2ž§\n+∞\nX\nn=0\ncn(z −z0)n†\n+∞\nX\nn=1\nc−n(z −z0)−n vkú\u0001‰Œ§\n\u0019\n+∞\nX\nn=−∞\ncn(z −z0)n uÑ. \bR1 < R2ž§\n+∞\nX\nn=0\ncn(z −z0)n†\n+∞\nX\nn=1\nc−n(z −z0)−n\n\u001bú\u0001‰Œ´\u000b‚•R1 < |z −z0| < R2§\u0019\n+∞\nX\nn=−∞\ncn(z −z0)n\n3\u000b‚•R1 < |z −z0| < R2SÂñ§3d\u000b‚•R1 < |z −z0| < R2\tu\nÑ. 3\u000b‚•\u001b>.þ|z −z0| = R1Ú|z −z0| = R2þŒUk\n:Âñ§k\n\n:uÑ."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n54.5 1) ŒUR1 = 0½R2 = +∞.\n2) ˜?ê3Âñ\u000bSäk\u001bNõ5Ÿ§?ê\n+∞\nX\nn=−∞\ncn(z −z0)n 3Âñ\u001b\u000b\n‚•S•Ó\u0018äk. ~X?ê\n+∞\nX\nn=−∞\ncn(z −z0)n 3Âñ\u001b\u000b‚•SÙÚ¼ê\n´)Û\u001b§…Œ±Å‘¦ÈÚÅ‘¦\u0013.\nu´§\u0017)˜‡‡¯K/3\u000b‚•S)Û\u001b¼ê´ÄUÐm¤˜‡?\nêº0\n~X§¼êf(z) =\n1\nz(1 −z)3z = 0Úz = 1Ø)Û§\u00023ØÓ\u000b‚•0 <\n|z| < 1§1 < |z| < +∞§0 < |z −1| < 1Ú1 < |z −1| < ∞Ñ´)Û\u001b."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\b0 < |z| < 1ž§\nf(z) =\n1\nz(1 −z) = 1\nz +\n1\n1 −z = 1\nz + 1 + z + z2 + · · · + zn + · · · .\n\b1 < |z| < +∞ž§\nf(z) =\n1\nz(1 −z) =\n1\n−z2(1 −1\nz) = −1\nz2\nh\n1 + 1\nz + 1\nz2 + · · · + 1\nzn + · · ·\ni\n.\n\b0 < |z −1| < 1ž§\nf(z) =\n1\nz(1 −z) =\n1\n1 −z + 1\nz =\n1\n1 −z +\n1\n1 −(1 −z)\n=\n1\n1 −z + 1 + (1 −z) + (1 −z)2 + · · · + (1 −z)n + · · · .\n\b1 < |z −1| < +∞ž§\nf(z) =\n1\nz(1 −z) =\n−1\nz −1 ·\n1\nz −1 + 1 =\n−1\n(z −1)2 ·\n1\n1 +\n1\nz−1\n=\n−1\n(z −1)2\nh\n1 + −1\nz −1 +\n\u0010 −1\nz −1\n\u00112\n+ · · · +\n\u0010 −1\nz −1\n\u0011n\n+ · · ·\ni\n."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.15 \u0017f(z)3\u000b‚•R1 < |z −z0| < R2S??)Û§K\nf(z) =\n+∞\nX\nn=−∞\ncn(z −z0)n,\nÙ¥cn = 1\n2πi\nI\nγ\nf(ξ)\n(ξ −z0)n+1dξ§n ∈Z§γ•\u000b‚•S7z0\u001b?Û˜^\u0014•\n{ü4-‚.\ny²µ 7Lyf(z) = f1(z) + f2(z)§Ù¥f1(z)3|z −z0| < R2S)\nÛ§f2(z)3|z −z0| > R1S)Û(Ø∞:).\n-f1(z) = 1\n2πi\nI\n|ξ−z0|=r1\nf(ξ)\nξ −zdξ§Ù¥|z −z0| < r1 < R2.\n2-f2(z) = −1\n2πi\nI\n|ξ−z0|=r2\nf(ξ)\nξ −zdξ§Ù¥|z −z0| > r2 > R1."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nw,§f1(z)Úf2(z)©O†rj(j = 1, 2)\u001b½ÂÃ'§¤±f1(z)Úf2(z)Ž\n˜(½§©O´|z −z0| < R2Ú|z −z0| > R1S\u001b)Û¼ê.\n?˜\nÚ§dCauchyÈ©úª•µf(z) = f1(z) + f2(z). qf1(z)\u001bTaylorÐm\nª•f1(z) =\n+∞\nX\nn=0\ncn(z −z0)n§Ù¥cn =\n1\n2πi\nI\n|ξ−z0|=r1\nf(ξ)\n(ξ −z0)n+1dξ. ŠC\n†ξ = z0 + 1\nξ′§z = z0 + 1\nz′ r|ξ −z0| = r2C¤|ξ′| = 1\nr2\n(‘K½•)§¤±\nf2(z) = f2(z0 + 1\nz′) = 1\n2πi\nI\n|ξ′|= 1\nr2\nz′\nξ′\nf(z0 + 1\nξ′)\nξ′ −z′\ndξ′ =\n+∞\nX\nn=1\nBn(z′)n,\nÙ¥\nBn = 1\n2πi\nI\n|ξ′|= 1\nr2\nf(z0 + 1\nξ′)\n(ξ′)n+1 dξ′ = 1\n2πi\nI\n|ξ−z0|=r2\nf(ξ)(ξ −z0)n−1dξ.\nÏd§f(z) =\n+∞\nX\nn=−∞\ncn(z −z0)n§Ù¥cn = 1\n2πi\nI\n|ξ−z0|=r\nf(ξ)\n(ξ −z0)n+1dξ§n ∈\nZ§r ∈(R1, R2)†È©ŠÃ'.\n□"
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â4.4 ½n4.15¥Lˆª\nf(z) =\n+∞\nX\nn=0\ncn(z −z0)n +\n+∞\nX\nn=1\nc−n(z −z0)−n =\n+∞\nX\nn=−∞\ncn(z −z0)n\n¡•¼êf(z)3\u000b‚•R1 < |z −z0| < R2S\u001bLaurentÐmª(Laurent\nexpansion)§?ê\n+∞\nX\nn=−∞\ncn(z −z0)n\n¡•f(z)3\u000b‚•R1 < |z −z0| < R2S\u001bLaurent?ê(Laurent series)§Ù\n¥\u001b\u0014\u0012g˜Ü©ÚK\u0012g˜Ü©©O¡•Laurent?ê\u001b)ÛÜ©ÚÌ\n‡Ü©.\n˜‡3,˜\u000b‚•S)Û\u001b¼êf(z)Ðm•¹k\u0014!Kg˜‘\u001b?ê´\nŽ˜\u001b§ù‡?êÒ´f(z)\u001bLaurent?ê."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n54.6 1) ˜‡¼êŒU3A‡\u000b‚•S)Û§3ØÓ\u001b\u000b‚•S\u001bLaurent\nÐmª´ØÓ\u001b.\n2) ¼êf(z)3±z0•¥%\u001b\u000b‚•\u001bLaurent?ê¥¦+¹kz −z0\u001bKg\n˜…z0´ù\n‘\u001bÛ:§\u0002z0ŒU´f(z)\u001bÛ:§•ŒUØ´f(z)\u001bÛ:.\n~X§3\u000b‚•1 < |z| < 3S¼êf(z) =\n1\n(z −1)(z + 3)\u001bLaurentÐmª\nf(z) =\n1\n(z −1)(z + 3) = 1\n4\nh\n1\nz −1 −\n1\nz + 3\ni\n= 1\n4z ·\n1\n1 −1\nz\n−1\n12 ·\n1\n1 + z\n3\n= 1\n4z\n∞\nX\nk=0\n1\nzk −1\n12\n∞\nX\nk=0\n(−z)k\n3k\n,\n¥¹kz\u001bK˜g‘§\u0002z0 = 0Ø´f(z)\u001bÛ:.\nqX§3\u000b‚•0 < |z| < +∞S¼êf(z) = z2e\n1\nz\u001bLaurentÐmª\nf(z) = z2e\n1\nz = z2\n∞\nX\nk=0\n1\nk!zk =\n∞\nX\nk=0\n1\nk!zk−2\n¥¹kz\u001bK˜g‘§\u0002z0 = 0´f(z)\u001bÛ:."
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\né\u000b‚«•þ\u001b)Û¼êÐm¤Laurent?ê§•kÓ\u0018k†\u001a{Úm\u001a\n{ü«.\n~4.13 ò¼êf(z) =\n1\n1 + z2©O3\u000b‚«•0 < |z −i| < 2Ú2 < |z −i| <\n+∞SÐmLaurent?ê.\n)µ 1)30 < |z −i| < 2S\nf(z) =\n1\n(z + i)(z −i) =\n1\n(z −i)2i · [1 + z−i\n2i ] =\n1\n(z −i)2i\n∞\nX\nk=0\n[−z −i\n2i ]k\n=\n1\n(z −i)2i\n∞\nX\nk=0\n[iz −i\n2\n]k =\n∞\nX\nk=0\nik−1(z −i)k−1\n2k+1\n.\n2) 32 < |z −i| < +∞S\nf(z) =\n1\n(z + i)(z −i) =\n1\n(z −i)2 · [1 +\n2i\nz−i] =\n1\n(z −i)2\n∞\nX\nk=0\n(−2i\nz −i)k\n=\n∞\nX\nk=0\n(−2i)k\n(z −i)k+2.\n□"
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.14 ò¼êf(z) =\nz\nz2 + 2z −10©O3\u000b‚«•0 < |z −2| < 7Ú7 <\n|z + 5| < +∞SÐmLaurent?ê.\n)µ ¼êf(z) =\nz\nz2 + 3z −10 =\nz\n(z + 5)(z −2) = 1\n7(\n2\nz −2 +\n5\nz + 5).\n1)30 < |z −2| < 7S§Ï•\n1\nz + 5 =\n1\n(z −2) + 7 = 1\n7 ·\n1\n1 + z−2\n7\n= 1\n7\n∞\nX\nk=0\n(−z −2\n7\n)k,\n¤±\nf(z) = 2\n7\n1\nz −2 + 5\n7\n1\nz + 5 = 2\n7\n1\nz −2 + 5\n72\n∞\nX\nk=0\n(−z −2\n7\n)k\n= 2\n7\n1\nz −2 + 5\n∞\nX\nk=0\n(−1)k\n7k+2 (z −2)k."
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) 37 < |z + 5| < +∞S§Ï•\n1\nz −2 =\n1\n(z + 5) −7 =\n1\nz + 5 ·\n1\n1 −\n7\nz+5\n=\n1\nz + 5\n∞\nX\nk=0\n(\n7\nz + 5)k,\n¤±\nf(z) = 2\n7 ·\n1\nz + 5\n∞\nX\nk=0\n(\n7\nz + 5)k + 5\n7\n1\nz + 5\n=\n∞\nX\nk=0\n2 · 7k−1\n(z + 5)k+1 + 5\n7\n1\nz + 5.\n□"
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.15 ò¼êf(z) =\n1\nz2(z −2)©O3\u000b‚«•0 < |z −1| < 1Ú3 <\n|z + 1| < +∞SÐ¤Laurent?ê.\n)µ ¼êf(z) =\n1\nz2(z −2) =\n1\n4(z −2) −1\n4z −1\n2z2.\n1)30 < |z −1| < 1S§Ï•\n1\nz −2 =\n1\n(z −1) −1 = −\n1\n1 −(z −1) = −\n∞\nX\nk=0\n(z −1)k,\n1\nz =\n1\n1 + (z −1) =\n∞\nX\nk=0\n[−(z −1)]k =\n∞\nX\nk=0\n(−1)k(z −1)k,\n1\nz2 = −(1\nz)′ = −\n\u0010 ∞\nX\nk=0\n(−1)k(z −1)k\u0011′\n=\n∞\nX\nk=0\n(−1)k−1k(z −1)k−1\n=\n∞\nX\nn=0\n(−1)n(n + 1)(z −1)n,\n¤±§\nf(z) = 1\n4 ·\n1\nz −2 −1\n4 · 1\nz −1\n2 · 1\nz2\n= −1\n4\n∞\nX\nn=0\n(z −1)n −1\n4\n∞\nX\nn=0\n(−1)n(z −1)n −1\n2\n∞\nX\nn=0\n(−1)n(n + 1)(z −1)n\n=\n∞\nX\nn=0\n(−1)n+1(2n + 3) −1\n4\n(z −1)n."
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) 33 < |z + 1| < +∞S§Ï•\n1\nz −2 =\n1\n(z + 1) −3 =\n1\nz + 1 ·\n1\n1 −\n3\nz+1\n=\n1\nz + 1\n∞\nX\nk=0\n(\n3\nz + 1)k,\n1\nz =\n1\n(z + 1) −1 =\n1\nz + 1 ·\n1\n1 −\n1\nz+1\n=\n1\nz + 1\n∞\nX\nk=0\n(\n1\nz + 1)k,\n1\nz2 = −(1\nz)′ = −\n\u0010 ∞\nX\nk=0\n(z + 1)−k−1\u0011′\n=\n∞\nX\nk=0\n(k + 1)(z + 1)−k−2,\n¤±\nf(z) = 1\n4 ·\n1\nz −2 −1\n4 · 1\nz −1\n2 · 1\nz2\n= 1\n4\n∞\nX\nn=0\n3n\n(z + 1)n+1 −1\n4\n∞\nX\nn=0\n1\n(z + 1)n+1 −1\n2\n∞\nX\nn=0\nn + 1\n(z + 1)n+2\n=\n∞\nX\nn=0\n3n −1\n4\n1\n(z + 1)n+1 −1\n2\n∞\nX\nn=0\nn + 1\n(z + 1)n+2.\n□"
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\n?ê\u001bA^\n2.1.\n\u0011áÛ:\u001b©a\ne¡·‚5wLaurent?êé\u0011áÛ:\u001bA^. r˜‡¼ê3‚7§\u001b\u0011á\nÛ:\u001b\u000b‚•SÐm¤Laurent?ê§ŠâK˜g‘\u001b‡ê§Œ±é\u0011á\nÛ:?1©a.\n½Â4.5 e¼êf(z)3z0?Ø)Û§\u00023z0\u001b,˜‡\u0016%\u0019•0 < |z −z0| <\nδS??)Û§K¡z0•f(z)\u001b\u0011áÛ:(isolated singularity).\n~X§¼ê1\nzÚe\n1\nzÑ±z0 = 0•\u0011áÛ:.\n54.7 ?¿˜‡¼ê\u001bÛ:™7Ñ´\u0011á\u001b. ~X¼êf(z) =\n1\nsin 1\nz\n\u001bÛ:\n•z0 = 0Úzn = 1\nnπ (n ∈Z). \u0002´z0 = lim\nn→+∞znØ´\u0011áÛ:."
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n|^LaurentÐm½nŒ•§f(z)3\u0011áÛ:z0\u001b\u0016%\u0019•SŒ±Ðm\n¤Laurent?ê§l\r§ŠâÐmª\u001bØÓœ¹Œ±ò\u0011áÛ:?1©a:\n½Â4.6 e3Laurent?ê¥Ø¹z −z0\u001bK˜‘§=\nf(z) = c0 + c1(z −z0) + · · · + cn(z −z0)n + · · · ,\n0 < |z −z0| < δ\nK¡z0•f(z)\u001bŒ\u0016Û:(removable singularity).\n˜?ê\n∞\nX\nn=0\ncn(z −z0)n \u001bÚ¼êF(z) =\nn f(z), \b z̸ = z0 ž,\nc0,\n\b z = z0 ž. \u0002\nc0 = F(z0) = lim\nz→z0 F(z) = lim\nz→z0 f(z),\n¤±ØØf(z)3z0 ´Äk½Â§•‡Ö¿(½UC)½Â§-f(z0) = c0§\nK3|z −z0| < δSf(z) =\n∞\nX\nn=0\ncn(z −z0)n. l\r§f(z)3z0?)Û. ¤\n±§z0¡•Œ\u0016Û:.\n~X§z = 0´sin z\nz\n\u001bŒ\u0016Û:§…lim\nz→0\nsin z\nz\n= 1."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â4.7 e3Laurent?ê¥•km‡z −z0\u001bK˜‘(m ≥1)§…Ù¥'\nu\n1\nz −z0\n\u001b•p˜•(z −z0)−m§=\nf(z) = c−m(z −z0)−m + c−m+1(z −z0)−m+1 + · · · + c0\n+c1(z −z0) + · · · + cn(z −z0)n + · · · ,\n0 < |z −z0| < δ,\nÙ¥c−m̸ = 0§K¡z0•f(z)\u001bm?4: (pole of order m). \bm = 1ž§•\n¡ü4:(simple pole).\nw,§ lim\nz→z0 |f(z)| = +∞½ lim\nz→z0 f(z) = ∞.\nu´§f(z) =\ng(z)\n(z −z0)m§Ù¥\ng(z) = c−m + c−m+1(z −z0) + · · · + cn(z −z0)n+m + · · ·\n3|z −z0| < δS)Û…g(z0)̸ = 0. ‡ƒ§ekf(z) =\ng(z)\n(z −z0)m …g(z0)̸ =\n0§Kz0´f(z)\u001bm?4:."
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~X§z = 0•¼ê1\nzÚ 1\nsin z\u001bü4:.\nz\n=\n±i• ¼ ê\nz −2\n(z −1)2(z2 + 1)\u001b ü 4 : § \rz\n=\n1 • ¼\nê\nz −2\n(z −1)2(z2 + 1)\u001b\u0013?4:.\n54.8 ef(z)´½Â3Ø\u0016˜‡d4:\b¤\u001blÑ:8S\u001bm8Uþ\u001b)\nÛ¼ê§K¡f•Uþ\u001bæX¼ê (meromorphic function). Ïd§æX¼\nêŒL¤ü‡\u001cX¼ê\u001bû.\n~X\n1\nP(z)§Ù¥P(z)•,˜‡õ‘ª."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â4.8 e3Laurent?ê¥¹kÃ¡õ‡z −z0\u001bK˜‘§=\nf(z) =\n+∞\nX\nn=−∞\ncn(z −z0)n,\n0 < |z −z0| < δ\nK¡z0•f(z)\u001b\u001d5Û:(essential singularity).\n~X§z = 0•¼êe\n1\nz\u001b\u001d5Û:.\n*54.9 (Casorati-Weierstrass½n) ez0•f(z)\u001b\u001d5Û:§Ké?‰½\n\u001bA ∈C§oŒé\u0014Eê\u000f{zn}∞\nn=1¦\u001a lim\nn→∞zn = z0Ú lim\nn→∞f(zn) = A.\n*y²µ ¯¢þ§·‚Œ±y²f(D) = C. =é?¿‰½\u001bA ∈CÚ?¿\n\u001bε > 0§?¿÷v0 < δ < R\u001b\u0014êδ§•3÷v|z −z0| < δ\u001bz ∈D¦\n\u001a|f(z) −A| < ε¤á.\n(‡y{) b\u0017ù‡(ØØ¤á§K•3α ∈CÚ\u0014êM > 0¦\u001aµ\né?¿\u001bz ∈DÑk|f(z) −α| > M¤á. Ïd§ lim\nz→z0\n|f(z) −α|\n|z −z0|\n= ∞.\n•Ä¼êg(z) =\n1\nf(z) −α§Kg(z)3Dþ)Û§…g(z)3Dþk.. Ï\nd§z0´g(z) \u001bŒ\u0016Û:. Ö¿½ÂŒ¦\u001ag(z)3Dþ)Û. Ïd§ 1\ng(z)\n–õk˜‡4:z0§=¿›Xf(z) −α–õk˜‡4:z0. ù†b\u0017\n/z0•f(z)\u001b\u001d5Û:0gñ§¤±b\u0017Ø¤á.\n□"
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ndþ¡\u001b(J§o(Œ\u001aµ\n½n4.16 ez0•f(z)\u001bŒ\u0016Û:§K lim\nz→z0 f(z)•3…k•. ez0•f(z)\u001b4\n:§K\nlim\nz→z0 f(z) = ∞.\nez0•f(z)\u001b\u001d5Û:§K lim\nz→z0 f(z)Ø•3…Ø•∞.\n54.10 •Œ|^½n4.16r\u0011áÛ:?1©a."
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.16 ¼êf(z) = cot πz\n2z −33|z −i| = 2Skõ\b‡Û:º\n)µ ¼êf(z)3|z −i| = 2Sk4‡Û:§©O•3\n2, ±1Ú0.\n□\n½Â4.9 Øð•\"\u001b)Û¼ê\nf(z) = (z −z0)mϕ(z),\nÙ¥ϕ(z)3z = z0?)Û…ϕ(z0)̸ = 0§m ∈N§K¡z0•f(z)\u001bm?\"\n:(zero of order m).\n~X§¼êf(z) = z(z −1)3k˜?\":z = 0Ún?\":z = 1."
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.17 ef(z)3z0)Û§Kz0•f(z)\u001bm?\":\u001b¿‡^‡´f (n)(z0) =\n0 (n = 0, 1, · · · , m −1)§\u0002f (m)(z0)̸ = 0.\ny²'\u0016N´§3‰ÖögC\u0016\by.\n½n4.18 ˜‡Øð•\"\u001b)Û¼ê\u001b\":´\u0011á\u001b.\ny²µ \u0017f(z) = (z −z0)ϕ(z)§ϕ(z)3z = z0 )Û…ϕ(z0)̸ = 0§u\n´ϕ(z)3z = z0 ëY§=é‰½\u001bε = |ϕ(z0)|\n2\n> 0§•3δ > 0§¦\n\u001a\b|z −z0| < δž§k|ϕ(z) −ϕ(z0)| < ε = |ϕ(z0)|\n2\n. l\r§|ϕ(z)| >\n|ϕ(z0)|\n2\n=ϕ(z)3z = z0\u001b\u0019•SØ•\".\u0019f(z)3z = z0\u001b\u0016%\u0019•SØ•\n\"§•kf(z0) = 0.\n□"
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne¡·‚‰Ñ\":†4:\u001b'X§§´\u0007ä4:\u0016•{B\u001b˜«•{.\n½n4.19\n1) ez0•f(z)\u001b˜‡m?\":§Kz0• 1\nf(z) \u001b˜‡m?4:.\n2) ez0•f(z)\u001b˜‡m?4:§Kz0• 1\nf(z) \u001b˜‡Œ\u0016Û:. ?˜Ú§e\nÖ¿½Â\n1\nf(z0) = 0§Kz0• 1\nf(z)\u001b˜‡m?\":.\ny ² µ 1) ez0•f(z)\u001b ˜ ‡m? \" : § Kf(z) = (z −z0)mϕ(z)§ Ù\n¥ϕ(z)3z0?)Û…ϕ(z0)̸ = 0. u´§ 1\nf(z) =\ng(z)\n(z −z0)m§Ù¥g(z) =\n1\nϕ(z)3z0?)Û…g(z0)̸ = 0. Ïd§z0• 1\nf(z)\u001b˜‡m?4:."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) ez0•f(z)\u001b˜‡m?4:§Kf(z) =\ng(z)\n(z −z0)m§Ù¥g(z)3z0?)\nÛ…g(z0)̸ = 0. u´§ 1\nf(z) =\n1\ng(z)\n(z−z0)m\n3z0?Ã½Â§\u0002´ lim\nz→z0\n1\nf(z) =\nlim\nz→z0\n(z −z0)m\ng(z)\n= 0§¤±z0• 1\nf(z) \u001b˜‡Œ\u0016Û:. ?˜Ú§eÖ¿½\nÂ\n1\nf(z0) = 0§Kz0• 1\nf(z) =\nn (z −z0)mϕ(z), \b z̸ = z0 ž,\n0,\n\b z = z0 ž, \u001b˜‡m?\n\":§Ù¥ϕ(z) =\n1\ng(z) 3z0?)Û…ϕ(z0)̸ = 0.\n□"
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.17 ?Ø¼ê\n1\ncos z\u001bÛ:.\n)µ Ï•é?¿\u001b\u0012êk ∈Z§\ncos(kπ + π\n2) = 0,\n(cos z)′|z=kπ+π\n2 = −sin(kπ + π\n2) = (−1)k+1̸ = 0,\n¤±§z = kπ + π\n2´¼êcos z\u001b˜?\":. Ïd§\nz = kπ + π\n2\n´¼ê\n1\ncos z\u001bü4:.\n□"
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n'u¼ê3*¿E²¡þÃ¡\u000f:\u001b5ŸQº\n½Â4.10 e¼êf(z)3z = ∞\u001b\u0016%\u0019•R < |z| < +∞S)Û§K\n¡∞•f(z)\u001b\u0011áÛ:.\nŠC†\nt = 1\nz,\n§rz²¡þ\u001bÃ¡\u000f:z = ∞C¤\nt²¡þ\u001b\u0006:t = 0§r3\u0016%\u0019\n•R < |z| < +∞S¼êf(z)\u001b5ŸïÄ=z•3\u0016%\u0019•0 < |t| < 1\nRS\né¼ê\nϕ(t) = f(1\nt) = f(z)\n\u001b5Ÿ?1ïÄ.\n·‚5½µ et = 0©O´ϕ(t)\u001bŒ\u0016Û:!m?4:½\u001d5Û:§K\n¡z = ∞©O´f(z)\u001bŒ\u0016Û:!m?4:½\u001d5Û:."
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n∗e¼êϕ(t)3t = 0´æX\u001b§K¡¼êf(z)3z = ∞´æX\u001b (mero-\nmorphic). ¼êϕ(t)3t = 0?\u001b\u001eê•\u001a¡•¼êf(z)3z = ∞?\u001b\u001e\nê(order).\n~X§3z = ∞?§¼ê1\nz´Œ\u0016Û:¶¼êz´ü4:¶¼êez´\u001d5\nÛ:.\nef(z)3R < |z| < +∞S)Û§Kf(z)3R < |z| < +∞SŒ±Ðm\n¤Laurent?êf(z) =\n+∞\nX\nn=−∞\ncnzn§Ù¥R < |z| < +∞§\bÙ¥i)Ø¹\u0014˜\n‘§ii)•¹kk•õ\u001b\u0014˜‘…zm••p\u0014˜§½öiii)¹kÃ¡õ\u0014˜\n‘ž§K¡z = ∞©O´f(z)\u001bi)Œ\u0016Û:§ii) m?4:§½öiii)\u001d5Û\n:."
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.2.\nSchwarzÚn∗\nÄk50\u000b˜‡Í¶\u001bÚn.\n½n4.20 ( SchwarzÚn) \u0017EC¼êf(z)´ü \u000b\u0003|z| < 1þ\u001b)Û¼\nê§…|f(z)| < 1.ef(0) = 0§K|f(z)| ≤|z|. d\t§e•3˜‡ü \u000b\n\u0003|z| < 1S\u001b:z0̸ = 0¦\u001a|f(z0)| = |z0|§K7•3˜‡\u001c•1\u001bEêα§\n¦\u001a\nf(z) = αz."
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ Ï•f(0) = 0Úf(z)3|z| < 1S)Û§¤±\nf(z) = c1z + c2z2 + · · ·\nl\r§f(z)\nz 3|z| < 1S)Û. |^b\u0017|f(z)| < 1§é÷v|z| = r ∈\n(0, 1)\u001bz§k\n\f\f\ff(z)\nz\n\f\f\f < 1\nr.\n(1)\n2d•Œ\u001c\u0006n•µ÷v|z| ≤r\u001bz§•k(1)¤á.\n-r →1−§K\nk|f(z)| ≤|z|.\n2db\u0017•f(z0)\nz0\n= 1§|^•Œ\u001c\u0006n•µØšf(z)\nz •~Š¼ê§f(z)\nz\nØŒU3|z| < 1SÜ\u0012\u001a•ŒŠ. Ïd§•3˜‡\u001c•1\u001bEêα§¦\n\u001af(z) = αz.\n□\n¯¢þ§SchwarzÚn\u001b^‡Œ±·\b˜°§(Ø•Œ±-#^f ′(0)5\n\u0015."
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.21 \u0017EC¼êf(z)´ü \u000b\u0003|z| < 1\u0014ü \u000b\u0003|z| < 1S\u001b)Û¼\nê§…f(0) = 0.e\nf(z) = c1z + p\u001e‘,\nK|f ′(0)| = |c1| ≤1. d\t§e|c1| = 1§K7f(z) = c1z.\n½Â4.11 é˜‡lm8U\u0014m8V \u001b)Û¼êf§e•3,˜‡)Û¼\nêg : V →U¦\u001a\nf ◦g = IdV ,\ng ◦f = IdU,\nK¡•fÚg)ÛÓ\b(analytic isomorphism).\neU = V §K¡•fÚg )ÛgÓ\b(analytic automorphism)."
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.22 \u0017EC¼êf(z)´ü \u000b\u0003|z| < 1þ\u001b˜‡)ÛgÓ\b§\n…f(α) = 0§Ù¥Eêα ÷v|α| < 1. K•3˜‡¢êϕ¦\u001a\nf(z) = eiϕ z −α\n1 −αz.\ny²µ -g(z) = α −z\n1 −αz§K©ª‚5N\u0013g34\u000b\u0003|z| ≤1þ)Û§\n…g(α) = 0. e|z| = 1§K\n|g(z)| =\n\f\f\f α −z\n1 −αz\n\f\f\f =\n\f\f\f α −z\nz¯z −αz\n\f\f\f =\n\f\f\f α −z\nz(¯z −α)\n\f\f\f = 1\n|z|\n|z −α|\n|z −α| = 1.\ndþ¡½n•µe|z| = 1§K|g(z)| < 1. ?˜Ú§´•g\u001b_N\u0013´§g\n\u001c§…g(z)´ü \u000b\u0003|z| < 1þ\u001b˜‡)ÛgÓ\b.\nu´§h ≜f ◦g−1´|z| ≤1þ\u001bgÓ\b§…h(0) = 0.|^SchwarzÚ\nn•µ|h(z)| ≤|z| (é|z| < 1). qÏ•h\u001b_N\u0013h−1r0N\u0013¤0§¤\n±|z| ≤|h(z)| (é|z| < 1). 2|^SchwarzÚn§kh(z) = eiϕz¤á. l\n\r§½n(Ø•ý.\n□"
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.23 E²¡CþŽ˜\u001b)ÛgÓ\bäkXe/ª\nf(z) = az + b,\nÙ¥aÚbþ•Eê§…a̸ = 0.\n|^Casorati-Weierstrass½nÖöŒ±gCy²§½ök,\u0015\u001bÖöŒ±\nëw[Lang77, pp.159]\u001by²."
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.3.\nMathematica^‡35EC¼ê6¥\u001bA^*\n©OÑ\\/ComplexPlot[z, {z, −2 −3/2 ∗I, 2 + 3/2 ∗I}, PlotLegends−>\nAutomatic]0 Ú /ComplexPlot[1/z, {z, −2 −3/2 ∗I, 2 + 3/2 ∗\nI}, PlotLegends−> Automatic]0§Œ\u001a†eãÚmeã.\ne ã L ² µ Š éComplexPlot[f,{z,zmin,zmax}]L « 3 > \u000e\n•zminÚzmax\u001bEÝ/S±›Arg[f]. ôÚ¼ê3¼êf(z) = z\u001b\"\n:NC_ž\u0002Ì‚XÚ§3¼êf(z) = 1\nz\u001b4:NC^ž\u0002Ì‚XÚ."
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[Exp[1/z], {z, −2 −3/2 ∗I, 2 + 3/2 ∗\nI}, PlotLegends−\n>\nAutomatic]0 Ú /ComplexPlot[Sin[1/z], {z, −2 −\n3/2 ∗I, 2 + 3/2 ∗I}, PlotLegends−> Automatic]0§Œ\u001a†eãÚmeã.\neãL²µôÚ¼ê3¼êf(z) = Exp[1/z]!f(z) = Sin[1/z]\u001b\u001d5Û:\nNCÏ~¬Ã•Ì‚XÚ."
+    },
+    {
+      "page": 37,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 37 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/ComplexPlot[1/Sin[1/z], {z, −2−3/2∗I, 2+3/2∗I}, PlotLegends−>\nAutomatic]0§Œ\u001aeã.\neãL²µôÚ¼ê3¼êf(z) = 1/Sin[1/z]\u001bš\u0011áÛ:z = 0NC\u001b\nXÚ."
+    },
+    {
+      "page": 38,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 38 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[(z∧4 + 1)/z∧2, {z, −2 −2 ∗I, 2 + 2 ∗\nI}, ColorFunction−\n>\n”GlobalAbs”]0 Ú /ComplexPlot[(z∧4\n+\n1)/z∧2, {z, −2−3/2∗I, 2+3/2∗I}, ColorFunction−> ”QuantileAbs”]0§\nŒ\u001a†eãÚmeã.\neãL²µ^ôÚ¼êGlobalAbsâÑ¼êf(z) = z4 + 1\nz2\n\u001b\":(ç)Ú4\n:(x)§\r^ôÚ¼êQuantileAbsŒ±\\\u001dAbs[f]\u0016\u0002Š\u001bÚN§¦\u0016Œ\nŠ\u001bÚN•²\u0000."
+    },
+    {
+      "page": 39,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 39 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[(z∧4 + 1)/z∧2, {z, −2 −3/2 ∗I, 2 +\n3/2 ∗I}, ColorFunction−\n>\n”MaxlAbs”]0 Ú /ComplexPlot[(z∧4 +\n1)/z∧2, {z, −2−3/2∗I, 2+3/2∗I}, ColorFunction−> ”LocalMaxAbs”]0§\nŒ\u001a†eãÚmeã.\neãL²µ^ôÚ¼êMaxAbs¦Abs[f]\u0016ŒŠ\u001bÚN•²\u0000§\r^ôÚ\n¼êLocalMaxAbs ¦Abs[f]ƒé\u0016ŒŠ\u001bÚN•²\u0000."
+    },
+    {
+      "page": 40,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 40 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[(z∧4 + 1)/z∧2, {z, −2 −3/2 ∗I, 2 + 3/2 ∗\nI}, ColorFunction−> ”CyclicReImLogAbs”]0Ú/ComplexPlot[(z∧4 +\n1)/z∧2, {z, −2\n−\n3/2\n∗\nI, 2\n+\n3/2\n∗\nI}, ColorFunction−\n>\n”ShiftedCyclicLogAbs”]0§Œ\u001a†eãÚmeã.\neãL²µ^ôÚ¼êCyclicReImLogAbsŠâRe[f], Im[f]Ì‚\\\u001dÚ\nN§ŠâLog[Abs[f]]Ì‚N\u0000ÚN¶\r^ôÚ¼êShiftedCycliLogAbsŠ\nâLog[Abs[f]]3\":NC)¤˜ß\u001bÚÓ!\u001fŠ‚."
+    },
+    {
+      "page": 41,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 41 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[(z∧2 −1)/(z∧2 + 1), {z, −2 −2 ∗I, 2 + 2 ∗\nI}, PlotLegends−> Automatic, ColorFunction−> ”CyclicLogAbsArg”]0\nÚ/ComplexPlot[(z∧2 −1)/(z∧2 + 1) ∗Exp[1/z], {z, −2 −2 ∗I, 2 + 2 ∗\nI}, PlotLegends−> Automatic]0§Œ\u001a†eãÚmeã.\ne ã L ² µ ^ ô Ú ¼ êCyclicLogAbsArgÏ L Ú N â Ñ ¼ êf(z) =\nz2 −1\nz2 + 1\u001bA\u000eÚã~§\rmeã¦^1»ã”âÑôÚm²\u001b¼êf(z)A\n\u000eÚã~."
+    },
+    {
+      "page": 42,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 42 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[z + Round[Abs[z]], {z, −5 −5 ∗I, 5 + 5 ∗\nI}, PlotPoints−\n>\n50]0 Ú /ComplexPlot[(z∧2 −1)/(z∧2 + 1) ∗\nExp[1/z], {z, −4 −3 ∗I, 4 + 3 ∗I}, PlotPoints−\n>\n50, Mesh−\n>\nAutomatic]0§Œ\u001a†eãÚmeã.\n†eãL²^PlotPoints¦üØ‚•²w§\rmeã¦^Mesh%@\u001f\n‚Abs[f]!Arg[f]•~ê\u001b-‚."
+    },
+    {
+      "page": 43,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 43 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot[(z∧2 −1)/(z∧2 + 1) ∗Exp[1/z], {z, −4 −\n3 ∗I, 4 + 3 ∗I}, Mesh−\n>\nAutomatic, MeshFunctions−\n>\n{Log[Abs[#2]]&, Arg[#2]&}]0\nÚ\n/ComplexPlot[(z\n+\nI)/(1\n+\nz\n−\nz∧2), {z, −2\n−\n2\n∗\nI, 2\n+\n2\n∗\nI}, Mesh−\n>\n{Range[−1, 2, 0.1], Range[−Pi, Pi, Pi/12]}, MeshFunctions−\n>\n{Log10[Abs[#2]]&, Arg[#2]&}, MeshStyle\n>\n{Red, Blue}]0 § Œ \u001a †\neãÚmeã.\n†eãL²^Log ˜Abs[f]\u001b\u001f‚Œ\u0002§\rmeã•½\u001f‚\u001bŠ¿››\n\u0018ª."
+    },
+    {
+      "page": 44,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 44 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/ComplexPlot[(z +I)/(1+z −z∧2), {z, −3−2∗I, 3+2∗I}, Mesh−>\n{Range[−1, 2, 0.1], Range[−Pi, Pi, Pi/12]}, MeshFunctions−\n>\n{Re[#2]&, Im[#2]&}, MeshStyle−> {Black, White}]0§Œ\u001aeã.\neã•½\u001f‚\u001bŠ¿››\u0018ª."
+    },
+    {
+      "page": 45,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 45 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n©OÑ\\/ComplexPlot[z∧4−I, {z, −2−2∗I, 2+2∗I}, ColorFunction−>\n”CyclicLogAbs”]0 Ú /ComplexPlot[z∧4 −I, {z, −2 −2 ∗I, 2 + 2 ∗\nI}, Mesh−\n>\n{Range[0, 5], Range[−Pi, Pi, Pi/4]}, MeshFunctions−\n>\n{Log[Abs[#2]]&, Arg[#2]&}, PlotPoints−> 75]0§Œ\u001a†eãÚme\nã.\n† e ã L ² Ï ~ ^CyclicLogAbsâ Ñ Ñ y \u001b Q :(3 ¼ ê \u001b Q :z0N\nC§f ′(z0) = 0§f(z0)̸ = 0)§\rmeã^\u001f‚âÑw«Q:."
+    },
+    {
+      "page": 46,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 46 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÑ\\/ComplexPlot[((z + I)∧3 ∗(z∧2 + 1) ∗Exp[2/z])/((z −1)∧4 ∗(z +\n1)∧2), {z, −2 −2 ∗I, 2 + 2 ∗I}, ColorFunction−> None]0§Œ\u001aeã.\neãw«¼ê\u001bõ‡A\u000e§3z = −i?ko?\":§3z = i?kü\"\n:§3z = 0?k\u001d5Û:§3z = 1?ko?4:§3z = −1?k\u0013?4\n:."
+    },
+    {
+      "page": 47,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 47 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n©OÑ\\/ComplexPlot3D[(z∧2 −1)/(z∧2 + 1), {z, −2 −3/2 ∗I, 2 + 3/2 ∗\nI}]0Ú/ComplexPlot3D[(z∧2 −1)/(z∧2 + 1), {z, −2 −3/2 ∗I, 2 + 3/2 ∗\nI}, PlotLegends−> Automatic]0§Œ\u001a†eãÚmeã.\nComplexPlot3D[f, {z, zmin, zmax}]±›Abs[f]\u001bn‘ã/§éArg[f]¦\n^Ì‚ôÚ¼ê5I£A\u000e:\"XôÚ¼ê3\":!4:!\u001d5\nÛ:±Œ©O´_ž\u0002!^ž\u0002!Ã¡õgÌ‚l−π\u0014π?1XÚ.\nColorFunction−> {cfunc, sfunc}¥\u001bcfunc)¤Ä:ôÚ§sfuncN\u0012ô\nÚ±âÑw«A\u000e. eãÌ‡âÑ\":3±1!4:3±i."
+    },
+    {
+      "page": 48,
+      "heading": "工程数学课件 4b 第四章 级数·Laurent级数与级数的应用",
+      "text": "Laurent?ê\n?ê\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 48 • \u0001 48 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n© O Ñ \\ /ComplexPlot3D[(z∧2 + 1)/(z∧2 −1) ∗Sin[1/z], {z, 2}]0 Ú\n/ComplexPlot3D[(z∧2 + 1)/(z∧2 −1) ∗Sin[1/z], {z, −2 −2 ∗I, 2 + 2 ∗\nI}, ColorFunction−> ”CyclicLogAbsArg”]0§Œ\u001a†eãÚmeã.\neã^1»ã”±¼\u0012ôÚm²\u001bã”§AO´meã^ÚN•âÑ¼\nê\u001bA\u000e."
+    }
+  ]
+}

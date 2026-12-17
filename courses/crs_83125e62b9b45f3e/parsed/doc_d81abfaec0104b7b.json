@@ -1,0 +1,110 @@
+{
+  "document_id": "doc_d81abfaec0104b7b",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c11\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1nÙ"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1nÙ\nEÈ©\n\n1˜! EC¼ê\u001bÈ©\n\n1\u0013! CauchyÈ©úªÚp\u001e\u0013êúª\n\n1n! È©\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nCauchyÈ©úªÚp\u001e\u0013êúª\n½n3.9 (CauchyÈ©úª)\ne¼êf(z)3«•DS??)Û§γ•DS\u001b?Û˜^\u0014•{ü4-‚§\n§\u001bSÜ\u0011\u001c¹uD§z0•γS\u001b?˜:§K\nf(z0) = 1\n2πi\nI\nγ\nf(z)\nz −z0\ndz."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µÏ•¼êf(z)3«•DS??)Û§¤±f(z)3z0ëY§=é?¿\n‰½\u001bε > 0§•3δ = δ(ε) > 0 ¦\u001a\b|z−z0| < δž§Ñk|f(z)−f(z0)| <\nε¤á. Ø”Š˜‡\u0002\u000b±Γ : |z −z0| = R§¦\u001aR < δ…\u000b±Γ\u001cÜÑ•¹\n3γ\u001bSÜ. u´§d4´C/½n•\nI\nγ\nf(z)\nz −z0\ndz =\nI\nΓ\nf(z)\nz −z0\ndz =\nI\nΓ\nf(z0)\nz −z0\ndz +\nI\nΓ\nf(z) −f(z0)\nz −z0\ndz\n= 2πif(z0) +\nI\nΓ\nf(z) −f(z0)\nz −z0\ndz."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nqÏ•\n\f\f\f\nI\nΓ\nf(z) −f(z0)\nz −z0\ndz\n\f\f\f ≤\nI\nΓ\n|f(z) −f(z0)|\n|z −z0|\n|dz| ≤ε\nR\nI\nΓ\nds = 2πε\nÚε > 0\u001b?¿5§¤±§k\nI\nΓ\nf(z) −f(z0)\nz −z0\ndz = 0.\nl\r§CauchyÈ©úª¤á. □"
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n53.4 1) e ¼ êf(z)3 { ü 4 - ‚γ¤ Œ ¤ \u001b « • S 9γþ ) Û §\nKCauchyÈ©úªE¤á.\n2) CauchyÈ©úªr˜‡¼ê3γSÜ?˜:\u001bŠ^§3>.þ\u001bŠ5L\n«§=f(z)3«•>.þ\u001bŠ˜\u0000(½§K§3«•SÜ?˜:\u001bŠ•\n(½\n.\n3) CauchyÈ©úªØ\u0002Jø\nOŽ,\nEC¼ê÷4´È©\u001b˜«•\n{§\r…‰Ñ\n)Û¼ê\u001b˜‡È©Lˆª§l\r´ïÄ)Û¼ê\u001bk\nåóäƒ˜.\n4)eΓ´\u000b±|z −z0| = R§=z = z0 + Reiθ§Ù¥θ ∈[0, 2π)§KCauchyÈ\n©úªC•\nf(z0) = 1\n2π\nZ 2π\n0\nf(z0 + Reiθ)dθ,\n=˜‡)Û¼êf(z)3\u000b%?\u001bŠf(z0)\u001fu§3\u000b±þ\u001b²þŠ."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.9 \u0017γ : x2 + y2 −2x = 0(\u0012\u0014•)§¦\nI\nγ\nsin(π\n4z)\nz2 −1 dz.\n)µÏ•È©´»γ : |z −1| = 1§¤±dCauchyÈ©úª•\nI\nγ\nsin(π\n4z)\nz2 −1 dz =\nI\n|z−1|=1\nsin(π\n4z)\n(z + 1)(z −1)dz\n=\nI\n|z−1|=1\nsin(π\n4z)\nz+1\nz −1 dz\n= 2πi\nhsin(π\n4z)\nz + 1\ni\f\f\f\nz=1\n= πi sin π\n4 =\n√\n2\n2 πi.\n□"
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n3.10 (p\u001e\u0013êúª) \u0017f(z)´«•DS\u001b)Û¼ê§z0•DS\u001b?˜\n:§γ•DSŒ7z0\u001b?Û˜^\u0014•{ü4-‚§Kk\nf (n)(z0) = n!\n2πi\nI\nγ\nf(z)\n(z −z0)n+1dz,\nn = 1, 2, · · ·\n)Û¼êf(z)\u001b\u0013¼êf ′(z)E´)Û¼ê.\ny²µé?¿z0 ∈D§kyn = 1œ/f ′(z0) = 1\n2πi\nI\nγ\nf(z)\n(z −z0)2dz.\nÄk5¿\u0014\u0012·\b\u0002\u001b|△z|§|^CauchyÈ©úªk\nf(z0 + △z) −f(z0)\n△z\n=\n1\n2πi△z\nh I\nγ\nf(z)\nz −z0 −△zdz −\nI\nγ\nf(z)\nz −z0\ndz\ni\n= 1\n2πi\nI\nγ\nf(z)\n(z −z0)(z −z0 −△z)dz\n= 1\n2πi\nI\nγ\nf(z)\n(z −z0)2dz + 1\n2πi\nI\nγ\n△zf(z)\n(z −z0)2(z −z0 −△z)dz\n≜1\n2πi\nI\nγ\nf(z)\n(z −z0)2dz + I,"
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nÙ¥I = 1\n2πi\nI\nγ\n△zf(z)\n(z −z0)2(z −z0 −△z)dz.\nÏ•f(z)3γþëY§¤±f(z)3γþk.§=•3\u0014¢êM > 0¦\u001aé\n?¿\u001bz ∈γ§Ñk|f(z)| ≤M. \u0017d•lz0\u0014-‚γþˆ:\u001b•áål§\n=d = dist(z0, γ)§¿\u0012|△z|·\b\u0002¦\u001a|△z| < d\n2§Ké?¿\u001bz ∈γ§Ñ\nk|z −z0| ≥dÚ|z −z0 −△z| ≥|z −z0| −|△z| > d\n2.l\r§k\n1\n|z −z0| ≤\n1\ndÚ\n1\n|z −z0 −△z| ≤2\nd. u´§\n|I| =\n\f\f\f 1\n2πi\nI\nγ\n△zf(z)\n(z −z0)2(z −z0 −△z)dz\n\f\f\f ≤1\n2π\nI\nγ\n|△z| · |f(z)|\n|z −z0|2|z −z0 −△z||dz|\n< 1\n2π|△z|M · 1\nd2 · 2\nd\nI\nγ\nds = |△z| · ML\nπd3 ,\nÙ¥L•γ\u001b•Ý. u´§ lim\n△z→0 I = 0. ¤±§d\u0013ê½Â•\nf ′(z0) = lim\n△z→0\nf(z0 + △z) −f(z0)\n△z\n= 1\n2πi\nI\nγ\nf(z)\n(z −z0)2dz.\n=én = 1¤á."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n|^n = 1ž\u001búª9þã•{§aq/Œ¦4•\nlim\n△z→0\nf ′(z0 + △z) −f ′(z0)\n△z\n= f ′′(z0) = 2!\n2πi\nI\nγ\nf(z)\n(z −z0)3dz.\n¤±§˜‡)Û¼ê\u001b\u0013êE´)Û¼ê.\n•gaí§^êÆ8B{=Œy²(Ø.\n□\n53.5 1) f ′(z0)ŒdCauchyÈ©úª\u001bmà3È©Òeéz0¦\u0013\r\u001a.\n2) p\u001e\u0013êúª\u001bŠ^Ø3uÏLÈ©5¦\u0013§\r3uÏL¦\u00135¦È\n©."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.10 ¦\nI\n|z|=3\n2\ncos πz\n(z −1)5dz\u001bŠ.\n)µ dp\u001e\u0013êúª•µ\nI\n|z|=3\n2\ncos πz\n(z −1)5dz =\n2πi\n(5 −1)!(cos πz)(4)\f\f\f\nz=1 = −π5i\n12 .\n□\n~3.11 ¼êf(z)3|z −a| < RS)Û§y²µé?˜r (0 < r < R) Ñk\nf ′(a) = 1\nπr\nZ 2π\n0\nRe\nh\nf(a + reiθ)\ni\ne−iθdθ."
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.11\u001by²µŠâp\u001e\u0013êúªÚCauchy-Goursat½n§|^b\u0017•\nf ′(a) = 1\n2πi\nI\n|z−a|=r\nf(z)\n(z −a)2dz,\nI\n|z−a|=r\nf(z)dz = 0.\n“\\\u000b±|z −a| = r\u001bëê•§z = a + reiθ§Ù¥θ ∈[0, 2π]§K\u001a\nf ′(a) = 1\n2πi\nZ 2π\n0\nf(a + reiθ)\n(reiθ)2\nreiθidθ =\n1\n2πr\nZ 2π\n0\nf(a + reiθ)e−iθdθ,\nZ 2π\n0\nf(a + reiθ)eiθdθ = 0.\né1\u0013‡\u001fªü>\u0012\u0001Ý§k\nZ 2π\n0\nf(a + reiθ)e−iθdθ = 0. ,\u0000§rüªƒ\n\\\u001a\nf ′(a) =\n1\n2πr\nZ 2π\n0\nf(a + reiθ)e−iθdθ +\n1\n2πr\nZ 2π\n0\nf(a + reiθ)e−iθdθ\n= 1\nπr\nZ 2π\n0\nf(a + reiθ) + f(a + reiθ)\n2\ne−iθdθ\n= 1\nπr\nZ 2π\n0\nRe\nh\nf(a + reiθ)\ni\ne−iθdθ.\n□"
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.12 \u0017¼êf(z)3|z| < RS)Û§Ù¥R > 1§…f(0) = 1§f ′(0) =\n2§OŽ\nI\n|z|=1\n(z + 1)2f(z)\nz2 dz§¿dd¦ÑÈ©\nZ 2π\n0\ncos2 θ\n2 f(eiθ)dθ\u001bŠ.\n)µdp\u001e\u0013êúª•\nI\n|z|=1\n(z + 1)2f(z)\nz2 dz = 2πi[(z + 1)2f(z)]′\f\f\f\nz=0 = 8πi.\n2“\\\u000b±|z| = 1\u001bëê•§z = eiθ§Ù¥θ ∈[0, 2π]§,\u0000†\u001aOŽ•\nI\n|z|=1\n(z + 1)2f(z)\nz2 dz =\nZ 2π\n0\n(eiθ + 1)2f(eiθ)\ne2iθ ieiθdθ\n= i\nZ 2π\n0\n(2 + eiθ + e−iθ)f(eiθ)dθ\n= i\nZ 2π\n0\n(2 + 2 cos θ)f(eiθ)dθ\n= 4i\nZ 2π\n0\ncos2 θ\n2 f(eiθ)dθ.\n¤±§\nZ 2π\n0\ncos2 θ\n2 f(eiθ)dθ = 8πi\n4i = 2π.\n□"
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.13 \u0017f(z) =\nI\n|ξ|=3\n3ξ3 + 7ξ2 + 1\n(ξ −z)2\ndξ§¦f ′(1 + i)\u001bŠ.\n)µÏ•|1 + i| < 3§¤±é÷v|z| < 3\u001bz§dp\u001e\u0013êúª•\nf(z) = 2πi · d\ndξ[3ξ3 + 7ξ2 + 1]\n\f\f\f\nξ=z = 2πi(9z2 + 14z).\n?˜Ú§kf ′(z) = 2πi(18z + 14). l\r§\nf ′(1 + i) = 2πi(18z + 14)|z=1+i = 4π(−9 + 16i).\n□"
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~3.14 ¦e\u000fÈ©\u001bŠµ1)\nI\n|z|=3\ncos πz\nz2 + 3z + 2dz.\n2)\nI\n|z+1|=5\ne3z\nz2(z + i)dz.\n)µ1) Ï•¼êf(z) =\ncos πz\nz2 + 3z + 2 =\ncos πz\n(z + 1)(z + 2)3\u0012‡E²¡CSØ\n\n:z = −1Úz = −2\tÑ)Û§¤±Œ±3\u000b±|z| = 3S©OŠpØƒ\n\u0002pØ•¹\u001bü‡\u0002\u000b±|z + 1| = 1\n8Ú|z + 2| = 1\n16. u´§©O|^EÜ\n4´½nÚCauchyÈ©úª\u001a\nI\n|z|=3\ncos πz\nz2 + 3z + 2dz =\nI\n|z+1|=1\n8\ncos πz\n(z + 1)(z + 2)dz +\nI\n|z+2|= 1\n16\ncos πz\n(z + 1)(z + 2)dz\n=\nI\n|z+1|=1\n8\ncos πz\nz+2\nz + 1dz +\nI\n|z+2|= 1\n16\ncos πz\nz+1\nz + 2dz\n= 2πicos πz\nz + 2\n\f\f\f\nz=−1 + 2πicos πz\nz + 1\n\f\f\f\nz=−2\n= −4πi.\n□"
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) Ï•¼êf(z) =\ne3z\nz2(z + i)3\u0012‡E²¡CSØ\n:z = 0Úz = −i\tÑ\n)Û§¤±Œ±3\u000b±|z + 1| = 5S©OŠpØƒ\u0002pØ•¹\u001bü‡\u0002\n\u000b±|z| = 1\n4Ú|z + i| = 1\n6. u´§©O|^EÜ4´½n!p\u001e\u0013êúª\nÚCauchyÈ©úª\u001a\nI\n|z+1|=5\ne3z\nz2(z + i)dz =\nI\n|z|=1\n4\ne3z\nz2(z + i)dz +\nI\n|z+i|=1\n6\ne3z\nz2(z + i)dz\n=\nI\n|z|=1\n4\ne3z\nz+i\nz2 dz +\nI\n|z+i|=1\n6\ne3z\nz2\nz + idz\n= 2πi\nh e3z\nz + i\ni′\f\f\f\nz=0 + 2πie3z\nz2\n\f\f\f\nz=−i\n= 2πi · e3z3(z + i) −e3z · 1\n(z + i)2\n\f\f\f\nz=0 + 2πi e−3i\n(−i)2\n= 2πi · (1 −3i) −2πie−3i\n= 2π(3 + sin 3) + i2π(1 −cos 3).\n□"
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\nÈ©\u001bA^\nÄk50\u000b˜‡Í¶\u001bØ\u001fª.\n½n3.11 (CauchyØ\u001fª) \u0017EC¼êf(z)3\u000b±Γ : |z −z0| = RS)Û§\n…3\u000b±ΓþëY§K\n|f (n)(z0)| ≤n!\nRnM,\nn = 1, 2, · · ·\n(1)\nÙ¥M = max\nz∈Γ |f(z)|.\ny²µd)Û¼êf(z)\u001bp\u001e\u0013êúª•\n|f (n)(z0)| =\n\f\f\f n!\n2πi\nI\nΓ\nf(z)\n(z −z0)n+1dz\n\f\f\f\n≤n!\n2π\nI\nΓ\n|f(z)|\n|z −z0|n+1ds\n≤n!\n2π\nM\nRn+1 · 2πR\n= n!\nRnM.\n□"
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.1.\n“êÆÄ\u001d½n\n•\ny²“êÆÄ\u001d½n§·‚k‰ÑLiouville½n.\n½n3.12(Liouville½n) eEC¼êf(z)3\u0012‡E²¡Cþ)Û…k.§\nKf(z)7•~Š¼ê.\ny²µ?\u0012˜:z0 ∈C§Š\u000b±γ : |z −z0| = R. Ï•f(z)3Cþk.§\n¤±•3˜‡M > 0§¦\u001aé?¿ξ ∈C§Ñk|f(ξ)| ≤M¤á.|^b\u0017\ndCauchyØ\u001fª(1)•\n|f ′(z0)| ≤M\nR .\n,\u0000-R →+∞\u00124•Œ\u001a\nf ′(z0) = 0,\n∀z0 ∈C.\nl\r§f(z)•Cþ\u001b~Š¼ê.\n□"
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n3.13(“êÆÄ\u001d½n) ?¿ng“ê•§\nzn + c1zn−1 + · · · + cn−1z + cn = 0\n3Eê•S–\b•3˜‡Š§Ù¥n ≥1§c1, c2, · · · , cnÑ´E~ê.\ny²µ(‡y{)\u0017p(z) = c0zn + c1zn−1 + · · · + cn−1z + cn•?¿˜‡gê\nŒu\"\u001bõ‘ª§Ù¥c0̸ = 0Ún ≥1.eé?¿\u001bz ∈CÑkp(z)̸ = 0§\nK 1\np(z) 3\u0012‡E²¡CS)Û. qÏ•\bzª•u∞žp(z) •ª•u∞§\n¤±\bzª•u∞ž\n\f\f\f 1\np(z)\n\f\f\f =\n\f\f\f\n1\nzn(c0 + c1z−1 + · · · + cn−1z1−n + cnz−n)\n\f\f\f\n≤\n1\n|z|n(|c0| −|c1z−1 + · · · + cn−1z1−n + cnz−n|) ≤\n2\n|c0| · |z|n\n7ª•u0§Ïd 1\np(z)3E²¡CSk.. 2dLiouville½n•µ3E\n²¡Cþ 1\np(z) 7•~Š¼ê.ùw,†/p(z)´˜‡gêŒu\"\u001bõ‘\nª0gñœ¤±§•§p(z) = 07k˜‡Š. l\r§“êÆÄ\u001d½n¤\ná.\n□"
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.2.\n•Œ\u001c\u0006n*\ne¡·‚5ÆS,˜‡-‡\u001bA^.\n½n3.14 (•Œ\u001c\u0006n) e˜‡š~êŠ\u001bEC¼êf(z)3«•DS)Û§\n…34«•DþëY§K|f(z)|•U3>.∂Dþ\u0012\u001a4ŒŠ.\ny²µ é?¿\u0014\u0012ên ∈N∗§é?¿\u001bz ∈DÚEC¼êf n(z)§|\n^CauchyÈ©úªŒ\u001a\nf n(z) = 1\n2πi\nI\nγ\nf n(ξ)\nξ −z dξ,\nÙ¥γ•DSŒ7z\u001b?Û˜^\u0014•{ü4-‚§…§\u001bSÜ\u0011\u001c¹uD.\n-M = max\nξ∈γ |f(ξ)|§d = min\nξ∈γ |ξ −z| = dist(z, γ)§L•4-‚γ\u001b•Ý§K\n|f(z)|n = |f n(z)| =\n\f\f\f 1\n2πi\nI\nγ\nf n(ξ)\nξ −z dξ\n\f\f\f ≤1\n2π\nI\nγ\n|f n(ξ)|\n|ξ −z|ds ≤MnL\n2πd ."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 3b 第三章 复积分·Cauchy积分公式与积分的应用",
+      "text": "CauchyÈ©úªÚp . . .\nÈ©\u001bA^\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 21 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nu´§\n|f(z)| ≤M\n\u0010 L\n2πd\n\u0011 1\nn.\n•\u0000§-n →+∞\u00124•Œ\u001a\n|f(z)| ≤M.\nl\r§á=\u001a\u0014½n(Ø.\n□"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "document_id": "doc_20e6003317e6ebc7",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c11\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1oÙ"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1oÙ\n?ê\n\n1˜! Ã¡?ê\n\n1\u0013! ˜?êÚTaylor?ê\n\n1n! Laurent?ê\n\n1o! ?ê\u001bA^"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nÃ¡?ê\n½Â4.1 \u0017{αn}∞\nn=1•?¿˜‡Eê\u000f§Lˆª\n∞\nX\nn=1\nαn = α1 + α2 + · · · + αn + · · ·\n¡•Ã¡?ê(inﬁnite series)§{¡?ê(series). ?ê\u001bcn‘ƒÚ\nSn = α1 + α2 + · · · + αn\n¡•?ê\n∞\nX\nn=1\nαn\u001bÜ©Ú(partial sum). eÜ©Úê\u000f{Sn}∞\nn=1Âñ§K¡\n?ê\n∞\nX\nn=1\nαn Âñ(converge)§…4•S = lim\nn→∞Sn¡•?ê\n∞\nX\nn=1\nαn\u001bÚ(sum).\nÄK§¡?ê\n∞\nX\nn=1\nαnuÑ(diverge)."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd½n2.1Œ•µ\n½n4.1 ?ê\n∞\nX\nn=1\nαn Âñ\u001b¿‡^‡´¢?ê\n∞\nX\nn=1\nanÚ\n∞\nX\nn=1\nbnÑÂñ§Ù\n¥αn = an + ibn§α = a + ib. •\u001fduCauchyÂñOK¤á§=é?¿‰\n½\u001bε > 0§•3N = N(ε) > 0¦\u001a\bn > NÚ?¿\u001b\u0012êm ≥0§Ñk\n|αn + αn+1 + · · · + αn+m| < ε.\ny²3‰ÖööS."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.2 (?êÂñ\u001b7‡^‡) eEê‘?ê\n∞\nX\nn=1\nαn Âñ§K lim\nn→∞αn = 0.\ny²µ PÜ©ÚSn =\nn\nX\nk=1\nαk Ú\n∞\nX\nn=1\nαn = lim\nn→∞Sn = S§K\nlim\nn→∞αn = lim\nn→∞(Sn −Sn−1) = lim\nn→∞Sn −lim\nn→∞Sn−1 = S −S = 0.\n□\níØ4.1 (Âñ?êÏ‘\u001bk.5) eEê‘?ê\n∞\nX\nn=1\nαn Âñ§K•3˜\n‡M > 0§¦\u001aé?¿\u001bn ∈N§Ñk|αn| ≤M¤á.\n3Š‘\u0000Š’öS."
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.3 eEê‘?ê\n∞\nX\nn=1\nαnÚ\n∞\nX\nn=1\nβn ÑÂñ§…\n∞\nX\nn=1\nαn = α,\n∞\nX\nn=1\nβn = β,\nKé?¿\u001bEêξ, η ∈C§Eê‘?ê\n∞\nX\nn=1\n(ξαn + ηβn) •Âñ§…\n∞\nX\nn=1\n(ξαn + ηβn) = ξα + ηβ.\ny²'\u0016{ü§3‰ÖögCöS."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.4 e\n∞\nX\nn=1\n|αn|Âñ§K\n∞\nX\nn=1\nαnÂñ…\n|\n∞\nX\nn=1\nαn| ≤\n∞\nX\nn=1\n|αn|.\ny²µ Pαn = an + ibn. Ï•|αn| =\np\na2n + b2n§|an| ≤|αn|§|bn| ≤|αn|§\nÚ?ê\n∞\nX\nn=1\n|αn|Âñ§¤±§\n∞\nX\nn=1\n|an| Ú\n∞\nX\nn=1\n|bn|ÑÂñ. |^¢?ê\u001býé\nÂñ5Ÿ•§\n∞\nX\nn=1\nanÚ\n∞\nX\nn=1\nbnÑÂñ§l\r\n∞\nX\nn=1\nαnÂñ.\nw,§é?¿\u001bN ∈N§Ñk|\nN\nX\nn=1\nαn| ≤\nN\nX\nn=1\n|αn|¤á§¤±-N →\n+∞§Kk|\n∞\nX\nn=1\nαn| ≤\n∞\nX\nn=1\n|αn|¤á.\n□"
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â4.2 e?ê\n∞\nX\nn=1\n|αn|Âñ§K¡?ê\n∞\nX\nn=1\nαn ýéÂñ(absolute conver-\ngence). e\n∞\nX\nn=1\n|αn|uÑ§\r\n∞\nX\nn=1\nαnÂñ§K¡\n∞\nX\nn=1\nαn^‡Âñ (conditional\nconvergence).\n½n4.5 ?ê\n∞\nX\nn=1\nαnýéÂñ\u001b¿‡^‡´\n∞\nX\nn=1\nan Ú\n∞\nX\nn=1\nbnÑýéÂñ§Ù\n¥αn = an + ibn.\ny²'\u0016{ü§3‰ÖögCöS.\n54.1 ?ê\n∞\nX\nn=1\n|αn|\u001bñÑ5Ï~^\u0014‘?ê\u001b\u0007½{5(½§ë„~„\u001b\n5p\u001fêÆ6½5êÆ©Û6\u0013á."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.6 e\u0014‘?ê\n∞\nX\nn=1\ncnÂñ§…é?¿\u001bn ∈NÑk|αn| ≤cn¤á§K\n?ê\n∞\nX\nn=1\nαnýéÂñ.\ny²'\u0016{ü§3‰ÖögCöS.\n½n4.7 ýéÂñ\u001b?ê\n∞\nX\nn=1\nαnØÏUC‘\u001b ˜\rUC§\u001bÚ.\ny²3‰ÖögCöS."
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.1 ?Øe\u000f?ê\u001bñÑ5ÚýéÂñ5µ\n1)\n∞\nX\nn=1\n( 1\nn2 + i\nn).\n2)\n∞\nX\nn=1\nh(−1)n\nn\n+ i\n2n\ni\n.\n3)\n∞\nX\nn=1\n(3 + 4i)n\nn!\n.\n)µ 1) Ï•\n∞\nX\nn=1\n1\nn2Âñ§\r\n∞\nX\nn=1\n1\nnuÑ§¤±§\n∞\nX\nn=1\n( 1\nn2 + i\nn) uÑ.\n2) Ï•\n∞\nX\nn=1\n(−1)n\nn\n^‡Âñ§\r\n∞\nX\nn=1\n1\n2nýéÂñ§¤±§\n∞\nX\nn=1\nh(−1)n\nn\n+ i\n2n\ni\n^‡Âñ.\n3) Ï•\n\f\f\f(3 + 4i)n\nn!\n\f\f\f = 5n\nn!§\r\n∞\nX\nn=1\n5n\nn! = e5 −1§¤±§\n∞\nX\nn=1\n(3 + 4i)n\nn!\nýéÂ\nñ.\n□"
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\n˜?êÚTaylor?ê\n½Â4.3 \u0017{fn(z)}∞\nn=1•?¿˜‡EC¼ê\u000f§Ù¥fn(z)3\u0001Ó«•DS\nk½Â£n = 1, 2, . . .¤§Lˆª\n∞\nX\nn=1\nfn(z) = f1(z) + f2(z) + · · · + fn(z) + · · ·\n¡•EC¼ê‘?ê(series of complex functions)§P•\n∞\nX\nn=1\nfn(z).\nSn(z) = f1(z) + f2(z) + · · · + fn(z)\n¡ • ? ê\n∞\nX\nn=1\nfn(z)\u001bÜ © Ú(partial sum).\ne é , ‡ :z0\n∈\nD\nk lim\nn→∞Sn(z0) = S(z0)§K¡?ê\n∞\nX\nn=1\nfn(z) 3:z0 Âñ(converge at the point\nz0)§\r…S(z0)¡•§\u001bÚ(sum)§P•\n∞\nX\nn=1\nfn(z0) = S(z0)."
+    },
+    {
+      "page": 12,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 12 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ne?ê\n∞\nX\nn=1\nfn(z)3DS??Âñ§K§\u001bÚ˜½´z\u001b˜‡¼ê\nS(z) = f1(z) + f2(z) + · · · + fn(z) + · · · =\n∞\nX\nn=1\nfn(z),\n¡•?ê\n∞\nX\nn=1\nfn(z)\u001bÚ¼ê§PS(z) =\n∞\nX\nn=1\nfn(z)§=é?¿‰½\u001bz ∈D\nÚε > 0§•3˜‡N = N(z, ε) > 0¦\u001a\bn ≥Nž§Ñk|Sn(z)−S(z)| <\nε¤á.\neé?¿‰½\u001bε > 0§•3˜‡N = N(ε) > 0¦\u001a\n|Sn(z) −S(z)| < ε,\n∀z ∈D,\n∀n ≥N\n¤á§K¡?ê\n∞\nX\nn=1\nfn(z) 3Dþ˜—Âñ(uniformly converge)uS(z).\neé?¿\u001bz ∈D§?ê\n∞\nX\nn=1\n|fn(z)|Âñ§K¡?ê\n∞\nX\nn=1\nfn(z) 3Dþýé\nÂñ (absolute convergence)."
+    },
+    {
+      "page": 13,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 13 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~X§¢C¼êfn(x) = xn3[0, 1)þ::Âñu0§\u00023[0, 1)þØ´˜—\nÂñu0. 2X§?ê\n∞\nX\nn=0\nzn3m\u000b\u0003|z| < 1S::Âñu\n1\n1 −z§\u0002´3\nm\u000b\u0003|z| < 1SØ´˜—Âñu\n1\n1 −z§\r34f\u000b\u0003|z| ≤rþ˜—Âñ\nu\n1\n1 −z§Ù¥0 < r < 1.\n~X§¼êFn(z) =\nnz\nn + 1 + 1\nn23?¿\u001b4\u000b\u0003|z| ≤Rþ˜—Âñ\nuF(z) = z."
+    },
+    {
+      "page": 14,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 14 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.8 «•Dþ\u001bëY¼ê\u000f{fn(z)}∞\nn=1\u001b˜—Âñ\u001b4•¼êf(z) E\n´ëY¼ê.\ny²µ Ï•{fn(z)}∞\nn=13Dþ˜—Âñu¼êf(z)§¤±é?¿‰½\n\u001bε > 0§•3˜‡N > 0¦\u001a\n|fn(z) −f(z)| < ε\n3,\n∀z ∈D,\n∀n ≥N\n¤á. é?¿\u001b:z0 ∈D§2dfn(z)3Dþ\u001bëY5•µéþã‰½\n\u001bε > 0Úþã¿©Œ\u001bn > N§•3˜‡δ > 0¦\u001a\b|z −z0| < δ ž§Ñ\nk|fn(z) −fn(z0)| < ε\n3 ¤á. u´§\n|f(z) −f(z0)| ≤|f(z) −fn(z)| + |fn(z) −fn(z0)| + |fn(z0) −f(z0)|\n< ε\n3 + ε\n3 + ε\n3 = ε\n¤á§=f(z)3:z0?ëY.2d:z0 ∈D\u001b?¿5Œ•§¼êf(z)3Dþ\nëY¼ê.\n□"
+    },
+    {
+      "page": 15,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 15 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.9 (Weierstrass\u001bM\u0007O{)\n\u0017«•Dþ\u001b?ê\n∞\nX\nn=1\nfn(z)k\u0014‘?ê\n∞\nX\nn=1\nanŠ•4Œ§=é¿©Œ\u001bn,\n|fn(z)| ≤Man,\n∀z ∈D\nÙ¥~êM > 0. e\n∞\nX\nn=1\nan Âñ§K\n∞\nX\nn=1\nfn(z) 3Dþ˜—£ýé¤Âñ.\ny²3‰k,\u0015\u001bÖögCy².\nAO/§?ê\n∞\nX\nn=0\ncn(z −z0)n = c0 + c1(z −z0) + · · · + cn(z −z0)n + · · ·\n½\n∞\nX\nn=0\ncnzn¡•˜?ê(power series).\n²L²£§˜„\u001b˜?êÑŒ=z•\n∞\nX\nn=0\ncnzn§ùÒ´e¡?Ø\u001bé–."
+    },
+    {
+      "page": 16,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 16 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.10 (Abel½n)\né?¿\u001b˜?ê\n∞\nX\nn=0\ncnzn§•3˜‡êR ∈[0, +∞]§¡•ÂñŒ»(radius\nof convergence)§äk±eA\u000eµ1) é÷v|z| < R\u001bz§?ê\n∞\nX\nn=0\ncnznýé\nÂñ¶e0 ≤ρ < R§?ê3{z : |z| < ρ}þ˜—Âñ. 2) e|z| > R§?ê\n\u001b‘Ã.§Ï\ruÑ. 3) 3|z| < RS?ê\n∞\nX\nn=0\ncnzn\u001bÚ¼êf(z)´)Û¼\nê§Ù\u0013êŒÏLÅ‘‡©£¦\u0013¤\u001a\u0014§…\n∞\nX\nn=1\ncnnzn−1Ú\n∞\nX\nn=0\ncnznkƒ\nÓ\u001bÂñŒ».\n54.2 1) |z| = R¡•Âñ\u000b(the circle of convergence)§Ùþ\u001bÂñ5Ø\n½§I‡äN©Û.\n2) Abel½ny²¥¢ê\u000f{an}∞\nn=1\u001bþ(e)4•\u001b©O½Â•\nlim sup\nn→∞an ≜inf\nn≥1(sup\nk≥n\nak),\nlim inf\nn→∞an ≜sup\nn≥1\n(inf\nk≥n ak)."
+    },
+    {
+      "page": 17,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 17 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*y²µ •‡\u0012\n1\nR = lim sup\nn→∞\nnp\n|cn|.\n(¡•Hadamardúª)\n1) e|z| < R§\u0012ρ¦|z| < ρ < R§K1\nρ > 1\nR. l\rdHadamardúª\n•µ•3N0 > 0¦\u001a\nnp\n|cn| < 1\nρ.u´§é¿©Œ\u001bnk|cnzn| < (|z|\nρ )n.Ï\n•\n∞\nX\nn=1\n(|z|\nρ )nÂñ§¤±dM\u0007O{•µ\n∞\nX\nn=0\ncnznýéÂñ.\n,\u0012ρ′ ∈(ρ, R)§Ké¿©Œ\u001bnk|cnzn| < ( ρ\nρ′)n.Ï•\n∞\nX\nn=1\n( ρ\nρ′)nÂñ§¤\n±\n∞\nX\nn=0\ncnzn˜—Âñ.\n2) e|z| > R§\u0012ρ ∈(R, |z|).Ï•1\nρ < 1\nR§¤±dHadamardúª•µé\n¿©Œ\u001bnk\nnp\n|cn| > 1\nρ. u´§é¿©Œ\u001bnk|cnzn| > (|z|\nρ )n.Ï•?\nê\n∞\nX\nn=1\n(|z|\nρ )nuÑ§¤±?ê\n∞\nX\nn=1\ncnznuÑ."
+    },
+    {
+      "page": 18,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 18 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) Ï• lim\nn→+∞\nn√n = 1§¤±?ê\n∞\nX\nn=1\ncnznÚ§\u001b\u0013?ê\n∞\nX\nn=1\ncnnzn−1 kƒÓ\n\u001bÂñŒ».é|z| < R§P\nf(z) =\n∞\nX\nn=0\ncnzn = Sn(z) + Rn(z),\nÙ¥Rn(z) =\n∞\nX\nk=n\nckzk§Sn(z) = c0 + c1z + · · · + cn−1zn−1§\nf1(z) =\n∞\nX\nk=1\nkckzk−1 = lim\nn→∞S′\nn(z).\neyµf ′(z) = f1(z)."
+    },
+    {
+      "page": 19,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 19 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n¯¢þ§Ï•\nf(z) −f(z0)\nz −z0\n−f1(z0) =\nhSn(z) −Sn(z0)\nz −z0\n−S′\nn(z0)\ni\n+ [S′\nn(z0) −f1(z0)]\n+Rn(z) −Rn(z0)\nz −z0\n, Ù¥|z|, |z0| < ρ < R, z̸ = z0\n\r\nRn(z) −Rn(z0)\nz −z0\n=\n∞\nX\nk=n\nck(zk−1 + zk−2z0 + · · · + zzk−2\n0\n+ zk−1\n0\n),\nu´§é,N0§\bn ≥N0žk\n\f\f\fRn(z) −Rn(z0)\nz −z0\n\f\f\f ≤\n∞\nX\nk=n\nk|ck|ρk−1 < ε\n3.\n,\t••3N1¦\u001a\bn ≥N1ž§k|S′\nn(z0) −f1(z0)| < ε\n3. \u0012\u001b½\u001bn ≥\nmax{N0, N1}§d½Â•µ•3δ > 0¦\u001a\b0 < |z −z0| < δž§Ñk\n\f\f\fSn(z) −Sn(z0)\nz −z0\n−S′\nn(z0)\n\f\f\f < ε\n3.\n¤±§\b0 < |z −z0| < δž§\n\f\f\ff(z) −f(z0)\nz −z0\n−f1(z0)\n\f\f\f < ε.\n□"
+    },
+    {
+      "page": 20,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 20 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~^\u001b¦ÂñŒ»\u001b•{Xe§y²Ñ.\níØ4.2 (ÂñŒ»\u001b¦{)\n1) ('Š{) e lim\nn→∞\n\f\f\fcn+1\ncn\n\f\f\f = λ̸ = 0§KÂñŒ»\nR = 1\nλ = lim\nn→∞\n|cn|\n|cn+1|.\n2)(Šª{) e lim\nn→∞\nnp\n|cn| = λ̸ = 0§KÂñŒ»\nR = 1\nλ =\n1\nlim\nn→∞\nnp\n|cn|\n."
+    },
+    {
+      "page": 21,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 21 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n54.3 (1)\bλ = 0ž§é?¿\u001bz§?ê\n∞\nX\nn=0\n|cn||z|nÂñ§l\r§\n∞\nX\nn=0\ncnznÂ\nñ§…ÂñŒ»•R = +∞.\n(2)\bλ = +∞ž§Øz = 0\t§?ê\n∞\nX\nn=0\n|cn||z|n ÑØÂñ§l\r§\n∞\nX\nn=0\ncnzn\n•ØUÂñ(ÄK†Abel½ngñœ)§=ÂñŒ»•R = 0.\n~4.2 ¦˜?ê\n∞\nX\nn=0\n(3 −i)n\nn2\n(z + 1)n\u001bÂñŒ»º\n)µ |^'Š{•\nR = lim\nn→∞\n|cn|\n|cn+1| = lim\nn→∞\n|(3−i)n\nn2 |\n|(3−i)n+1\n(n+1)2 |\n=\n1\n|3 −i| =\n1\n√\n10.\n□"
+    },
+    {
+      "page": 22,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 22 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.3 ¦˜?ê\n∞\nX\nn=0\nnzn\u001bÂñŒ»º\n)µ |^Hadamardúª•\nR =\n1\nlim sup\nn→∞\nnp\n|cn|\n=\n1\nlim\nn→∞\nn√n = 1.\n□\n~4.4 ¦˜?ê\n∞\nX\nn=0\nnnzn\u001bÂñŒ»º\n)µ |^Hadamardúª•\nR =\n1\nlim sup\nn→∞\nnp\n|cn|\n=\n1\nlim\nn→∞n = 0.\n□"
+    },
+    {
+      "page": 23,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 23 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n*~4.5 ¦˜?ê\n∞\nX\nn=0\n1\nn!zn\u001bÂñŒ»º\n)µ dÍ¶\u001bStirlingúª lim\nn→+∞\nn!\n√\n2πn(n\ne)n = 1•0 ≤\nn\nr\n1\nn! ≤e\nn§¤\n± lim\nn→∞\nn\nr\n1\nn! = 0. Ïd§|^Hadamardúª•\nR =\n1\nlim sup\nn→∞\nnp\n|cn|\n= +∞.\n□\n*~4.6 ¦˜?ê\n∞\nX\nn=0\n[(−1)n + 2]nzn\u001bÂñŒ»º\n)µ |^Hadamardúª•\nR =\n1\nlim sup\nn→∞\nnp\n|cn|\n=\n1\nlim sup\nn→∞|(−1)n + 2| = 1\n3.\n□"
+    },
+    {
+      "page": 24,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 24 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.7 ?Ø˜?ê\n∞\nX\nn=0\nzn \u001bÂñ‰Œ§¿¦ÑÂñž˜?ê\u001bÚ¼êf(z).\n)µ Ï•˜?ê\n∞\nX\nn=0\nzn \u001bÜ©Ú\nSn =\nn−1\nX\nk=0\nzk = 1 + z + z2 + · · · + zn−1 = 1 −zn\n1 −z ,\nz̸ = 1\nÚ\nlim\nn→+∞zn =\n\n\n\n\n\n\n\n\n\n\n\n\n\n0,\n|z| < 1,\n∞,\n|z| > 1,\n1,\nz = 1,\nØ•3,\n|z| = 1, z̸ = 1,\n¤±§\b|z| < 1žk lim\nn→+∞Sn =\nlim\nn→+∞\n1 −zn\n1 −z\n=\n1\n1 −z.\nl\r§˜?\nê\n∞\nX\nn=0\nznÂñ…Ú¼êf(z) =\n1\n1 −z.\r\b|z| ≥1žk lim\nn→+∞zn̸ = 0§¤\n±˜?ê\n∞\nX\nn=0\nznuÑ. Ïd§˜?ê\n∞\nX\nn=0\nzn \u001bÂñ‰Œ´|z| < 1.\n□"
+    },
+    {
+      "page": 25,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 25 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nþãAbel½n\u001bín•µ3Âñ\u000b|z| < RS˜?ê\n∞\nX\nn=0\ncnzn\u001bÚ¼êf(z)\nk?¿\u001e\u0013ê§=\nf(z) = c0 + c1z + c2z2 + · · · + cnzn + · · ·\nf ′(z) = c1 + 2c2z + 3c3z2 + · · · + ncnzn−1 + · · ·\nf ′′(z) = 2c2 + 3 · 2c3z + · · · + n(n −1)cnzn−2 + · · ·\n· · · · · ·\n· · · · · ·\nl\r§3þ¡\u001fª¥-z = 0§·‚Œ\u001a\nck = f (k)(0)\nk!\n(k = 0, 1, 2, · · · ).\n?˜Ú§·‚k\nf(z) = f(0) + f ′(0)z + f ′′(0)\n2!\nz2 + · · · + f (n)(0)\nn!\nzn + · · ·\n=Taylor-Maclaurin Ðmª½Maclaurin?ê.\ne•3\u001b{§˜?êÐmª(power series expansion)•˜(½. l\r§)Û\n¼êkTaylorÐmª. u´\u0017)˜‡¯Kµ´Ø´?Û˜‡)Û¼êÑU\n^˜?ê5Ž˜L«º‰Y´’½\u001b."
+    },
+    {
+      "page": 26,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 26 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½ n4.11( TaylorÐ m ½ n) \u0017f(z)3 « •DS ) Û § :z0 ∈D§d =\ndist(z0, ∂D)§K\b|z −z0| < dž§k\nf(z) =\n∞\nX\nn=0\ncn(z −z0)n,\nÙ¥cn = 1\nn!f (n)(z0)§n = 0, 1, 2, · · · .\ny²µ ±z0•¥%\u001b?Û˜‡\u000b±\nγ : |ξ −z0| = r < d,\n¦\u001a§\u001bSÜ\u0011\u001c¹uD. KéγS?¿\u001b˜:z§dCauchyÈ©úªk"
+    },
+    {
+      "page": 27,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 27 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nf(z) = 1\n2πi\nI\nγ\nf(ξ)\nξ −zdξ,\n\f\f\fz −z0\nξ −z0\n\f\f\f < 1.\nqÏ•\n1\nξ −z =\n1\n(ξ −z0) −(z −z0) =\n1\nξ −z0\n1\n1 −z−z0\nξ−z0\n=\n∞\nX\nn=0\n(z −z0)n\n(ξ −z0)n+1,\n¤±§|^p\u001e\u0013êúª•\nf(z) = 1\n2πi\nI\nγ\nf(ξ)\nξ −zdξ\n=\nN−1\nX\nn=0\nh 1\n2πi\nI\nγ\nf(ξ)\n(ξ −z0)n+1dξ\ni\n(z −z0)n + 1\n2πi\nI\nγ\nh\n∞\nX\nn=N\nf(ξ)\n(ξ −z0)n+1(z −z0)ni\ndξ\n=\nN−1\nX\nn=0\nf (n)(z0)\nn!\n(z −z0)n + RN(z),\nÙ¥\nRN(z) = 1\n2πi\nI\nγ\nh\n∞\nX\nn=N\nf(ξ)\n(ξ −z0)n+1(z −z0)ni\ndξ."
+    },
+    {
+      "page": 28,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 28 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\neyµ3γS§\nlim\nN→∞RN(z) = 0.\n¯¢þ§-\n\f\f\fz −z0\nξ −z0\n\f\f\f = |z −z0|\nr\n= q ∈[0, 1),\ndf(z)3γþëY•µf(z)3γþk.§=•3M > 0§3γþk\n|f(z)| ≤M.\n¤±§\n|RN(z)| =\n\f\f\f 1\n2πi\nI\nγ\n∞\nX\nn=N\nf(ξ)\n(ξ −z0)n+1(z −z0)ndξ\n\f\f\f\n≤1\n2π\nI\nγ\n∞\nX\nn=N\n|f(ξ)|\n|ξ −z0|\n|z −z0|n\n|ξ −z0|n|dξ|\n≤1\n2π\n∞\nX\nn=N\nM\nr qn · 2πr\n= MqN\n1 −q →0\n(N →∞).\n□"
+    },
+    {
+      "page": 29,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 29 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n54.4 1) ef(z)3:z0 ∈D?)Û§K¦f(z)3z0\u001bTaylorÐmª¤á\u001b\n\u000b•\u001bŒ»RÒ\u001fulz0\u0014f(z)\u001båz0•C\u001b˜‡Û:ηƒm\u001bål§\n=R = |z0 −η|.\n¯¢þ§Ï•f(z)3DS)Û§¤±Û:ηØŒU3Âñ\u000bS§¿…§•\nØŒU3Âñ\u000b\t£ÄKÂñŒ»RŒ*Œ¤§ÏdÛ:η•U3Âñ\u000b\n±þ.\n2) ?Û)Û¼êÐm¤˜?ê\u001b(J´Taylor?ê§Ï\r´Ž˜\u001b.\nÏd§nÜþAbel½nÚTaylorÐm½nŒ•µf(z)3z0?)Û\u001b¿‡^\n‡´f(z)3z0\u001b\u0019•SŒÐm¤˜?êf(z) =\n∞\nX\nn=0\ncn(z −z0)n."
+    },
+    {
+      "page": 30,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 30 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n@oXÛ¦˜‡)Û¼ê\u001bTaylor?êQº\n† \u001a {: † \u001a Ž Ñ ˆ \u001e \u0013 ê \u0000 § | ^TaylorÐ m ª \r \u001a.\n~ Xez =\n∞\nX\nn=0\nzn\nn!§sin z§cos z\u001f.\n~4.8 ?Ø•ê¼êf(z) = ez3z = 0?\u001bTaylorÐmª.\n)µ Ï•\n(ez)′ = ez,\ne0 = 1,\n¤±\ncn = f (n)(0)\nn!\n= 1\nn!.\nl\r§•ê¼êf(z) = ez3z = 0?\u001bTaylorÐmª•\nez =\n∞\nX\nn=0\nzn\nn! = 1 + z + z2\n2! + · · · + zn\nn! + · · · .\n□"
+    },
+    {
+      "page": 31,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 31 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\naq/§·‚Œ±\u001a\u0014\nsin z =\n∞\nX\nn=0\n(−1)n\nz2n+1\n(2n + 1)! = z −z3\n3! + · · · + (−1)n\nz2n+1\n(2n + 1)! + · · · , z0 = 0.\ncos z =\n∞\nX\nn=0\n(−1)n z2n\n(2n)! = 1 −z2\n2! + · · · + (−1)n z2n\n(2n)! + · · · , z0 = 0.\nsinh z =\n∞\nX\nn=0\nz2n+1\n(2n + 1)! = z + z3\n3! + · · · +\nz2n+1\n(2n + 1)! + · · · ,\nz0 = 0.\ncosh z =\n∞\nX\nn=0\nz2n\n(2n)! = 1 + z2\n2! + · · · + z2n\n(2n)! + · · · ,\nz0 = 0.\n1\n1 −z =\n∞\nX\nn=0\n(z −i)n\n(1 −i)n+1 =\n1\n1 −i +\nz −i\n(1 −i)2 + · · · + (z −i)n\n(1 −i)n+1 + · · · , z0 = i.\nz3 = 1 + 3(z −1) + 3(z −1)2 + (z −1)3,\nz0 = 1,\n(1 + z)α = 1 + αz + α(α −1)\n2!\nz2 + · · · + α(α −1) · · · (α −n + 1)\nn!\nzn + · · · ,\n|z| < 1\n(Øšõ‘ª),\n)Û©|."
+    },
+    {
+      "page": 32,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 32 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nm\u001a{: /Ï˜\n®•¼ê\u001bÐmª§|^˜?ê\u001b$Ž5ŸÚ©Û5\nŸ§±•˜5••â\r\u001aÑTaylorÐmª. ~X\nsin z = eiz −e−iz\n2i\n=\n∞\nX\nn=0\n(−1)n\nz2n+1\n(2n + 1)!;\ncos z = eiz + e−iz\n2\n=\n∞\nX\nn=0\n(−1)n z2n\n(2n)!;\nln(1 + z) =\nZ z\n0\ndz\n1 + z =\n∞\nX\nn=0\n(−1)n zn+1\nn + 1,\n|z| < 1,\n)Û©|;\narctan z =\nZ z\n0\ndz\n1 + z2 = z −z3\n3 + z5\n5 −z7\n7 + · · · ,\n|z| < 1;\narcsin z =\nZ z\n0\ndz\n√\n1 −z2 =\nZ z\n0\n(1 + 1\n2z2 + 1 · 3\n2 · 4z4 + 1 · 3 · 5\n2 · 4 · 6z6 + · · · )dz\n= z + 1\n2\nz3\n3 + 1 · 3\n2 · 4\nz5\n5 + 1 · 3 · 5\n2 · 4 · 6\nz7\n7 + · · · ,\n|z| < 1,\nL«‘¢Ü3 −π\n2Úπ\n2m\u001bÌ‡©|."
+    },
+    {
+      "page": 33,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 33 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\né4•\u000bþ:\u001bÂñœ/§·‚kXe(J.\n*½n4.12 (Abel’s Limit Theorem) (Ø”˜„5§\u0017R = 1Úz0 = 1.)\ne\n∞\nX\nn=0\ncnÂñ§K3|z| < 1S\bz →1\u0002±|1 −z|\n1 −|z|Ek.ž§k\nf(z) =\n∞\nX\nn=0\ncnzn →f(1).\ny²µ Ø”\u0017\n∞\nX\nn=0\ncn = 0§ÄK•‡\\,˜~ê. Ï•\nSn(z) = c0 + c1z + c2z2 + · · · + cnzn\n= S0 + (S1 −S0)z + · · · + (Sn −Sn−1)zn\n= S0(1 −z) + S1(z −z2) + · · · + Sn−1(zn−1 −zn) + Snzn\n= (1 −z)(S0 + S1z + · · · + Sn−1zn−1) + Snzn,\nÚSnzn →0(n →∞)§¤±\nf(z) = (1 −z)\n∞\nX\nn=0\nSnzn."
+    },
+    {
+      "page": 34,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 34 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ndb\u0017•µ•3,~êK > 0§¦\u001a\n|1 −z| ≤K(1 −|z|).\ndSn →0•µé?¿ε > 0§•3¿©Œ\u001bm > 0¦\u001a\bn ≥mž§\nk|Sn| < ε¤á. l\r§\n\f\f\f\n∞\nX\nn=m\nSnzn\f\f\f ≤ε\n∞\nX\nn=m\n|z|n = ε|z|m\n1 −|z| <\nε\n1 −|z| <\nKε\n|1 −z|.\nÏd§\n|f(z)| ≤|1 −z|\n\f\f\f\nm−1\nX\nn=0\nSnzn\f\f\f + Kε →0\n(\bz →1ž).\n□"
+    },
+    {
+      "page": 35,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 35 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.13 (˜?ê\u001bkn$ŽÚEÜ$Ž)\n\u0017f(z) =\n∞\nX\nn=0\nanznÚg(z) =\n∞\nX\nn=0\nbnzn\u001bÂñŒ»©O•r1Úr2§-R =\nmin{r1, r2}§K\b|z| < Ržk\nf(z) ± g(z) =\n∞\nX\nn=0\nanzn ±\n∞\nX\nn=0\nbnzn =\n∞\nX\nn=0\n(an ± bn)zn,\nf(z)g(z)\n=\n\u0010 ∞\nX\nn=0\nanzn\u0011\u0010 ∞\nX\nn=0\nbnzn\u0011\n=\n∞\nX\nn=0\n(anb0 + an−1b1 + · · · + a0bn)zn.\nd\t§ef(z) =\n∞\nX\nn=0\nanzn\u001bÂñŒ»•r§g(z)3|z| < RS)Û…|g(z)| <\nr§K\b|z| < Rž§f(g(z)) =\n∞\nX\nn=0\nan[g(z)]n.\ny²'\u0016{ü§3‰ÖööS."
+    },
+    {
+      "page": 36,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 36 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.9 ¦¼êf(z) =\nz3\nz + 23z = 0?\u001bTaylorÐmªÚ§\u001bÂñŒ»º\n)µ\nz3\nz + 2 = z3 ·\n1\n2[1 −(−z\n2)] = z3\n2 ·\n∞\nX\nn=0\n(−z\n2)n =\n∞\nX\nn=0\n(−1)n\n2n+1 zn+3,\nÚ§\u001bÂñŒ»\nR = lim\nn→∞\n|cn|\n|cn+1| = lim\nn→∞\n|(−1)n\n2n+1 |\n|(−1)n+1\n2n+2 |\n= 2.\n□"
+    },
+    {
+      "page": 37,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 37 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.10 |^m\u001a{r¼êf(z) = 1 + 2z2\n9 + z2 Ðm¤z\u001b˜?ê.\n)µ Ï•¼êf(z)3z = 0?)Û§¤±f(z)UÐm¤Maclaurin?ê. /\nÏ\n1\n9 + z2 = 1\n9 ·\n1\n1 + z2\n9\n= 1\n9\n∞\nX\nn=0\n(−z2\n9 )n,\n|z| < 3,\n¤±§\b|z| < 3ž§·‚k\n1 + 2z2\n9 + z2\n= 2(9 + z2) −17\n9 + z2\n= 2 −\n17\n9 + z2\n= 2 −17\n∞\nX\nn=0\n(−1)n\n9\nn+1 z2n.\n□"
+    },
+    {
+      "page": 38,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 38 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n4.14 \u0017˜?ê\n∞\nX\nn=0\ncn(z −z0)n\u001bÂñŒ»•R§K\n1)\n∞\nX\nn=0\ncn(z −z0)n\u001bÚ¼êf(z)´Âñ\u000b|z −z0| < RS\u001b)Û¼ê.\n2) f(z)3Âñ\u000bS\u001b\u0013êŒdÙ˜?êÅ‘¦\u00132¦Ú\u001a\u0014§=\nf ′(z) =\n∞\nX\nn=1\nncn(z −z0)n−1.\n3) f(z)3Âñ\u000bS\u001bÈ©ŠŒdÙ˜?êÅ‘È©2¦Ú\u001a\u0014§=\nZ\nγ\nf(z)dz =\n∞\nX\nn=0\ncn\nZ\nγ\n(z −z0)ndz,\nÙ¥γ¹uÂñ\u000b{z : |z −z0| < R}S§½ö\nZ z\nz0\nf(ξ)dξ =\n∞\nX\nn=0\ncn\nn + 1(z −z0)n+1.\ny²3‰ÖööS."
+    },
+    {
+      "page": 39,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 39 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.11 \u0017˜?ê\n∞\nP\nn=1\nan(z −2 −\n√\n3i)n 3z = 1?^‡Âñ§¦Ñ˜?\nê\n∞\nX\nn=0\nan\nn2nzn\u001bÂñŒ».\n)µ db\u0017•z = 173˜?ê\n∞\nX\nn=1\nan(z −2 −\n√\n3i)n \u001bÂñ\u000bþ§¤±\nlim\nn→∞\n|an|\n|an+1| = |1 −2 −\n√\n3i| =\nq\n(−1)2 + (−\n√\n3)2 = 2.\nl\r§˜?ê\n∞\nX\nn=0\nan\nn2nzn\u001bÂñŒ»•\nlim\nn→∞\n| an\nn2n|\n|\nan+1\n(n+1)2n+1| = lim\nn→∞\n|an|\n|an+1| · 2(n + 1)\nn\n= 4.\n□"
+    },
+    {
+      "page": 40,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 40 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~4.12 ¦¼êf(z) = z4 + z3 −5z2 −8z −7\n(z −3)(z + 1)2\n3z = 0?\u001bTaylor?ê.\n)µ db\u0017•\nf(z) = z4 + z3 −5z2 −8z −7\n(z −3)(z + 1)2\n= z + 2 +\n2\nz −3 +\n1\n(z + 1)2.\nÏ•\n2\nz −3 = 2\n−3 ·\n1\n1 −z\n3\n= −2\n3\n∞\nX\nn=0\n(z\n3)n = −\n∞\nX\nn=0\n2\n3n+1zn,\n|z| < 3,\n1\nz + 1 =\n1\n1 −(−z) =\n∞\nX\nn=0\n(−z)n =\n∞\nX\nn=0\n(−1)nzn,\n|z| < 1,\n1\n(z + 1)2 = −(\n1\nz + 1)′ = −\n\u0010 ∞\nX\nk=0\n(−1)kzk\u0011′\n= −\n∞\nX\nk=1\n(−1)k(zk)′\n=\n∞\nX\nk=1\n(−1)k−1kzk−1 =\n∞\nX\nn=0\n(−1)n(n + 1)zn,\n|z| < 1,"
+    },
+    {
+      "page": 41,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 41 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n¤±§\b|z| < 1ž§·‚k\nf(z) = z + 2 −\n∞\nX\nn=0\n2\n3n+1zn +\n∞\nX\nn=0\n(−1)n(n + 1)zn\n= 7\n3 −11\n9 z +\n∞\nX\nn=2\nh\n(−1)n(n + 1) −\n2\n3n+1\ni\nzn.\n□"
+    },
+    {
+      "page": 42,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 42 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2.1.\nMathematica^‡35EC¼ê6¥\u001bA^*\n~XI.9 OŽe\u000f˜?ê\u001bÂñŒ».\n1)\n∞\nX\nn=0\n1\nn(n + 1)(z −1)n.\n2)\n∞\nX\nn=0\n2 + (−1)n\n4n\nzn.\n3)\n∞\nX\nn=0\n1\n3n2(z + 2)n.\n4)\n∞\nX\nn=0\n[3 + (−1)n]nzn.\n): 1) Ñ\\/Limit[Abs[1/(n ∗(n + 1))]/Abs[1/((n + 1) ∗(n + 2))], n−>\nInﬁnity]0§Œ\u001aÑÑ\u001b(J/10. ¤±§¤¦\u001bÂñŒ»•1.\n2) Ñ\\/Limit[Abs[(2 + (−1)∧n)/4∧n]/Abs[(2 + (−1)∧(n + 1))/4∧(n +\n1)], n−> Inﬁnity]0 § Œ \u001a Ñ Ñ \u001b ( J /Interval[{4/3, 12}]0.\nù\n´ Ï • lim\nn→+∞[2 + (−1)n]Ø • 3.\ne Ñ \\ /1/Limit[Power[Abs[(2 +\n(−1)∧n)/4∧n], (n)∧(−1)], n−> Inﬁnity]0§Œ\u001aÑÑ\u001b(J/40. K\n¤¦\u001bÂñŒ»•4."
+    },
+    {
+      "page": 43,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 43 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n3) Ñ\\/Limit[Abs[1/3∧n∧2]/Abs[1/3∧(n + 1)∧2], n−> Inﬁnity]0§Œ\u001a\nÑÑ\u001b(J/∞0. ¤±§¤¦\u001bÂñŒ»•∞.\n4) Ñ \\ /Limit[Abs[(3 + (−1)∧n)∧n]/Abs[(3 + (−1)∧(n + 1))∧(n +\n1)], n−> Inﬁnity]0§Œ\u001aÑÑ\u001b(J/Interval[{0, ∞}]0.\neÑ\\\n/1/Limit[Power[Abs[(3 + (−1)∧n)∧n], (n)∧(−1)], n−> Inﬁnity]0§Œ\u001a\nÑÑ\u001b(J/Interval[{1\n4, 1\n2}]0. ù´Ï• lim\nn→+∞[3 + (−1)n]Ø•3.\n¯¢þ§?˜Ú©ÛŒ•§¤¦\u001bÂñŒ»•1\n4. □"
+    },
+    {
+      "page": 44,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 44 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~XI.10 ¦e\u000f¼ê3z = 0?Ðm\u001b˜?ê\u001bc›‘Xê.\n1) tan(z).\n2) ez2 sin(2z).\n3)\ne3z\ncos(4z).\n): 1) Ñ \\ /Table[D[Tan[z], {z, n}]/n!, {n, 0, 10}]/.{z−\n>\n0}0 §\nŒ \u001a Ñ Ñ \u001b ( J /{0, 1, 0, 1\n3, 0, 1\n15, 0, 17\n315, 0, 62\n2835, 0}0.\ne Ñ \\\n/Series[Tan[z], {z, 0, 10}]0§Œ\u001aÑÑ\u001b(J\nz + z3\n3 + 2z5\n15 + 17z7\n315 + 62z9\n2835 + O[z]11.\nd\t§eÑ\\/SeriesCoeﬃcient[Tan[z], {z, 3, 2}]0§KÑÑ/Tan[3] +\nTan[3]30§L«¼êtan(z)3z = 3?Ðm\u001b˜?ê\u001b1n‘(z −3)2c\u001b\nXê."
+    },
+    {
+      "page": 45,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 45 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2) Ñ\\/Table[D[Exp[z∧2]∗Sin[2∗z], {z, n}]/n!, {n, 0, 10}]/.{z−> 0}0§\nŒ\u001aÑÑ\u001b(J/{0, 2, 0, 2\n3, 0, −1\n15, 0, −29\n315, 0, −67\n2268, 0}0. eÑ\\\nSeries[Exp[z∧2] ∗Sin[2 ∗z], {z, 0, 10}],\nŒ\u001aÑÑ\u001b(J/2z + 2z3\n3 −z5\n15 −29z7\n315 −67z9\n2268 + O[z]110.\n3) Ñ\\/Table[D[Exp[3∗z]/Cos[4∗z], {z, n}]/n!, {n, 0, 10}]/.{z−> 0}0§\nŒ\u001aÑÑ\u001b(J\nn\n1, 3, 25\n2 , 57\n2 , 2225\n24 , 7921\n40 , 88565\n144 , 2180137\n1680\n, 4609195\n1152\n, 16179167\n1920\n, 3767467105\n145152\no\n.\neÑ\\/Series[Exp[3 ∗z]/Cos[4 ∗z], {z, 0, 10}]0§Œ\u001aÑÑ\u001b(J\n1 + 3z + 25z2\n2\n+ 57z3\n2\n+ 2225z4\n24\n+ 7921z5\n40\n+ 88565z6\n144\n+ 2180137z7\n1680\n+4609195z8\n1152\n+ 16179167z9\n1920\n+ 3767467105z10\n145152\n+ O[z]11.\n□"
+    },
+    {
+      "page": 46,
+      "heading": "工程数学课件 4a 第四章 级数·无穷级数与Taylor级数",
+      "text": "Ã¡?ê\n˜?êÚTaylor?ê\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 46 • \u0001 46 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\nd\t§Ñ\\/Manipulate[ComplexPlot[Sum[z∧k, k, 0, kmax], {z, −2 + 2 ∗\nI, 2+2∗I}, ColorFunction−> ”CyclicLogAbs”], {{kmax, 10, ”max k”}, 1, 50, 1}]0§\nKÑÑ\u001bã/Xe.\nAÛ?ê\u001bÜ©Ú\u001b±ãL²é|z| ≤1§T?ê\u001bñÑ5."
+    }
+  ]
+}

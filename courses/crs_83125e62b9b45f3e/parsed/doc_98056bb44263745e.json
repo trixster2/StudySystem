@@ -1,0 +1,60 @@
+{
+  "document_id": "doc_98056bb44263745e",
+  "pages": [
+    {
+      "page": 1,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 1 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n H®nóŒÆ\n2026c10\u001b\nó§êÆµEC¼ê\nEngineering MathematicsµComplex Functions\n1\u0013Ù"
+    },
+    {
+      "page": 2,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 2 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\u0013Ù\n)Û¼ê\n\n1˜! Eê\u000f\n\n1\u0013! EC¼ê\u001b4•ÚëY5\n\n1n! EC¼ê\u001bŒ\u00135Ú)Û5\n\n1o! \u0001/N\u0013"
+    },
+    {
+      "page": 3,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 3 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n1\nEC¼ê\u001b4•ÚëY5\naqu˜\u0003¢C¢Š¼ê§e¡·‚5wEC¼ê3˜:z0?\u001b4•½\nÂ.\n½Â2.2 \u0017w = f(z)3z0\u001b\u0016%\u0019•0 < |z −z0| < rSk½Â.ek(½\n\u001bêw0 ∈C•3§é?‰½\u001bε > 0§•3\u0014êδ = δ(ε) ∈(0, r]§¦\u001a\n\b0 < |z −z0| < δ ž§7k|f(z) −w0| < ε¤á§K¡w0•f(z)\bzª•\nuz0 ž\u001b4•(limit)§P• lim\nz→z0 f(z) = w0.\n52.2 1) ½Â2.2¥zª•uz0\u001b•ª´?¿\u001b§•=ÃØ±Û«•ªz →\nz0§Ñkf(z) →w0.\n2) kž•\n`²•B§S.þ•Œ±\u0012w0 = ∞.\nŒ±|^½Â2.2y²§ lim\nz→−i z3 = i§\r4•lim\nz→0\nz\n¯zØ•3."
+    },
+    {
+      "page": 4,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 4 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n\u001dŸþ`§˜‡EC\u0003EŠ¼ê\u001b4•\u001fduü‡\u0013\u0003¢C¢Š¼ê\u001b\n4•.\n½n2.3 \u0017f(z) = u(x, y) + iv(x, y)§w0 = u0 + iv0§z0 = x0 + iy0§K\nlim\nz→z0 f(z) = w0 ⇐⇒\nlim\n(x,y)→(x0,y0) u(x, y) = u0,\nlim\n(x,y)→(x0,y0) v(x, y) = v0.\n⇐⇒lim\nz→z0 f(z) = w0\n⇐⇒lim\nz→z0 Re(f(z)) = Re(w0) Ú lim\nz→z0 Im(f(z)) = Im(w0)."
+    },
+    {
+      "page": 5,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 5 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\ny²µ ùp·‚•y²1˜‡\u001fd5§Ù§\u001b\u001fd53‰ÖögCy².\nÏ• lim\nz→z0 f(z) = w0§¤±d½Â•µé?¿‰½\u001bε > 0§•3δ > 0§¦\n\u001a\b0 < |(x+iy)−(x0+iy0)| < δž§Ñk|(u+iv)−(u0+iv0)| < ε¤á. •Ò\n´`§\b0 <\np\n(x −x0)2 + (y −y0)2 < δž§k\np\n(u −u0)2 + (v −v0)2 <\nε¤á. l\r§\n|u −u0| < ε,\n|v −v0| < ε.\nÏd§\nlim\n(x,y)→(x0,y0) u(x, y) = u0Ú\nlim\n(x,y)→(x0,y0) v(x, y) = v0.\n‡ƒ§e\nlim\n(x,y)→(x0,y0) u(x, y) = u0Ú\nlim\n(x,y)→(x0,y0) v(x, y) = v0¤á§Ké?¿\n‰½\u001bÓ˜‡ε > 0§•3δ > 0§¦\u001a\b0 <\np\n(x −x0)2 + (y −y0)2 <\nδž§©Ok\n|u −u0| < ε\n2,\n|v −v0| < ε\n2.\nl\r§\b0 < |z −z0| < δž§k|f(z) −w0| = |(u + iv) −(u0 + iv0)| ≤\n|u −u0| + |v −v0| < ε\n2 + ε\n2 = ε¤á.Ïd§ lim\nz→z0 f(z) = w0.\n□"
+    },
+    {
+      "page": 6,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 6 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½n2.4\ne lim\nz→z0 f(z) = A§ lim\nz→z0 g(z) = B§K\nlim\nz→z0[f(z) ± g(z)] = A ± B,\nlim\nz→z0 f(z)g(z) = AB,\nlim\nz→z0\nf(z)\ng(z) = A\nB, (B̸ = 0).\naqu¢C¼êœ/§ØJy². ùpy²Ñ."
+    },
+    {
+      "page": 7,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 7 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n½Â2.4\n\u0017w = f(z)3z0\u001b,‡«•DSk½Â. e lim\nz→z0 f(z) = f(z0)§\nK¡f(z)3z0?´ëY\u001b(continuous). ef(z)3«•DS??ëY§K\n¡f(z)3DSëY.\n½n2.5\n¼êf(z) = u(x, y) + iv(x, y)3z0 = x0 + iy0?ëY\u001b¿‡^‡\n´u(x, y)Úv(x, y)3(x0, y0)?ëY.\n½n2.6\n1)3z0?ëY\u001bü‡¼êf(z)Úg(z)\u001bÚ!\u000b!È!û£©1\n3z0Ø•\"¤3z0?ÑëY.\n2)e¼êh = g(z)3z0?ëY§w = f(h)3h0 = g(z0)?ëY§KEÜ¼\nêw = f(g(z))3z0?ëY.\ny²Ñ."
+    },
+    {
+      "page": 8,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 8 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.2\n1) ˜¼êw = zn(n•g,ê)3E²¡Cþ??ëY.\n2) õ‘ª¼êPn(z) = a0zn + a1zn−1 + · · · + an−1z + an3E²¡CS??\nëY.\n3) kn©ª¼ê Pn(z)\nQm(z)3E²¡þ¦©1Ø•\"\u001b:?´ëY\u001b§Ù\n¥Pn(z)ÚQm(z)•õ‘ª¼ê.\n4) •ê¼êw = ez3E²¡CS??ëY§\u0002 lim\nz→∞ez Ø•3.\ny²Ñ."
+    },
+    {
+      "page": 9,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 9 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n~2.3\n¼êw = arg z3\u0006:ÚK¢¶þ´ØëY\u001b.\ny²µ Ï•3\u0006:§Ë\u000e´Ø½\u001b§¤±¼êw = arg z3\u0006:´ØëY\n\u001b.\néK¢¶þ?˜:z0 = x0 < 0§k\nlim\n(x,y)→(x0,0+) arg(x + iy) = π\nÚ\nlim\n(x,y)→(x0,0−) arg(x + iy) = −π.\n¤±§\nlim\n(x,y)→(x0,0) arg(x + iy) Ø•3. l\r§¼êw = arg z3K¢¶þ?˜\n:Ñ´ØëY\u001b.\n□"
+    },
+    {
+      "page": 10,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 10 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n2\nMathematica^‡35EC¼ê6¥\u001bA\n^*\n~XI.8 ïÄe\u000f¼ê\u001b4•.\n1) lim\nz→∞\n1 + iz\n3z + 5.\n2) lim\nz→3+i\nz2 + 3z −4\nz5 + 6\n.\n3) lim\nz→i\nz\nz2 + 1.\n4) lim\nz→0\n¯z\nz.\n5) lim\nz→−2 Arg(z).\n6) lim\nz→0 Ln(z).\n) 1) Ñ\\/Limit[(1 + I ∗z)/(3 ∗z + 5), z−> Inﬁnity]0§Œ\u001aÑÑ\u001b(\nJ/ i\n30.\n2) Ñ\\/Limit[(z∧2 + 3 ∗z −4)/(z5 + 6), z−> 3 + I]0§Œ\u001aÑÑ\u001b(J\n/ 1383\n49946 −2081i\n499460.\n3) Ñ\\/Limit[z/(z∧2 + 1), z−> I]0§Œ\u001aÑÑ\u001b(J/∞0."
+    },
+    {
+      "page": 11,
+      "heading": "工程数学课件 2b 第二章 解析函数·复变函数的极限和连续性",
+      "text": "EC¼ê\u001b4•ÚëY5\nMathematica^‡3 . . .\nHome Page\nÄ\n•\n◀◀\n▶▶\n◀\n▶\n1 11 • \u0001 11 •\nˆ\n£\n\u001c ¶ w «\n'\n4\nò\nÑ\n4) Ñ\\/Limit[Conjugate[z]/z, z−> 0, Direction−> I]0§Œ\u001aÑÑ\u001b(\nJ/−10. Ñ\\/Limit[Conjugate[z]/z, z−> 0, Direction−> −I]0§Œ\n\u001aÑÑ\u001b(J/−10. Ñ\\/Limit[Conjugate[z]/z, z−> 0, Direction−>\n1]0 § Œ \u001a Ñ Ñ \u001b ( J /10.\nÑ \\ /Limit[Conjugate[z]/z, z−\n>\n0, Direction−\n>\n−1]0 § Œ \u001a Ñ Ñ \u001b ( J /10.\nÑ \\\n/Limit[Conjugate[z]/z, z−> 0, Direction−> 1 + I]0§Œ\u001aÑÑ\u001b(\nJ/−i0. ¤±§lim\nz→0\n¯z\nz Ø•3.\n5) Ñ \\ /Limit[Arg[z], z−> −2]0 § Œ \u001a Ñ Ñ \u001b ( J /π0.\nÑ \\\n/Limit[Arg[z], z−> −2, Direction−> I]0§Œ\u001aÑÑ\u001b(J/−π0.\nÑ\\\n/Limit[Arg[z], z−> −2, Direction−> −I]0§\nŒ\u001aÑÑ\u001b(J/π0. Ñ\\/Limit[Arg[z], z−> −2, Direction−> 1 −\nI]0§Œ\u001aÑÑ\u001b(J/π0. ¤±§ lim\nz→−2 Arg(z)Ø•3.\n6) Ñ\\/Limit[Log[z], z−> 0]0§Œ\u001aÑÑ\u001b(J/−∞0. Ñ\\\n/Limit[Log[z], z−> 0, Direction−> I]0§\nŒ\u001aÑÑ\u001b(J/−∞0. Ñ\\/Limit[Log[z], z−> 0, Direction−> −1+\nI]0§Œ\u001aÑÑ\u001b(J/−∞0. ¤±§lim\nz→0 Ln(z)Ø•3.\n□"
+    }
+  ]
+}
